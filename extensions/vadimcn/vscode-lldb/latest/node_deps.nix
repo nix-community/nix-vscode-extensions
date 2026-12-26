@@ -34,7 +34,7 @@ buildNpmPackage {
     python3
     pkg-config
   ]
-  ++ lib.optionals stdenv.isDarwin [ clang_20 ];
+  ++ lib.optionals stdenv.hostPlatform.isDarwin [ clang_20 ];
 
   buildInputs = [ libsecret ];
 
