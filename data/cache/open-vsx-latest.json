@@ -64,7 +64,7 @@
 , {"p":"1fc0nfig","n":"skills-sh-manager","r":1,"P":0,"v":"1.0.0","e":"^1.85.0","h":"sha256-ixHLsg2ZJMofM29zfBGpWJXNCo70yjtN/ZLGJVwTZps="}
 , {"p":"1hue","n":"format-ext","r":1,"P":0,"v":"1.0.7","e":"^1.82.0","h":"sha256-ruxPW6M0yjHReWXz8msp03OCK190pc4T+XBPP3Gjqgo="}
 , {"p":"1hue","n":"glsl-vscode","r":1,"P":0,"v":"1.3.2","e":"^1.82.0","h":"sha256-RKpNaytoX2rH0B8gNrzSUWLLsfDCXIm3lNQkZ2lQs3k="}
-, {"p":"1hue","n":"lichen-theme","r":1,"P":0,"v":"1.1.4","e":"^1.70.0","h":"sha256-BObgj3dwFxIb0hFJcp6+28pY/y6J7pbe0rfY2ZO4dFM="}
+, {"p":"1hue","n":"lichen-theme","r":1,"P":0,"v":"1.1.5","e":"^1.70.0","h":"sha256-YBHxPqaRLDkbQVbVt7+p0oHZw9FnQ6t/djcN5YT8sUE="}
 , {"p":"1meracle1","n":"abap-language-basics","r":1,"P":0,"v":"0.0.7","e":"^1.105.0","h":"sha256-iG2awsk/e4mV+QzkLNayfHTcU4+f1fw1Zq5t9nKF1Yo="}
 , {"p":"1nVitr0","n":"blocksort","r":1,"P":0,"v":"2.4.2","e":"^1.53.0","h":"sha256-RTgJIN5bUYqOnxv0l44Vp6uJixte3vbKlEFXlckEVN8="}
 , {"p":"1nVitr0","n":"censitive","r":1,"P":0,"v":"1.5.2","e":"^1.53.0","h":"sha256-5/7/NHVgaaZQjDHzR24d7/zDzub11KzSS+FtBNLNhHk="}
@@ -429,7 +429,7 @@
 , {"p":"Alexanderius","n":"vscode-theme-violet","r":1,"P":0,"v":"1.0.2","e":"^1.42.0","h":"sha256-FoyQFT5UwA3uMrp//73zYQ6ByZ/u3xWsOzd5yfWlthM="}
 , {"p":"Alextoub","n":"vscode-world-clock","r":1,"P":0,"v":"1.2.1","e":"^1.92.0","h":"sha256-Q8sr6th8qS3Gsh8I92CV4Z8N0sRYSRGRXK6Y6lU6KnU="}
 , {"p":"AlfonsoFuentes","n":"black2017","r":1,"P":0,"v":"1.0.0","e":"^1.107.0","h":"sha256-TpZcHJfS7d4aNRDdp1lAJqkfuVdCKGP5uBpDose/ygM="}
-, {"p":"AlfonsoFuentes","n":"cli-side-panel-extension","r":1,"P":0,"v":"1.1.0","e":"^1.107.0","h":"sha256-2GwS0O3TUPvdAR9c1wJxeYgJM0ZFhjxQ3gq1wmsZBLs="}
+, {"p":"AlfonsoFuentes","n":"cli-side-panel-extension","r":1,"P":0,"v":"1.2.0","e":"^1.107.0","h":"sha256-7CHt4pQIJDHMpVopEi1sHpE9vUeLgXjf+A9Gsa9wsNA="}
 , {"p":"AlfonsoFuentes","n":"cli-view-extension","r":1,"P":0,"v":"1.1.1","e":"^1.107.0","h":"sha256-bjk9Cz7VDk0+pj8TPJH0RSMGUTC00ESViwSSr4gLcyI="}
 , {"p":"AlgoshredTechnologies","n":"bigconsole-code-extension","r":1,"P":0,"v":"2026.1217.2","e":"^1.102.0","h":"sha256-300xDoLNlx6YrfUE0C+Qz/JvjmZiAM4MxUi7Uiu+WRI="}
 , {"p":"AlgoshredTechnologies","n":"fluidgrids-code-extension","r":1,"P":0,"v":"0.3.0","e":"^1.102.0","h":"sha256-+mTdAqpoTsTPET6mXrXENmsusZNLwcDoEl91FPEHnd8="}
@@ -848,6 +848,8 @@
 , {"p":"BaiduComate","n":"comate","r":1,"P":0,"v":"4.8.0","e":"^1.69.0","h":"sha256-OIeTBlv47GvYaPr48uMmBWGPJdBs86FgoRxt59cjKPw="}
 , {"p":"BaiduComate","n":"internal-remote-development","r":1,"P":0,"v":"0.5.10","e":"^1.99.0","h":"sha256-UxkFWQMsGq/UWihFWyiSfWk/wX4S0xLp4k8eGy8ZZds="}
 , {"p":"BakeSheep","n":"emberprobe","r":1,"P":0,"v":"0.9.5","e":"^1.85.0","h":"sha256-RfxeyM54a1sj5eeo86LiF9InHCltI8Lnro7akaNvAYY="}
+, {"p":"BakeSheep","n":"emberprobe","r":1,"P":1,"v":"0.9.6","e":"^1.85.0","h":"sha256-saQyR4v41fm9lDtyVp9mRTDwQQhA5qmwCL0utOqrA3M="}
+, {"p":"BakeSheep","n":"emberprobe","r":1,"P":4,"v":"0.9.6","e":"^1.85.0","h":"sha256-TSksiASk2eTVp0QJMgIPQAVmSjP8s0Lwp4CN7o91GsE="}
 , {"p":"BakoD","n":"llmessage","r":1,"P":0,"v":"0.0.9","e":"^1.85.0","h":"sha256-GyRAZq6UNfzztndvRY2NCHjtysClbWHzhR0Z7baGROA="}
 , {"p":"BalajiR","n":"rubymate","r":1,"P":0,"v":"0.4.5","e":"^1.85.0","h":"sha256-VefqwPuNPNxNj6cX13LpmYM/qMA/o8kOrrWLEtd8JXo="}
 , {"p":"BalticAmadeus","n":"openedge-abl-formatter","r":1,"P":0,"v":"0.6.0","e":"^1.107.0","h":"sha256-zA6vc2SdvbVZhZnbpaB0hN1x/Fcfrdt79tLkvX2O13o="}
@@ -1379,7 +1381,7 @@
 , {"p":"CortexR7","n":"alphacode","r":1,"P":0,"v":"0.0.6","e":"^1.110.0","h":"sha256-3PdRaWRMV1Y1Cfwc9jaZhw0XqqMs2iE+ibnY+DXhxEI="}
 , {"p":"CosmicChimps","n":"speckit-atlas","r":1,"P":0,"v":"0.1.5","e":"^1.101.0","h":"sha256-TsFv3fHYAUC5Tku1QtrS5fXFG5hNX4uXCw+bNpuC4sY="}
 , {"p":"CountRepresent49","n":"code-image-preview","r":1,"P":0,"v":"0.32.5","e":"^1.88.1","h":"sha256-lhVqHrOVK+IHWMJGRnPf6tMvSf921QGMj54nCqy9URE="}
-, {"p":"CozziResearch","n":"clprompter","r":1,"P":0,"v":"1.0.67","e":"^1.74.0","h":"sha256-lGHYKY/8C5fzmn1PiAWQd423sbUMZvADaIVZWS9fQTs="}
+, {"p":"CozziResearch","n":"clprompter","r":1,"P":0,"v":"1.0.74","e":"^1.74.0","h":"sha256-idLXEwwXxV22I4ZoAJdX47kjo/52fju2woRvi/umDk8="}
 , {"p":"CozziResearch","n":"rpgiv2free","r":1,"P":0,"v":"1.12.46","e":"^1.96.0","h":"sha256-YyETtKkR7wAy7LmxAAYGSZmwT2VcNiH2rongIez71uY="}
 , {"p":"CppCXY","n":"cppls","r":1,"P":1,"v":"0.7.0","e":"^1.138.0","h":"sha256-QWOGOfkpgGvtXglyTlDA6/7FNdgt5iMH1dUgn49/CPk="}
 , {"p":"CppCXY","n":"cppls","r":1,"P":2,"v":"0.7.0","e":"^1.138.0","h":"sha256-S27H5+Juy37CxFIa/j8zK+24sOFAXLQnV6A68EqHDdU="}
@@ -1757,7 +1759,7 @@
 , {"p":"DynamicEngineering","n":"dynamic-siemens-language-support","r":1,"P":0,"v":"2.22.1","e":"^1.99.0","h":"sha256-zVkWPu8udonlHpEPyqNy6eZHkeYKaNralqirikBlBH8="}
 , {"p":"Dynatrace","n":"dynatrace-apps","r":1,"P":0,"v":"0.43.0","e":"^1.85.0","h":"sha256-wi+1bh035TdmiHFxuPuBiGXUKXMecZtZS0/iBuU4j0s="}
 , {"p":"Dynatrace","n":"dynatrace-auth-provider","r":1,"P":0,"v":"0.2.4","e":"^1.115.0","h":"sha256-GKFRc6DDTXgeexKOeK5vHWcOaPKxb+InoK8w/vDjeVs="}
-, {"p":"Dynatrace","n":"dynatrace-debugging-extension","r":1,"P":0,"v":"3.2.0","e":"^1.103.0","h":"sha256-Beh7fKktLk2SEKznEYU1CeKI8m7GPw/VzepiyTnDv+U="}
+, {"p":"Dynatrace","n":"dynatrace-debugging-extension","r":1,"P":0,"v":"3.2.2","e":"^1.103.0","h":"sha256-4wkNaGb+UHklZuStgpH1GFkyNLROFzuYMkMoOPXFy/Q="}
 , {"p":"DynatracePlatformExtensions","n":"dynatrace-extensions","r":1,"P":1,"v":"3.0.3","e":"^1.100.0","h":"sha256-YEl4Gd4gKj2aNOPaYvnl9HfJPvHKf5idofLe+np32Sc="}
 , {"p":"DynatracePlatformExtensions","n":"dynatrace-extensions","r":1,"P":2,"v":"3.0.3","e":"^1.100.0","h":"sha256-RKtIjvKPNNxV5HOcuenX1fDPQfFO1HBQ6rgfZiLBDYo="}
 , {"p":"DynatracePlatformExtensions","n":"dynatrace-extensions","r":1,"P":4,"v":"3.0.3","e":"^1.100.0","h":"sha256-ifPrgkAy7/8MxD3/DU7qoys3IfXqbju8xk5TUcOQsYw="}
@@ -1958,7 +1960,7 @@
 , {"p":"Eyalhl","n":"restore-terminals-with-presets","r":1,"P":0,"v":"1.2.0","e":"^1.46.0","h":"sha256-VLg/trjepC3SdU0X8K8veYHuZ9WR2uqLVsumXrP6uO8="}
 , {"p":"EytanKrief","n":"data-snapshot","r":1,"P":0,"v":"0.0.8","e":"^1.85.0","h":"sha256-aeCeyRg3ILF9t1PBoVoYQnj+DW6egFVBapKb6ippM2o="}
 , {"p":"EzMode","n":"ezmode","r":1,"P":0,"v":"0.0.8","e":"^1.103.0","h":"sha256-huUYv+4kL1vrbpBf1fTqTp6JtpLyxmbXqVBelO+k5cI="}
-, {"p":"EzeVillo","n":"git-review-workflow","r":1,"P":0,"v":"0.6.1","e":"^1.75.0","h":"sha256-XVZlpvhwzyT0nLB536EYM8XEmgzcNtFdEM23RyXnl94="}
+, {"p":"EzeVillo","n":"git-review-workflow","r":1,"P":0,"v":"0.7.1","e":"^1.75.0","h":"sha256-1RdbyTzRvyfcrM5LANgHYR4pev0u6QUl22M73W/PJ98="}
 , {"p":"F0xh0le","n":"domain-sort","r":1,"P":0,"v":"0.0.1","e":"^1.135.0","h":"sha256-7CeWAf4GefuZTkmhP4NcjaqY17xNi5xl9NYisMu/tFY="}
 , {"p":"F1ZZ4N","n":"taintflow-sast","r":1,"P":0,"v":"1.1.3","e":"^1.85.0","h":"sha256-xrTsnkVDqni1yBeqKtbp54kB7+A+PrQ1OYtru0LDc18="}
 , {"p":"F1nnSBK","n":"vscode-pithos-explorer","r":1,"P":0,"v":"1.3.3","e":"^1.85.0","h":"sha256-OVuIxQAFuEp4v8RquDnNHu1z6PntHR1qslXAn1BJJac="}
@@ -2005,7 +2007,7 @@
 , {"p":"FanaticPythoner","n":"better-todo-tree","r":1,"P":2,"v":"1.3.4","e":"^1.72.0","h":"sha256-RDrJyQj6HHKgB8qiqHY+MEZJgeGwr+t1fD8n0OUubLI="}
 , {"p":"FanaticPythoner","n":"better-todo-tree","r":1,"P":4,"v":"1.3.4","e":"^1.72.0","h":"sha256-GGmN6Idw3/kxc1BUsckbvCPpHFAa/O5zOakfeb0S6Qg="}
 , {"p":"Fanesz","n":"easy-file-hider","r":1,"P":0,"v":"1.0.3","e":"^1.80.0","h":"sha256-mguA+Yev0bpSZQSwQ0Al04Fy2FyKNPKTBgEaCnkiQXk="}
-, {"p":"FastAPILabs","n":"fastapi-vscode","r":1,"P":0,"v":"0.3.5","e":"^1.95.0","h":"sha256-wT9OlCuTcj3MOhB3Ai14Qkdp2Pok0UOscs7VvRWxuQ0="}
+, {"p":"FastAPILabs","n":"fastapi-vscode","r":1,"P":0,"v":"0.4.0","e":"^1.95.0","h":"sha256-cKNnUHd+ZEft7vMiIeFw5MNlpQ3aWbYEDu667/1zvPc="}
 , {"p":"FastbhejOfficial","n":"fastbhej","r":1,"P":0,"v":"1.2.0","e":"^1.80.0","h":"sha256-TvPHCvzyJpznh4lvszRHYkcHmaQ0/3KnzvN2yjH1D6w="}
 , {"p":"FatehUllah","n":"vscode-font-switch","r":1,"P":0,"v":"1.0.1","e":"^1.74.0","h":"sha256-DyNgkHxxYLbx2UHlLJvTWgWHiV+P9lyWIl3q5viL0Ek="}
 , {"p":"FedaykinDev","n":"fedaykin-themes","r":1,"P":0,"v":"1.0.2","e":"^1.74.0","h":"sha256-GJw85c7+tLWGa204pK949J3BGS1+DoWz2YA5KTbc+II="}
@@ -2019,7 +2021,7 @@
 , {"p":"FelixAngelov","n":"bloc","r":1,"P":0,"v":"6.8.16","e":"^1.75.0","h":"sha256-cX8F8ebWEIpxOcgpWvHCdIe6IIeLOYQl8o64yVBu3s4="}
 , {"p":"FelixAngelov","n":"mason","r":1,"P":0,"v":"0.1.11","e":"^1.75.0","h":"sha256-DwrXxcvd1u9eKTZ8RwnL9vTDhG/5jKZHiDK0XTOy7dA="}
 , {"p":"FelixIcaza","n":"andromeda","r":1,"P":0,"v":"1.7.1","e":"^1.14.0","h":"sha256-RhLZMfLPRms9MEGnfeP4U7c73oETV7rLw8WxNmX/5pw="}
-, {"p":"FelixSuXP","n":"trae-context","r":1,"P":0,"v":"1.1.0","e":"^1.107.0","h":"sha256-WX89SCGlNRi/K8G7hj+ZKsXEtnLxVop09QmImwJhNJE="}
+, {"p":"FelixSuXP","n":"trae-context","r":1,"P":0,"v":"1.2.0","e":"^1.107.0","h":"sha256-xoZWRxV15IyrBBLtGJ4Q8IxmzH8JQqfA+xnjPbB/4vU="}
 , {"p":"FeraTerra","n":"feraterra-quant","r":1,"P":0,"v":"1.0.1","e":"^1.85.0","h":"sha256-pthiK6u4RtiJZsV0wd0RC1+GLF7uAbcixeAuRZ9PCGo="}
 , {"p":"FernaandoJr","n":"synthwave-remix-min-darker","r":1,"P":0,"v":"2.0.0","e":"^1.94.0","h":"sha256-s0UGEQ9a9SWfu8V7qvUrygPpP9DnHTYefQD8Azs42Bo="}
 , {"p":"FernandoUnger","n":"unger-theme","r":1,"P":0,"v":"0.1.2","e":"^1.22.0","h":"sha256-dE0dvw6xp4lKA9lEh5r9AxyeuTyj09QZn+OHe5SVC3g="}
@@ -2163,7 +2165,7 @@
 , {"p":"GPharand","n":"botmother-prompt-generator","r":1,"P":0,"v":"0.1.1","e":"^1.85.0","h":"sha256-9MtU737FiANN1ywj2ajpAU4Ts946NPj4JxNkuyKNx5Q="}
 , {"p":"Gabodev","n":"minecraft-plugin-development","r":1,"P":0,"v":"1.3.1","e":"^1.127.0","h":"sha256-QWHmqYnz4o2+zQhUXXSfkkEscgW0zNy9FOwZ4NCmRDI="}
 , {"p":"GabrielCordeiro","n":"kit-dev-brasil","r":1,"P":0,"v":"0.3.0","e":"^1.95.0","h":"sha256-FoyKbIvIgt2V1aByqnBJrkblbE4DscYUJMI25s25XNk="}
-, {"p":"GabrielCordeiro","n":"reflect-android","r":1,"P":0,"v":"0.3.1","e":"^1.106.0","h":"sha256-VnMtYs6CGyiMOerLdeBgFXJD26qRo2WB9WEHRDY3LZA="}
+, {"p":"GabrielCordeiro","n":"reflect-android","r":1,"P":0,"v":"0.4.1","e":"^1.106.0","h":"sha256-OtAgkQYpfSCW55ycj8MJ368Nvz+N0fAlUILYnVkyFm0="}
 , {"p":"GabrielDuete","n":"duete-theme","r":1,"P":0,"v":"1.1.6","e":"^1.60.0","h":"sha256-m184jJbO58CR+RzoV4wpnVG1yJVza9fz7dG29OhlXdI="}
 , {"p":"GabrielNordeborn","n":"vscode-rescript-relay","r":1,"P":0,"v":"0.10.0","e":"^1.62.0","h":"sha256-ZNkD5C1DEdIiGXgivHf7IucRxNhpWkCSRSRPGnsi6tA="}
 , {"p":"GabrielPondC","n":"helion-coder-vscode","r":1,"P":0,"v":"0.4.5","e":"^1.90.0","h":"sha256-4epnbjHyfBm/X/TEF0vWMzkmXvt/b7pSMdHgUUXm5I4="}
@@ -2360,7 +2362,7 @@
 , {"p":"GuillaumeCancalon","n":"draw-me-database-pro","r":1,"P":0,"v":"1.1.5","e":"^1.96.0","h":"sha256-h0WRYVKave63aNT3ILLHnsWAAoa6ehFDFgCW5fmR7Gk="}
 , {"p":"GuillaumeRolland","n":"fart-keyboard-fart-machine","r":1,"P":0,"v":"1.0.0","e":"^1.54.0","h":"sha256-OpQBFZQ6tOERNdKQluqM91CAjs1LnsRo+CxR+HzBTgI="}
 , {"p":"GuillaumeRolland","n":"osv-vulnerability-check","r":1,"P":0,"v":"1.0.0","e":"^1.54.0","h":"sha256-bBb/4OCZFie5jZX9WUn8G3i7W7izMcVT8UymD0xI230="}
-, {"p":"GuillermoGarcia","n":"code-context-builder","r":1,"P":0,"v":"0.5.1","e":"^1.95.0","h":"sha256-r6TlkT8lw+ioe6qrjcsPNYYvpOBIiyGhhqT43tIp2eU="}
+, {"p":"GuillermoGarcia","n":"code-context-builder","r":1,"P":0,"v":"0.6.0","e":"^1.95.0","h":"sha256-DAhOGJTKUUiNjkqKYj1ioHDqX5a7V+3OWG5Jgs4RcC4="}
 , {"p":"Guizzz","n":"quartus-assistant","r":1,"P":0,"v":"0.16.5","e":"^1.138.0","h":"sha256-O8wfm95zCy2h7GzHvSq5/zQzi5DS6kn3iHOkYOCV+B4="}
 , {"p":"GulajavaMinistudio","n":"mayukaithemevsc","r":1,"P":0,"v":"3.3.0","e":"^1.92.0","h":"sha256-t+T752IOtr7NYXegB1vihWWM7Ioe4a8TicWSnx8mXyI="}
 , {"p":"GuoZheng","n":"pi-fellow","r":1,"P":0,"v":"0.1.2","e":"^1.100.0","h":"sha256-/vNQf3Cqzo/Zxb/KGwtN28u6fZSenQ89itdAVtSOYig="}
@@ -2565,7 +2567,7 @@
 , {"p":"I-Synergy","n":"aiworkspacemanager","r":1,"P":0,"v":"2026.11216.10145","e":"^1.110.0","h":"sha256-wIeMSghEYmQJf9U2bkVygpROmPw/lDvNkTWJpki7Krg="}
 , {"p":"I-Synergy","n":"aspireworkspace","r":1,"P":0,"v":"2026.11219.10255","e":"^1.110.0","h":"sha256-wHw0e0tXOD6iDyPRI/dTDdW/uRvJk+/itGDTuUsgvEg="}
 , {"p":"I-Synergy","n":"nugetpackagemanager","r":1,"P":0,"v":"2026.11208.12244","e":"^1.110.0","h":"sha256-lyEwP4uhogzN1kz/r8Vbh0f5e7akIBvA8NoKwCRZ9wY="}
-, {"p":"I2FLabs","n":"aevum","r":1,"P":0,"v":"1.7.0","e":"^1.85.0","h":"sha256-1/V+nbaWFp20S/qb/lqU0gl79rWNuCx80auLJtScbnE="}
+, {"p":"I2FLabs","n":"aevum","r":1,"P":0,"v":"1.7.1","e":"^1.85.0","h":"sha256-Zj3pIlBlkGXtA/noKWb6EKoGlu3sm1jhp+PBRUzW8rc="}
 , {"p":"I4cTime","n":"quantum-fluidity-theme","r":1,"P":0,"v":"2.1.0","e":"^1.80.0","h":"sha256-IacnK4R3ZBTicikhaojk/xu+SIZ+orZIHPtgDn+dMV8="}
 , {"p":"IARD-Solutions","n":"iards-solidity-analyzer","r":1,"P":0,"v":"0.3.0","e":"^1.96.0","h":"sha256-KczAkw3i7erKigyChTyLJMUwHxAW2hBxHhQKismVCPM="}
 , {"p":"IBM","n":"apa-extension","r":0,"P":0,"v":"16.1.22606241","e":"^1.99.0","h":"sha256-vyaFRAGW2e9CQ8r/huNyDWxQ/XVzlx6mHzpZWeMxb7E="}
@@ -2667,9 +2669,9 @@
 , {"p":"Infragrid","n":"brick-lang","r":1,"P":0,"v":"0.3.8","e":"^1.85.0","h":"sha256-C/dc0pr753/2L7FyveLPg7NEsmvbiEOpizMcudcuzIk="}
 , {"p":"InsForge","n":"insforge","r":1,"P":0,"v":"0.0.8","e":"^1.85.0","h":"sha256-oTFEQ3SVar/WwJQoXMDmShPV/XB0/oQLJU0+krYNWlU="}
 , {"p":"InsideSQL","n":"sql-assistant","r":1,"P":0,"v":"0.1.0","e":"^1.74.0","h":"sha256-LdEA3OzdCyewHcqc5ltBAfC6a3Xi7SsMgNcGTnZJrp8="}
-, {"p":"Instar","n":"instar","r":1,"P":1,"v":"0.4.0","e":"^1.140.0","h":"sha256-sFTsRZOuEmvg2S9ju7RD1ytEbGrYCoFbwC+Jay76csA="}
-, {"p":"Instar","n":"instar","r":1,"P":2,"v":"0.4.0","e":"^1.140.0","h":"sha256-I+aYy9dsbg+BigoXeQStVQNNeP8yBL3X4gVW8gOi870="}
-, {"p":"Instar","n":"instar","r":1,"P":4,"v":"0.4.0","e":"^1.140.0","h":"sha256-IQni+lbqH1jSRQ8IRGBBODdN4gBN65QczLhQrZcbpVg="}
+, {"p":"Instar","n":"instar","r":1,"P":1,"v":"0.5.0","e":"^1.140.0","h":"sha256-mg7cJ4zmvVRBz5wHHmWmwBrQXaNaRQFU8XYpS26q8jg="}
+, {"p":"Instar","n":"instar","r":1,"P":2,"v":"0.5.0","e":"^1.140.0","h":"sha256-mWCNHRaJLYr+9DfKFBTqIvxEVh5ATLoYXnX5NwIIb9U="}
+, {"p":"Instar","n":"instar","r":1,"P":4,"v":"0.5.0","e":"^1.140.0","h":"sha256-KhKUA4rUQ8CU/KE8OLVk2DDBQZcm0Bee2H9wrLW28WE="}
 , {"p":"InstructedIntelligence","n":"ii-workbench","r":1,"P":0,"v":"0.1.0","e":"^1.102.0","h":"sha256-zjCGVllXwVDUeN271Memm3lXWiQCibPmmguokR9+Clc="}
 , {"p":"InstructedIntelligence","n":"ii-workbench-vscode","r":0,"P":0,"v":"0.1.4","e":"^1.102.0","h":"sha256-TwVUj1Y+xeB21TSYU648PP1stihF0HqydnZ8Ek9L1xg="}
 , {"p":"InstructedIntelligence","n":"ii-workbench-vscode","r":1,"P":0,"v":"0.3.2","e":"^1.102.0","h":"sha256-9OMy4x8e01r1KMNDP2eg2PVz9NbMHbKD0y45mMbXDEY="}
@@ -2827,7 +2829,7 @@
 , {"p":"Jenkey2011","n":"comate-chat-toolkit","r":1,"P":0,"v":"1.6.1","e":"^1.85.0","h":"sha256-undCkuDV4DqBtpquLd3usm2NMmu2dp+J3LEtF3GOG0o="}
 , {"p":"JenuelDevOfficial","n":"neutralflow","r":1,"P":0,"v":"1.5.4","e":"^1.63.0","h":"sha256-5BRKeysBWB7IIdfLUvuiAhzA3WWKnD2bqEyHUwk9IJ4="}
 , {"p":"JeremyFail","n":"swipeclock-scripting","r":1,"P":0,"v":"1.1.5","e":"^1.74.0","h":"sha256-1WxvauR7kzba5GcYotbA9bpE6mXbca5+LbKUoW1cB3s="}
-, {"p":"JeremyJeanne","n":"ditacraft","r":1,"P":0,"v":"0.12.0","e":"^1.125.0","h":"sha256-1u5GVVc1R9cBeKhPJAUVbGMJ0TSh94mf28oj0lE/iDA="}
+, {"p":"JeremyJeanne","n":"ditacraft","r":1,"P":0,"v":"0.12.1","e":"^1.125.0","h":"sha256-CxC7RrQqsdpjZBFOthAjmWu8pp4wJLQ5SsctY3X+gBA="}
 , {"p":"JeremySu0818","n":"auto-commit","r":1,"P":0,"v":"1.0.6","e":"^1.80.0","h":"sha256-uhcph9zbZeN+JxJVJCOeVkTs3bG6sHvJORf0xSG8uxA="}
 , {"p":"JeremySu0818","n":"commit-copilot","r":1,"P":0,"v":"1.25.1","e":"^1.101.0","h":"sha256-VVm7XIZCoTLDvRBmbKLIB5+1HgNV+WAbN3jaiVEsgFU="}
 , {"p":"Jeronimo-self-dev","n":"smart-color-picker","r":1,"P":0,"v":"2.8.91","e":"^1.74.0","h":"sha256-FRmefEYfSbzQ8aop9o14XCQrHLyIkRMmiGDBDptVnGA="}
@@ -2840,6 +2842,9 @@
 , {"p":"JetBrains","n":"datagrip-server","r":1,"P":2,"v":"0.0.247","e":"^1.105.1","h":"sha256-CU1EeL5FtmQStbqtbVheA4QJID/Z5nainFOG6vfWr44="}
 , {"p":"JetBrains","n":"datagrip-server","r":1,"P":4,"v":"0.0.247","e":"^1.105.1","h":"sha256-h1Gxc8NTYaAaB9cL3gHy/0qDA1q4ql8gKLM5bIoKrfA="}
 , {"p":"JetBrains","n":"gnosis","r":0,"P":0,"v":"0.3.15","e":"^1.85.0","h":"sha256-AIloFP5enEcr/P5oHmmm1JEr6XEmnMvSua9Br1DgQmo="}
+, {"p":"JetBrains","n":"goland-server","r":1,"P":1,"v":"0.0.240","e":"^1.105.1","h":"sha256-dBWCOktJ8gfcRuyscpyTDJZYxqL79NC7iA0Hi9za0kg="}
+, {"p":"JetBrains","n":"goland-server","r":1,"P":2,"v":"0.0.240","e":"^1.105.1","h":"sha256-Ur5tuqHivJMJSK6gKAkOMO86klG19UfSr/5sPpxT+Eo="}
+, {"p":"JetBrains","n":"goland-server","r":1,"P":4,"v":"0.0.240","e":"^1.105.1","h":"sha256-RWBC4M3XwrwNXBBB6Le4qXuwXreVsj6PgKhmOVxbrug="}
 , {"p":"JetBrains","n":"hexana-wasm","r":1,"P":0,"v":"0.14.0","e":"^1.102.0","h":"sha256-fsf8fBmTrtEQcVTARJ9L1K34XEbj83OTHtvNfQ9c6LI="}
 , {"p":"JetBrains","n":"intellij-server","r":0,"P":1,"v":"1.0.253","e":"^1.105.1","h":"sha256-BluPj0vdBGyKtrSQ1mn23C3XekLCTgvYDfTKZxqgRWs="}
 , {"p":"JetBrains","n":"intellij-server","r":0,"P":2,"v":"1.0.253","e":"^1.105.1","h":"sha256-Q69Q6zrV4qa6YhZ9s+kTmMWDg3V2UU0VedsHNjjY8fg="}
@@ -2930,7 +2935,7 @@
 , {"p":"JoyalJames","n":"gitmerge-vscode","r":1,"P":0,"v":"4.0.7","e":"^1.61.1","h":"sha256-ZaNO3LGCAuUs2k8nwpX8z1i0VgEVFWh3gBZweltvvdc="}
 , {"p":"JoynulAbedinShokal","n":"gitcanvas-visual-git-dashboard","r":1,"P":0,"v":"0.0.18","e":"^1.92.0","h":"sha256-+rylkeF8TgGocWLaVRmKsyMPsV0aWY+SvjYbTiOvnW8="}
 , {"p":"JoynulAbedinShokal","n":"instashare","r":1,"P":0,"v":"0.1.0","e":"^1.125.0","h":"sha256-FINrsAkDx6cB2TIeyOdMFz62tFV6jrt/4t3VPMY3yew="}
-, {"p":"JoynulAbedinShokal","n":"token-eater-dashboard","r":1,"P":0,"v":"0.4.11","e":"^1.92.0","h":"sha256-JoltjsF077/b3tU7qaoIrgaYdmAIMAi4qyGO2QKLZL8="}
+, {"p":"JoynulAbedinShokal","n":"token-eater-dashboard","r":1,"P":0,"v":"0.4.12","e":"^1.92.0","h":"sha256-Grfl8sUpErRTaE8SBPHrx+jFxdTfrPeIwqGVR4lFnAE="}
 , {"p":"JrDev","n":"vsc-theme-generator","r":1,"P":0,"v":"0.2.5","e":"^1.85.0","h":"sha256-NDMwONIjN6Qz+B2lAulLR7coTWWVVJytGN8mJOQwchE="}
 , {"p":"JsonKit","n":"gitlabtool","r":1,"P":0,"v":"1.0.0","e":"^1.74.0","h":"sha256-ATDd0N4TDc4tq1QZEIEIfZ5KfcBKFegN6Xpa4Ri6IY0="}
 , {"p":"JsonKit4039","n":"gitlabtool","r":1,"P":0,"v":"1.4.0","e":"^1.74.0","h":"sha256-p5VpRUdeX7TYuFkdASdJkWLyy36Hrnlyh4WXtNLltYs="}
@@ -2985,8 +2990,8 @@
 , {"p":"KT-vscode","n":"codemist","r":1,"P":0,"v":"0.0.6","e":"^1.85.0","h":"sha256-vf3CTo8dcuY6gmZxdspSjHVuSVV1EOwo6+NWhzTkUS0="}
 , {"p":"KTernAI","n":"codegenie","r":1,"P":0,"v":"1.1.3","e":"^1.84.0","h":"sha256-hQLwQs2+/0iRkarMIu/C9ZLC9cpdmnZYS6DT2TaMedE="}
 , {"p":"KTernAI","n":"codegenie-agent","r":1,"P":0,"v":"2.2.17","e":"^1.105.1","h":"sha256-sKM2Bp5bRE5Er1g1ciYci8GQRq2BrbymJtWNWFKfbLk="}
-, {"p":"KTernAI","n":"codegenie-agent","r":1,"P":1,"v":"2.3.5","e":"^1.105.1","h":"sha256-7LxWFxu/2ZxwwhTvGgIOJzQjd5JtGOYNcASx3296VkE="}
-, {"p":"KTernAI","n":"codegenie-agent","r":1,"P":4,"v":"2.3.5","e":"^1.105.1","h":"sha256-w2/hk6881Vn2SDHBKF8OAcs29kBSA7hM7Qfz1uy2ViE="}
+, {"p":"KTernAI","n":"codegenie-agent","r":1,"P":1,"v":"2.3.7","e":"^1.105.1","h":"sha256-VXbqBLxRMy3TuSIfW0ds+wEfGlYKau6B7xB0Vge+aSQ="}
+, {"p":"KTernAI","n":"codegenie-agent","r":1,"P":4,"v":"2.3.7","e":"^1.105.1","h":"sha256-6cbl7/Biu2l8U9mWEg6FhcpOUKMpMlPo+4GZF5qOSqo="}
 , {"p":"KTernAI","n":"ktern-workflow-studio","r":1,"P":0,"v":"1.1.0","e":"^1.80.0","h":"sha256-a5NSzkXtOPaMzmn343KmVVYemoLmQPzngVA4c21v4nw="}
 , {"p":"KVN217","n":"rmd-params-injector","r":1,"P":0,"v":"1.1.1","e":"^1.85.0","h":"sha256-rgxcQ2Uw6yeoEd4syCD7JsY0E2I+Z9V2vKcyW3AtVoo="}
 , {"p":"KWARC","n":"flams","r":1,"P":0,"v":"0.0.6","e":"^1.94.0","h":"sha256-ErteVwkEmZtKko65LmYO4Ot+zMxeaN0zNLcLizvshIE="}
@@ -3674,11 +3679,11 @@
 , {"p":"MariusvanWijk-JoppeKoers","n":"codam-norminette-3","r":1,"P":0,"v":"4.7.0","e":"^1.35.0","h":"sha256-9KV+3P1NnsHHky0tS4FZIvUduuVtzTcN+D5aYbu7t8s="}
 , {"p":"MariuszCzyrnek","n":"aveva-platform-import","r":1,"P":0,"v":"1.4.0","e":"^1.95.0","h":"sha256-NoMSP+ZOki57hCWB8WbwM78xih/dNJR8nyCcpltzJvk="}
 , {"p":"MariuszCzyrnek","n":"emerson-import","r":1,"P":0,"v":"1.8.0","e":"^1.95.0","h":"sha256-N/oO8wMK+56l63J5WawezBT3m6HxeQyDxxLSnBfGx6Q="}
-, {"p":"MariuszCzyrnek","n":"melsec-import","r":1,"P":0,"v":"2.8.0","e":"^1.95.0","h":"sha256-7N8y/sdv9BdHIZEjR9sQGBm9GQNgPWAFuUkVv6u3iQQ="}
+, {"p":"MariuszCzyrnek","n":"melsec-import","r":1,"P":0,"v":"2.10.0","e":"^1.95.0","h":"sha256-2P7vRewzFsjYpW5JcYwLTwLnW5rZvRCJX9ihtZ+XkT0="}
 , {"p":"MariuszCzyrnek","n":"pvmanage","r":1,"P":0,"v":"1.0.0","e":"^1.95.0","h":"sha256-fWQ9VYCRsuNVwpV8nw+QAA6ZdlTXDyN4Oxy8ZvMGg9g="}
 , {"p":"MariuszCzyrnek","n":"step7-import","r":1,"P":0,"v":"3.8.0","e":"^1.95.0","h":"sha256-dE0AFCaltq74vnL2smYHSz7OKWsSSoVfSu6Vtdy3RL4="}
 , {"p":"MariuszCzyrnek","n":"tia-import","r":1,"P":0,"v":"4.18.0","e":"^1.95.0","h":"sha256-8tSJ4DOyX+A8kD7eYKmMg4gYh9PPW3R2ISksKAi+pHk="}
-, {"p":"MariuszCzyrnek","n":"tia-viewer","r":1,"P":0,"v":"2.12.0","e":"^1.95.0","h":"sha256-/sbJdlSi5zQ8c0SrxjWKyOORZqN5txI6Thqv9NxzWpA="}
+, {"p":"MariuszCzyrnek","n":"tia-viewer","r":1,"P":0,"v":"2.13.0","e":"^1.95.0","h":"sha256-LBPbKCxeCJx73aHkT4TV/aAGAINj/ceRNT31Zq9Ezt8="}
 , {"p":"MariuszCzyrnek","n":"wincc-classic-import","r":1,"P":0,"v":"1.5.0","e":"^1.95.0","h":"sha256-ObHuKgfGchD2GfLaox6HgCWbA371MhrBZ0S5Xq3Tni4="}
 , {"p":"MarkHoo","n":"manim-liveview","r":1,"P":0,"v":"1.0.0","e":"^1.92.0","h":"sha256-Sc+h/f1zXd9QSYD8s3jx2lA7nmaWDy8gqUm5pSTT9Oc="}
 , {"p":"MarkHoo","n":"manim-runner","r":1,"P":0,"v":"1.0.0","e":"^1.92.0","h":"sha256-D1KRLLKTQRI/FSljxg3SlIxFpJz2rj0g7BKAFqvIGT4="}
@@ -3695,7 +3700,7 @@
 , {"p":"MarliRukmana","n":"omni-coder","r":1,"P":0,"v":"0.37.1","e":"^1.95.0","h":"sha256-tUhRqCEj0p3y+a4yD7I67YMA8cCjxiMQ+JkoVfzVsjQ="}
 , {"p":"MarlinFirmware","n":"auto-build","r":1,"P":0,"v":"2.1.87","e":"^1.63.0","h":"sha256-qt6HOmMBLVuY+QI1b88CwAjCa5jDDAI5zkD2f8cjNvQ="}
 , {"p":"Marlodev","n":"ganbaru","r":1,"P":0,"v":"1.0.0","e":"^1.95.0","h":"sha256-rUs4TAiO4h+a93hFheJU5j+LJvSsbjTiwLzq5/+UbxA="}
-, {"p":"MaroonedSoftware","n":"contractkit-vscode-extension","r":1,"P":0,"v":"0.14.25","e":"^1.105.1","h":"sha256-sMelaKxpqSuHL1kQsZ7rIamcDdPRf+49HdTCylNbxEc="}
+, {"p":"MaroonedSoftware","n":"contractkit-vscode-extension","r":1,"P":0,"v":"0.14.26","e":"^1.105.1","h":"sha256-RLI9mThgicxlSaDk5jGI2GF+WnZiJ/s28peCOci2Soo="}
 , {"p":"MarretaTeam","n":"marretalang","r":1,"P":0,"v":"0.2.21","e":"^1.80.0","h":"sha256-fe98OuFC8JdFve7fUFoAKMZQlIPNMCDCTZ4WwkgWsp4="}
 , {"p":"MarsCode","n":"marscode-extension","r":1,"P":0,"v":"1.1.1","e":"^1.67.0","h":"sha256-7wEL6uuojvFWDBQgvimNE/0g/+eKHlyagFWJnf/Ns5U="}
 , {"p":"MarselOtska","n":"melopita","r":1,"P":0,"v":"0.1.28","e":"^1.95.0","h":"sha256-4sUrRV97rugmUWG6rFAAwHSBbK6Qo7hJ1s2QzERXW5I="}
@@ -4175,9 +4180,9 @@
 , {"p":"Nimblesite","n":"basilisk","r":1,"P":1,"v":"0.41.1","e":"^1.99.0","h":"sha256-9cu70jV518/DbhP1WXnsLISPGzFu5AGEvwj+jCYbaSg="}
 , {"p":"Nimblesite","n":"basilisk","r":1,"P":2,"v":"0.41.1","e":"^1.99.0","h":"sha256-C5jvikRrT2S88PH4IGmWMhB0+N2dUNAMYV9T56bMvm0="}
 , {"p":"Nimblesite","n":"basilisk","r":1,"P":4,"v":"0.41.1","e":"^1.99.0","h":"sha256-7I6W6ikr6iQmpWzEdXtWSLUZUZfmfBHTeODBqTuhB44="}
-, {"p":"Nimblesite","n":"deslop-live","r":1,"P":1,"v":"0.53.2","e":"^1.134.0","h":"sha256-GY0NyX5SQ1NS/plwCWASH7JcgpAhIrfGUScOZyBdgyw="}
-, {"p":"Nimblesite","n":"deslop-live","r":1,"P":2,"v":"0.53.2","e":"^1.134.0","h":"sha256-DgAy6RCd5Vm1IW9NJaaONUz/nAZqZ4vVDj3su6ye7q0="}
-, {"p":"Nimblesite","n":"deslop-live","r":1,"P":4,"v":"0.53.2","e":"^1.134.0","h":"sha256-+a2czsZhdigh5G2JdOFbFM1Mv3V6Zy78QyQIvVg85h8="}
+, {"p":"Nimblesite","n":"deslop-live","r":1,"P":1,"v":"0.54.0","e":"^1.134.0","h":"sha256-IIlE/j6d8Jm9uDwWBwn15y8/hmq0jwG5LtdCXWkKteM="}
+, {"p":"Nimblesite","n":"deslop-live","r":1,"P":2,"v":"0.54.0","e":"^1.134.0","h":"sha256-OfiNqDPqfxEpHxWQVW8cb4qGKAMS2/kY5cKhGiIpGE8="}
+, {"p":"Nimblesite","n":"deslop-live","r":1,"P":4,"v":"0.54.0","e":"^1.134.0","h":"sha256-Xnd3MLPGfRB8teLX9HR/qCfwNaASjwyvUlH2FVgq0t4="}
 , {"p":"Nimblesite","n":"diffr","r":1,"P":0,"v":"0.3.0","e":"^1.85.0","h":"sha256-ynVGFDX1G8bApLF6PpT1yO5hY4QzamxpExOrn7ShQCo="}
 , {"p":"Nimblesite","n":"napper","r":1,"P":1,"v":"0.13.7","e":"^1.99.0","h":"sha256-H3GjrpyZ3LlCrark8YFa9iLh3W823u25ezTpSJY5KW8="}
 , {"p":"Nimblesite","n":"napper","r":1,"P":2,"v":"0.13.7","e":"^1.99.0","h":"sha256-rIPHJbqpl6hBIYBvlREq5XTaxNGAEoHQvfgzmTWzrgg="}
@@ -4381,7 +4386,7 @@
 , {"p":"OpenCJ","n":"cangjie","r":1,"P":0,"v":"0.3.0","e":"^1.65.0","h":"sha256-AsUTN6lOa3jqas47OMJ8BLWnxtLxKqSMtlI5FQiQiZs="}
 , {"p":"OpenFGA","n":"openfga-vscode","r":1,"P":0,"v":"0.2.31","e":"^1.75.0","h":"sha256-QwzfJnEMLv6KQty5JGncZoysBEoYHTa+OOVaZAvpUDs="}
 , {"p":"OpenMasons","n":"alighieri","r":1,"P":0,"v":"0.1.2","e":"^1.90.0","h":"sha256-ahZrZVinUCkG0v5kZYFuyRcl6joUyLZZoMMtvGwhu9Q="}
-, {"p":"OpenModelica","n":"metamodelica-language-server","r":1,"P":0,"v":"0.3.1","e":"^1.125.0","h":"sha256-nbWb1XTX/8Nnm6Js+kpEjiP02gVm+JqBZ6DuDnieQlw="}
+, {"p":"OpenModelica","n":"metamodelica-language-server","r":1,"P":0,"v":"0.4.0","e":"^1.136.0","h":"sha256-Ne2rO/T4GXNsOwnPgehUHUxlZFV82oyM24+octSLviI="}
 , {"p":"OpenModelica","n":"modelica-language-server","r":1,"P":0,"v":"0.3.9","e":"^1.91.0","h":"sha256-Q0GImGOy/fSwpAO1Xt3dT9wLJMsJKcQL8SJC9Nf62XA="}
 , {"p":"OpenOtter","n":"ai-embedded-system-helper","r":1,"P":0,"v":"0.2.0","e":"^1.85.0","h":"sha256-IuQW/fxOnQgM44y8TFkAXL5wk23MdIY+rbWyRFHyWd8="}
 , {"p":"OpenTofu","n":"vscode-opentofu","r":1,"P":1,"v":"0.6.3","e":"^1.88.0","h":"sha256-7Qy9W4hpt63MXx2PzsXOVzueRvTlfsxmw9U1djo6hf0="}
@@ -4474,7 +4479,7 @@
 , {"p":"PRYSKY-Studio","n":"ai-agent-remote-control","r":1,"P":0,"v":"2.0.29","e":"^1.85.0","h":"sha256-aiewhVj9rTaZ5kY5mOLNkyXbwKjudgiBPrKeoGEPTXw="}
 , {"p":"PRYSKY-Studio","n":"ai-agent-remote-control-ja","r":1,"P":0,"v":"2.0.25","e":"^1.85.0","h":"sha256-r71xLUnhj8zQP8h31ctwEoSUqeBFcq1uAVnURlbJHr0="}
 , {"p":"PRYSKY-Studio","n":"ai-agent-remote-control-zh","r":1,"P":0,"v":"2.0.25","e":"^1.85.0","h":"sha256-6nuu7J2/6639OfcyikkDznGOv3DCydZ2K8cs503O6sU="}
-, {"p":"PRYSKY-Studio","n":"ai-multi-chat","r":1,"P":0,"v":"1.1.19","e":"^1.85.0","h":"sha256-aVD3jndlgQ/4Zrfyi7nBohePDFgRAhvV72JzK3k2G0k="}
+, {"p":"PRYSKY-Studio","n":"ai-multi-chat","r":1,"P":0,"v":"1.1.23","e":"^1.85.0","h":"sha256-so1fzzOGEsDfSApqYDODOv+VdqUUVF4fh6Tj0xJUSa0="}
 , {"p":"PRYSKY-Studio","n":"ai-multi-chat-es","r":1,"P":0,"v":"1.1.19","e":"^1.85.0","h":"sha256-iizCsRav1gbRkFlYX0VgReSzIh7MpY9F+A18VF25FSo="}
 , {"p":"PRYSKY-Studio","n":"ai-multi-chat-zh","r":1,"P":0,"v":"1.1.22","e":"^1.85.0","h":"sha256-ORc7QRwdWTQrd5DHJMeXuIYHXjHp//HhS/ls9JiLtR0="}
 , {"p":"PRYSKY-Studio","n":"cloak-env-secrets","r":1,"P":0,"v":"1.1.15","e":"^1.85.0","h":"sha256-WMX425j19t8HebvR7WFx3WLy6ppLPrneyqRFAt/daok="}
@@ -5230,7 +5235,7 @@
 , {"p":"RandyNorthrup","n":"muse-spark-code","r":1,"P":4,"v":"0.19.3","e":"^1.99.0","h":"sha256-hd88CaR4MpaapLcHym/OmEFaOt/e0xEatVXDdV4pJUM="}
 , {"p":"Rapdog","n":"kiro-lsp-mcp","r":1,"P":0,"v":"1.0.6","e":"^1.97.0","h":"sha256-yoJmafM067T0S4HaCH9khHUWpzghoOSfOpFBVKjVPGM="}
 , {"p":"Raphina-core-12","n":"greapflash","r":1,"P":0,"v":"1.1.1","e":"^1.85.0","h":"sha256-kCoFlq0efwYvR5ZWP/Ut3ne6ymJx9laJX0DNSdzg+CU="}
-, {"p":"RappaDevLLC","n":"pelcrow-vscode","r":1,"P":0,"v":"0.1.8","e":"^1.95.0","h":"sha256-xrQmpjKgoTbZcdYoZD85Ces/2S8gvW6bcDoLP8z9Txk="}
+, {"p":"RappaDevLLC","n":"pelcrow-vscode","r":1,"P":0,"v":"0.1.9","e":"^1.95.0","h":"sha256-zd2jFskN24Zdkgegjv+D0jOiSKciJvQifa4hl7dzB5k="}
 , {"p":"RashikTuladhar","n":"sql-buddy","r":1,"P":0,"v":"0.13.4","e":"^1.90.0","h":"sha256-Tl7H1LRj4ngtHvUgWmITMm97ZECiXI+L+3+Q1NtMQ6E="}
 , {"p":"Raven-Book","n":"tweers-tools","r":1,"P":0,"v":"0.0.27","e":"^1.85.0","h":"sha256-SjF9DNIP1GivOnxkMGpfv9KtaBs2OZckx8pQixk9pCc="}
 , {"p":"RavenscroftSoftware","n":"md-hypothesis-sync","r":1,"P":0,"v":"0.0.2","e":"^1.74.0","h":"sha256-3fGb9mAeJGXZJbcoFA7MkVpFfy0jxN4DUZ9XjtyYAxs="}
@@ -5654,12 +5659,12 @@
 , {"p":"RenesasElectronicsCorporation","n":"renesas-smart-browser","r":1,"P":0,"v":"1.8.0","e":"^1.93.0","h":"sha256-wK6JV/KJEEDk+7ufqsTbjAu/Ev4d3kv1h/I+TlNFKFQ="}
 , {"p":"RenesasElectronicsCorporation","n":"renesas-smart-manual","r":1,"P":0,"v":"1.15.1","e":"^1.93.0","h":"sha256-j0EEZnQzLoHXEiXAb7EEGeI7ouGYA+Dk80s+9pPV45E="}
 , {"p":"RenesasElectronicsCorporation","n":"renesasconfigurationscriptmanager","r":0,"P":0,"v":"0.2.6","e":"^1.98.0","h":"sha256-ZgB/1y3LF2ZtDL3OAZTTvOJwNWwalSC1fBVngtaXFHA="}
-, {"p":"RenesasElectronicsCorporation","n":"renesasconfigurationscriptmanager","r":1,"P":0,"v":"1.0.0","e":"^1.98.0","h":"sha256-takzrk7XoRt3be8LbBO9BhYoxhmiLzl/DOoUL0G0VF4="}
+, {"p":"RenesasElectronicsCorporation","n":"renesasconfigurationscriptmanager","r":1,"P":0,"v":"1.1.0","e":"^1.98.0","h":"sha256-7ig2So4JEgXtj/xVG54bwT313kTN+MfKxMGSlziLRi8="}
 , {"p":"RenesasElectronicsCorporation","n":"renesaspowerprofiler","r":0,"P":0,"v":"0.2.6","e":"^1.98.0","h":"sha256-rc2mw26UDce4axxPCL+Mx3YpEAbk1BYsGZFtfs+cKL8="}
 , {"p":"RenesasElectronicsCorporation","n":"renesaspowerprofiler","r":1,"P":0,"v":"1.1.0","e":"^1.102.0","h":"sha256-zYryas8mcT9dxi+Oi+RNNtOH9fBXJ7wwdpe6vuqzIIs="}
 , {"p":"RenesasElectronicsCorporation","n":"renesasrfmaster","r":0,"P":0,"v":"0.2.6","e":"^1.98.0","h":"sha256-r56zBTuJEiJl7t+cPGcPseUbcZHy2Cwo5iENDB/YX9k="}
 , {"p":"RenesasElectronicsCorporation","n":"renesasrfmaster","r":1,"P":0,"v":"1.0.0","e":"^1.98.0","h":"sha256-FRqLJmZqXTjPvv7eTyqyG+wMRZ/GjMEphBXvbPywF9M="}
-, {"p":"Reportms","n":"report-ms-extension","r":1,"P":0,"v":"0.0.55","e":"^1.104.0","h":"sha256-OhV/3Kmqy+PbCYvMc25YfxzfBcrRQ3Y6D6PghpLccNA="}
+, {"p":"Reportms","n":"report-ms-extension","r":1,"P":0,"v":"0.0.57","e":"^1.104.0","h":"sha256-Nh5b/Xi+Z0WbFLDU4Td/STGB4mfrgZI6T4k/Ibm5iYY="}
 , {"p":"ReprEng","n":"csv","r":1,"P":0,"v":"1.5.2","e":"^1.70.0","h":"sha256-jj3AFhUs5G7Fe8XAqTFE5EKzlqS8/0BoHvh/OwbcihA="}
 , {"p":"ReqScope","n":"reqscope","r":1,"P":0,"v":"1.3.0","e":"^1.134.0","h":"sha256-KzUtljVqlt5JCvt0xB5cU0fon+Tbh9S1trrg81kjG4s="}
 , {"p":"ResatCanerBas","n":"reveal-unicode-poisoning","r":1,"P":0,"v":"0.1.0","e":"^1.85.0","h":"sha256-3EV6zG42BNqcJoSEejfwuvl/yrQRewjl2akg8R9Mi6k="}
@@ -6202,8 +6207,8 @@
 , {"p":"SimKDT","n":"project-zomboid-scripts","r":1,"P":0,"v":"1.13.0","e":"^1.105.0","h":"sha256-IyR185585Q8BiLW1nKFywJwlx692F3QNZIf5GqDZ1cU="}
 , {"p":"SimPleased","n":"jsdoc-openapi-yaml","r":1,"P":0,"v":"1.0.0","e":"^1.60.0","h":"sha256-fMBTWSqDhIt+jr69YLeVCH7inRZXhI9lehmuZyCOMQU="}
 , {"p":"Simamiemie","n":"xyaml-support","r":1,"P":0,"v":"0.4.0","e":"^1.83.0","h":"sha256-Q3R+iUwCQP8dkIOLs01g9LGSAhV41mZCP9ET6CbY2Qg="}
-, {"p":"SimonDosda","n":"ottr","r":1,"P":1,"v":"0.9.4","e":"^1.90.0","h":"sha256-cAGstUvF2RTCFA3kaR4Timi/dbOrkq1boYqX5Iz14PE="}
-, {"p":"SimonDosda","n":"ottr","r":1,"P":4,"v":"0.9.4","e":"^1.90.0","h":"sha256-CcyuBonUCtWEYtPbSROpoudzQTOREtfZZnlaJO4d3qg="}
+, {"p":"SimonDosda","n":"ottr","r":1,"P":1,"v":"0.10.0","e":"^1.90.0","h":"sha256-2Ty7PZpAn72mL3lixN/a8ZCPgi7QSgxb7P13Qc8hOQo="}
+, {"p":"SimonDosda","n":"ottr","r":1,"P":4,"v":"0.10.0","e":"^1.90.0","h":"sha256-/xLTKDPC3gEE4g7tZqF6/Z0QH4B35DKuiOxdOeBv6bc="}
 , {"p":"SimpleCyber","n":"antigravity-model-quota","r":1,"P":0,"v":"1.0.2","e":"^1.90.0","h":"sha256-+fxZWz1Q3//68JrCaftiLbQ0AtKx/m0f3urQmnaMJ2Y="}
 , {"p":"SimpleLocalize","n":"simplelocalize","r":1,"P":0,"v":"1.2.2","e":"^1.93.1","h":"sha256-9JeE81jRdj9x47sAaYjC4DFg1I0v2Vk1tReeoouQ0VY="}
 , {"p":"SimplyDanny","n":"modelica","r":1,"P":0,"v":"0.0.4","e":"^1.5.0","h":"sha256-32y0MioZp7Tdvc4qeN5rUeL4CAJIY27y+PjW0gNscNI="}
@@ -6540,6 +6545,7 @@
 , {"p":"Tayari24","n":"lottie-view","r":1,"P":0,"v":"1.0.0","e":"^1.85.0","h":"sha256-LvYEAhwh5uNHLn1rREl28dLMcOVyW7mv18UCOlQcq1Q="}
 , {"p":"Tchoupinax","n":"tilt","r":1,"P":0,"v":"1.0.9","e":"^1.35.0","h":"sha256-xK5rL5yRBO4+ZAPftmWtI7MxIhjQ/JBBRBky8ogg7BE="}
 , {"p":"Tcode-Motion","n":"techscript","r":1,"P":0,"v":"2.0.4","e":"^1.75.0","h":"sha256-YbUFtXBTGyynJSQ5o9zRpSeVZwApT0cL/dTXizTnZsg="}
+, {"p":"Team-UIF","n":"vscode-uif-plugin","r":1,"P":0,"v":"2.0.0","e":"^1.90.0","h":"sha256-rm2gCH5SYiBtWoj+BT79N4nlbnZOWYdWmY+eH2hmumY="}
 , {"p":"TeamDman","n":"super-factory-manager-language","r":1,"P":0,"v":"0.0.14","e":"^1.0.0","h":"sha256-jp4UaXuKM31g3tr5Q2/bsO34dEUAKTQbyqso4Cb0Cmk="}
 , {"p":"TeamHub","n":"teamhub","r":1,"P":0,"v":"19.0.6","e":"^1.70.0","h":"sha256-UwjhiScK/8dRJObDDTnohDIL9KZJ321C/7mljiFfcZA="}
 , {"p":"Teamon","n":"vscode-feather-viewer","r":1,"P":0,"v":"0.0.3","e":"^1.50.0","h":"sha256-2Gs1rKcam3QK0uUO/0EAsZ/owSmGqtnkMEHQtI/WRQE="}
@@ -6836,7 +6842,7 @@
 , {"p":"VMware","n":"vscode-boot-dev-pack","r":1,"P":0,"v":"0.2.2","e":"^1.26.0","h":"sha256-mejbm4l8SkdtkIxY5ZJHjGpqEI8F0qwsr3naV0frFV4="}
 , {"p":"VMware","n":"vscode-bosh","r":0,"P":0,"v":"2.0.2026122200","e":"^1.75.0","h":"sha256-tHfGSnCTSl+KbFHo0haPoPd2fMD0wn99jLJMhJvRsFU="}
 , {"p":"VMware","n":"vscode-bosh","r":1,"P":0,"v":"1.55.0","e":"^1.75.0","h":"sha256-3SRS1ZGn0+6GdgeKYr+hirJgHyoMCqF6JZgw7Gd39QQ="}
-, {"p":"VMware","n":"vscode-concourse","r":0,"P":0,"v":"2.0.2026122200","e":"^1.75.0","h":"sha256-FbKL8Hcz+GYxelQsQoqh6vL8YaxXV/NfPXHcYhCd5CE="}
+, {"p":"VMware","n":"vscode-concourse","r":0,"P":0,"v":"2.0.2026122600","e":"^1.75.0","h":"sha256-dUYjAByJLG9M3XcMjmOiPwp8iK8JEyJXxJQ0G2xlg3Y="}
 , {"p":"VMware","n":"vscode-concourse","r":1,"P":0,"v":"1.56.0","e":"^1.75.0","h":"sha256-gq0k9FPAQxZX40d2lz5NsdVKgPhfAlPGq04//oOQxOo="}
 , {"p":"VMware","n":"vscode-manifest-yaml","r":0,"P":0,"v":"2.0.2026122200","e":"^1.75.0","h":"sha256-z4KosDqtkSuU/ZioesoqCsdL1A9cFoiONLR2LaEfUpg="}
 , {"p":"VMware","n":"vscode-manifest-yaml","r":1,"P":0,"v":"1.56.0","e":"^1.75.0","h":"sha256-nzYIyh0V1KoA/6dRZrGfSz6784S+9cYf3UbZ8NVpSNM="}
@@ -7102,6 +7108,7 @@
 , {"p":"WorkatoLabs","n":"recipe-visualizer","r":1,"P":0,"v":"1.1.0","e":"^1.85.0","h":"sha256-/gWlSS7lPubdpxupVrBdoixCTge9m+2Smcpt6TOk6oY="}
 , {"p":"Workbalance","n":"raptor-codex","r":1,"P":0,"v":"1.0.4","e":"^1.95.0","h":"sha256-9jg5e2B0jI9wgttFXL5NtNh/mBYu4mc7woitPDrhr/U="}
 , {"p":"WorkflowConfig","n":"claude-workflow-builder","r":1,"P":0,"v":"1.27.0","e":"^1.85.0","h":"sha256-9SNeNzzpldTHNOfIDKC6puQUMZ4Fws2Ad6dst8qcx60="}
+, {"p":"Wovalab","n":"tdms-viewer","r":0,"P":0,"v":"0.8.506","e":"^1.85.0","h":"sha256-t1WofDnUQF84CoHxevSxrl9W5uo+j/w4suGoZ/AxYV8="}
 , {"p":"Wovalab","n":"tdms-viewer","r":1,"P":0,"v":"0.8.0","e":"^1.85.0","h":"sha256-ghNXu90fn+OK8jWEPyqWxD2vSLIsx5cQsa/pJD0LsN4="}
 , {"p":"WrecklessEngineer","n":"tip-of-the-day","r":1,"P":0,"v":"1.7.2","e":"^1.103.0","h":"sha256-ihzYAFSBjxKjWlQw6rJrOQWdqfy2qdxaPDpsyxJ1pwE="}
 , {"p":"WriteTex","n":"writetex-vscode","r":1,"P":0,"v":"0.0.7","e":"^1.80.0","h":"sha256-KDTHzFwn3z+0vxeHRNYcjqXWjeX6L1BdjzA9+nvizpM="}
@@ -7251,6 +7258,9 @@
 , {"p":"YurierHerrera","n":"todo4vcode","r":1,"P":0,"v":"1.4.2","e":"^1.80.0","h":"sha256-tZTWbZ/iwWDDDudPq0N2yR5zYwTUr96/opJZ2ZDM0qs="}
 , {"p":"YusufDVPS","n":"som-str-source-code","r":1,"P":0,"v":"0.0.7","e":"^1.75.0","h":"sha256-yiLmKoSzWpqJxxBjhMXrTceRNYpp01sjnLOHWEr93hM="}
 , {"p":"YusukeAbe","n":"gitinprogress","r":1,"P":0,"v":"0.3.0","e":"^1.105.0","h":"sha256-KQQ5dp7ZH3jG/IXuBW3x5hhZn+8VyULWxYhiCNBhXds="}
+, {"p":"YuvalDunye","n":"gitlands","r":1,"P":1,"v":"0.3.5","e":"^1.90.0","h":"sha256-OYeE7q0ZK3cOlSLT4MrR40Q5vLxa4qt5fxbU6J6ycZY="}
+, {"p":"YuvalDunye","n":"gitlands","r":1,"P":2,"v":"0.3.5","e":"^1.90.0","h":"sha256-xLZhVif7+M9QzFOI8y00cYseKeRqeQeEgo/6J720N1g="}
+, {"p":"YuvalDunye","n":"gitlands","r":1,"P":4,"v":"0.3.5","e":"^1.90.0","h":"sha256-rnqUgxO3P32PvUgP3/ZPtbuysLPCX13YF/F/Ts2Y5LI="}
 , {"p":"YuvrajMakwana","n":"kendo-ui-jquery-components-snippets","r":1,"P":0,"v":"1.0.0","e":"^1.110.0","h":"sha256-h2SAO8hpLby1ZC2XavrZ3y1k667J5ReebRah61PYuNY="}
 , {"p":"YuvrajRastogi","n":"matte-minimal","r":1,"P":0,"v":"1.1.3","e":"^1.90.0","h":"sha256-TXO2zF2n3Bf7uMhripPv8VquWLmH/Av09Ap0lKjE+zg="}
 , {"p":"Yvagacore","n":"antigravity-tepyx-bridge","r":1,"P":0,"v":"2.0.0","e":"^1.80.0","h":"sha256-ZlxC3Kpb/2liJHZVnQsrdNAOwbrpmtj6Np445x6hpvk="}
@@ -7467,9 +7477,9 @@
 , {"p":"abhishek-chougule","n":"xeno-kode","r":1,"P":0,"v":"0.1.45","e":"^1.85.0","h":"sha256-Piw+HQooinzUPWBUT+hS17+ibL1n9MewcKC0BGXca6U="}
 , {"p":"abhishek-mishra","n":"clirecall","r":1,"P":0,"v":"0.0.4","e":"^1.93.0","h":"sha256-HQvFwQ5rfUazUeHl3e+2k5+jp+hVVlVa5j1MJC8sIyM="}
 , {"p":"abhishekbhakat","n":"ralph-loop-for-antigravity","r":1,"P":0,"v":"0.6.4","e":"^1.75.0","h":"sha256-61PXdQccCuAyRDqkV3lJm1D0uBvHUPA4FuAa3NC+JjM="}
-, {"p":"abhishekkundu25","n":"turtle-language-server","r":1,"P":1,"v":"0.26.0","e":"^1.91.0","h":"sha256-n01N+MzavPEcoJ6EriVVw4pDrSeFKO4QHlkfqQlqYfA="}
-, {"p":"abhishekkundu25","n":"turtle-language-server","r":1,"P":2,"v":"0.26.0","e":"^1.91.0","h":"sha256-5WQ4kYkXQACsO3BEGvrzm0srCw1ksofrsH0lk4C8Q4o="}
-, {"p":"abhishekkundu25","n":"turtle-language-server","r":1,"P":4,"v":"0.26.0","e":"^1.91.0","h":"sha256-AsScvulBku7sxJed/BO5Dc4NbA2VcqMf34LlZrjJrTw="}
+, {"p":"abhishekkundu25","n":"turtle-language-server","r":1,"P":1,"v":"0.27.1","e":"^1.91.0","h":"sha256-DYkTA5mq8LPHAuLGtpqkapFoGOWWH5coddQ/CcAb2fU="}
+, {"p":"abhishekkundu25","n":"turtle-language-server","r":1,"P":2,"v":"0.27.1","e":"^1.91.0","h":"sha256-XK5Q4F4+3Sm3+XYSbxDYNR9pHzHBWELBvms8ST5+kUs="}
+, {"p":"abhishekkundu25","n":"turtle-language-server","r":1,"P":4,"v":"0.27.1","e":"^1.91.0","h":"sha256-pYKYQuC0mm65nLCA6VZa3Wp8xkD7edfDCl4Ixql394g="}
 , {"p":"abhishekojha","n":"codepulse-viz","r":1,"P":0,"v":"0.1.1","e":"^1.90.0","h":"sha256-/csryneEjcWWC0WKl+kArMgYNN/O1fkGO6tQ1LSRWsM="}
 , {"p":"abldxtr","n":"convex-snippets","r":1,"P":0,"v":"1.0.0","e":"^1.60.0","h":"sha256-DZzYtgeQVqO158UMGEdZgahclBH/Et/iaiQvtcgB0lY="}
 , {"p":"ablipan","n":"ai-master","r":1,"P":0,"v":"0.1.1","e":"^1.85.0","h":"sha256-tvE7DZcF601FHvrgBAWcf95KeeREkuszWkK4R8TOZ6I="}
@@ -7678,7 +7688,7 @@
 , {"p":"aergic","n":"artizo-kiro","r":1,"P":0,"v":"0.11.9","e":"^1.85.0","h":"sha256-2U7RXHUYZAywkR5mDzduf7Gl+GB2Wev7qLpnpbTesWI="}
 , {"p":"aergic","n":"artizo-trae","r":1,"P":0,"v":"0.9.0","e":"^1.85.0","h":"sha256-CM6lt514SoIxKfywaSx8WkwQ+/dJQp5KjMQIGd51oFc="}
 , {"p":"aergic","n":"artizo-traespike","r":1,"P":0,"v":"0.2.0","e":"^1.85.0","h":"sha256-q0S2Nr/83mbFXnOyQnMMy1qkhgEg25FScddaOCqvHaM="}
-, {"p":"aergic","n":"artizo-vscodium","r":1,"P":0,"v":"0.11.8","e":"^1.85.0","h":"sha256-d+0QupLvfSdMzs7U+u8GgjKHVJS66Erl8jpdazufqUw="}
+, {"p":"aergic","n":"artizo-vscodium","r":1,"P":0,"v":"0.11.9","e":"^1.85.0","h":"sha256-3DoQdVh0gNJ/L/rhNzvQy76/cEhL6GSTb42L8hQJVoI="}
 , {"p":"aergic","n":"artizo-windsurf","r":1,"P":0,"v":"0.0.3","e":"^1.85.0","h":"sha256-59xVL+69gZ/V98+JzEnkHTM/dEEgBkl9y9E2jcbgrNM="}
 , {"p":"aergic","n":"zygos-kiro","r":1,"P":0,"v":"0.10.0","e":"^1.96.0","h":"sha256-Q2GQK+MGIXVN/q2XUgl9avZe9EOxsCDc03YBq0mI2GE="}
 , {"p":"aergic","n":"zygos-vscodium","r":1,"P":0,"v":"0.10.2","e":"^1.96.0","h":"sha256-9pRoAEYm1c3EwKKongUBLmFgCKYMFYmSNQZp5wg9hR4="}
@@ -7692,7 +7702,7 @@
 , {"p":"aessi","n":"vscode-theme-tm2020","r":1,"P":0,"v":"1.0.1","e":"^1.85.0","h":"sha256-B80HpW2RLhYuhCR7Vpz3vO2i42mp9AuXjJp4fokKUS8="}
 , {"p":"aesthenixai","n":"aesthenixai","r":1,"P":0,"v":"0.3.0","e":"^1.85.0","h":"sha256-8yl5Vrq/iMLkwU/bjLC+Y3tFSUWhibZWgsce23V8sNg="}
 , {"p":"aet-tum","n":"artemis-scorpio","r":1,"P":0,"v":"3.5.0","e":"^1.95.0","h":"sha256-ePok6gdxSZSMUIpdh1BhGw+vLt6PQSpgbMmYliLECFs="}
-, {"p":"aet-tum","n":"iris-thaumantias","r":1,"P":0,"v":"1.3.1","e":"^1.93.0","h":"sha256-ZlmDT/s3dsA4cBgml59K6NO+w0W94uWxwD6j/7YRwSI="}
+, {"p":"aet-tum","n":"iris-thaumantias","r":1,"P":0,"v":"1.4.0","e":"^1.93.0","h":"sha256-9FnEUpjrq+Srtk8jOtOm1wFF54LRPk6GOhDvWIcMkt0="}
 , {"p":"afarago","n":"blocklypy-vscode","r":1,"P":0,"v":"0.8.4","e":"^1.88.0","h":"sha256-dqns3BDXaotWSolqseN1Um0ctObIm6coEh2+4oAnJlQ="}
 , {"p":"afedb","n":"cooked","r":1,"P":0,"v":"0.2.18","e":"^1.85.0","h":"sha256-A1MlpdQvL/3sfpFxD22YI8+4D5gH6aD7LTD+AZXtoxE="}
 , {"p":"afetiu","n":"atlas","r":1,"P":0,"v":"0.2.0","e":"^1.85.0","h":"sha256-dHDGbB/O0q6v/aZD5ys1AsdyxP+bs3GvTEBuoDjGuRM="}
@@ -7893,7 +7903,7 @@
 , {"p":"airdress","n":"airdress-vscode","r":1,"P":0,"v":"0.7.2","e":"^1.90.0","h":"sha256-QOZGWoH7yLdQqZmKvHRUxREeLGkr78UoZ1NJjG3OGVw="}
 , {"p":"airizom","n":"context-craft","r":1,"P":0,"v":"1.4.3","e":"^1.96.2","h":"sha256-9xq7KFO7Kj0cvlJa3zCk+C9Foajw5H7XboDL8a5AE+A="}
 , {"p":"airizom","n":"jenkins-workbench","r":1,"P":0,"v":"1.76.0","e":"^1.85.0","h":"sha256-7Cw19xPVlzNGPXNp4QMuB/ampBZ4ZWhM4znwVB0zA3s="}
-, {"p":"airp","n":"airp-renderer-vscode","r":1,"P":0,"v":"1.1.4","e":"^1.90.0","h":"sha256-2DRUbsathkNly0xrqr6pw17ZUhzvlMp6Iux7CDCn5VM="}
+, {"p":"airp","n":"airp-renderer-vscode","r":1,"P":0,"v":"1.3.0","e":"^1.90.0","h":"sha256-xFF2ITj3NCbivqR1MEdNmqFxEVOJgNRVm4xldsL8fhs="}
 , {"p":"aiself","n":"secondary-explorer","r":1,"P":0,"v":"20.0.6","e":"^1.109.0","h":"sha256-/QWT787aQPshiOReA3tgy8vd01PnThNffBG878F3aB0="}
 , {"p":"aishelf","n":"aishelf","r":1,"P":0,"v":"2.0.0","e":"^1.105.0","h":"sha256-Z/MR1bXMKh6tP5/7KMXAitW3JzbbWJDRmkush5Twc7I="}
 , {"p":"aisu","n":"allyproof","r":0,"P":0,"v":"0.1.1","e":"^1.123.0","h":"sha256-IndXcVw5RUmP1mzOa1gS4KscZhM8ftk0weA0Bvuf/uc="}
@@ -8013,7 +8023,7 @@
 , {"p":"alefragnani","n":"Bookmarks","r":1,"P":0,"v":"14.1.1","e":"^1.78.0","h":"sha256-oy0SRapLmr8wQhYtmCcE6wkMZUXgvSsje45tEdufw5M="}
 , {"p":"alefragnani","n":"copy-word","r":1,"P":0,"v":"3.14.0","e":"^1.74.0","h":"sha256-FsrmU+V5LS3gJW1ajFmgdWCw/uodsyvap8Xy7iLTirg="}
 , {"p":"alefragnani","n":"delphi-keybindings","r":1,"P":0,"v":"9.8.2","e":"^1.74.0","h":"sha256-HNr9oZST5nipXv+PgSJgo8v7sT/h+C3zkL2hbaSNnqc="}
-, {"p":"alefragnani","n":"delphi-pack","r":1,"P":0,"v":"2.1.0","e":"^1.26.0","h":"sha256-JIwPPHlYvpQ6sz41ZDSraCXny2vH3qrmCNhZnG7tVpE="}
+, {"p":"alefragnani","n":"delphi-pack","r":1,"P":0,"v":"2.2.0","e":"^1.26.0","h":"sha256-hoo0dNIlI5O1T2yIEoqiB/EG5gcy1LgqgNca7Y8x6w4="}
 , {"p":"alefragnani","n":"delphi-themes","r":1,"P":0,"v":"1.5.0","e":"^1.15.0","h":"sha256-bl27GfptI+znkIs8lIrMwMRLu7fUDRkMrOh5755w6bw="}
 , {"p":"alefragnani","n":"jenkins-status","r":1,"P":0,"v":"4.5.1","e":"^1.74.0","h":"sha256-UtxFXklvrAE91mygKvqHdGo0jYyL6nLxItEC+Jr6MGc="}
 , {"p":"alefragnani","n":"numbered-bookmarks","r":1,"P":0,"v":"9.1.0","e":"^1.73.0","h":"sha256-fFV/erL8FCNfSLnF8MzlHpKhQtUaZJGfHMPKAnApn5Y="}
@@ -8186,6 +8196,7 @@
 , {"p":"alpharomercoma","n":"classic-card-table-games","r":1,"P":0,"v":"1.1.0","e":"^1.74.0","h":"sha256-7YLXq9EQP/Jnz2k5PlkpzINlthuVoWc0KHDaX1udURQ="}
 , {"p":"alpharomercoma","n":"fabulous-las-vegas","r":1,"P":0,"v":"0.1.9","e":"^1.60.0","h":"sha256-3duMJfIG2EcQgVtV2TE4PZdQyH3kKFMHPe3PRa0VqPc="}
 , {"p":"altairengineering","n":"slc","r":1,"P":0,"v":"0.7.1","e":"^1.74.0","h":"sha256-JmIHwx9fr78zihBFXRbI/QsfYWw3ZtbBwmCCzJP2Ra8="}
+, {"p":"altamar","n":"altamar-theme","r":1,"P":0,"v":"1.0.0","e":"^1.75.0","h":"sha256-AyMlwZ8Ch5uZff/AU02jJ8SBfFlf9GBI/uKHbct2IH0="}
 , {"p":"altforce","n":"altforce-eval","r":1,"P":0,"v":"1.1.4","e":"^1.60.0","h":"sha256-PaXnkxPlietRsL2icj5EdEXnoxX7iCOAlRO2PuYtSFI="}
 , {"p":"altimateai","n":"vscode-altimate-mcp-server","r":0,"P":1,"v":"0.5.7","e":"^1.95.0","h":"sha256-JwnRjomj7iMmiTG6qR/8ri7hSXVZUHhAgShewV1rBxA="}
 , {"p":"altimateai","n":"vscode-altimate-mcp-server","r":0,"P":4,"v":"0.5.7","e":"^1.95.0","h":"sha256-LAxMQuI+XDAXlnGR2+c+Lf4OdJEOaNEtdT+Co8T1Nho="}
@@ -8469,7 +8480,7 @@
 , {"p":"antigravity-usage","n":"antigravity-usage-monitor","r":1,"P":0,"v":"0.1.0","e":"^1.85.0","h":"sha256-jOJrN+v23G+6XZdgSt3oucJ1uQLOJcrWgTVIVRba/o4="}
 , {"p":"antigravity-user","n":"auto-accept-cdp","r":1,"P":0,"v":"1.14.4","e":"^1.74.0","h":"sha256-FPofM/vXAbRNMCahj5HE+vzev1x9Z7hTIxmpBq9Lipg="}
 , {"p":"antimatter-saifmukhtar-dev","n":"antimatter","r":1,"P":0,"v":"2.0.3","e":"^1.80.0","h":"sha256-toQXl+PkeJRse7cMIk7uTM/6Is2LPmhr/Zor4WtAWWc="}
-, {"p":"antlercode","n":"stag-theme","r":1,"P":0,"v":"0.4.0","e":"^1.67.0","h":"sha256-XANgnmMeqs8OBzrTx4HXoGaAip8+a+ufbquUIf057UE="}
+, {"p":"antlercode","n":"stag-theme","r":1,"P":0,"v":"1.0.0","e":"^1.67.0","h":"sha256-3vinehuHCahv/nji3gj7wuO2Jzz83rrbxyToaw5BPpc="}
 , {"p":"antn9x","n":"safex-intellisense","r":1,"P":0,"v":"3.3.4","e":"^1.75.0","h":"sha256-gCu3geGDJf2VXuHVhH8S8wI3w/5Nf0tx6rRuQcW4CcI="}
 , {"p":"antoine-valette","n":"lookml-syntax-enhanced","r":1,"P":0,"v":"0.1.3","e":"^1.60.0","h":"sha256-2kH8ggavMsh1QNUszeEnfZfuKvRTHmTuEn+uAA7VrXs="}
 , {"p":"antoinebalaine","n":"abc-ls","r":1,"P":0,"v":"0.0.2","e":"^1.84.0","h":"sha256-JTF6OUBuli90w65V/OuUVcbMOPqWoLZ00CRaC3CTGLg="}
@@ -8515,7 +8526,7 @@
 , {"p":"anweber","n":"timewarrior","r":1,"P":0,"v":"0.7.0","e":"^1.72.0","h":"sha256-ztJnpRjUdn0HdbjiGi/aRyn2ZSnGFfXlm6ZDzfcINOA="}
 , {"p":"anweber","n":"vscode-httpyac","r":1,"P":0,"v":"6.16.7","e":"^1.91.0","h":"sha256-NAyVsEb3QBgq+cGWF03kjk2bQ8L5mulYYyIhIhjNVMQ="}
 , {"p":"anwin","n":"for-vscode","r":1,"P":0,"v":"1.8.0","e":"^1.106.0","h":"sha256-S69CdNZMQlFQBzmaw322/MAcN9o17BZ/t80BXmNqqHQ="}
-, {"p":"any1tan","n":"agent-skill-mcp-linter","r":1,"P":0,"v":"1.0.1","e":"^1.85.0","h":"sha256-7dHFYVoFq4UG5Giih5CZKgsCW6fxacD1jiugEjPRrCs="}
+, {"p":"any1tan","n":"agent-skill-mcp-linter","r":1,"P":0,"v":"1.1.0","e":"^1.85.0","h":"sha256-FbhTFxqx4fexmGvi7hSN0Vr9CoC3WL2+PQUWdBPkCKs="}
 , {"p":"any1tan","n":"pg-migration-lock-guard","r":1,"P":0,"v":"1.2.2","e":"^1.85.0","h":"sha256-3iplseQaoTpobw1R15HWUfQStgrseK8xXCFFeTFiHpc="}
 , {"p":"any1tan","n":"survey-codebook-diff","r":1,"P":0,"v":"1.0.1","e":"^1.85.0","h":"sha256-RRFpsd7u5/pEByMVzme2e0Pz0sGfOEBj6KlMGdHGsUI="}
 , {"p":"anyscalecompute","n":"anyscale-workspaces","r":1,"P":0,"v":"0.2.46","e":"^1.66.0","h":"sha256-kFCSvcLkdTCPcRfWKJLddYQT1QXAtZq+S3ae8Zvjz3k="}
@@ -8780,7 +8791,7 @@
 , {"p":"arvtekearn","n":"auto-rename-tag-maintained","r":1,"P":0,"v":"1.0.1","e":"^1.82.0","h":"sha256-DWKB1WIgVHdXTXr3LynRl/FTZ8mn/Ke8RXaLN7Yo+CM="}
 , {"p":"arvtekearn","n":"autodocstring-maintained","r":1,"P":0,"v":"1.2.1","e":"^1.75.0","h":"sha256-ABgM1E/IDrTgmfFMElYID8EG11IYWCL2Aawxiw9x4Fg="}
 , {"p":"arvtekearn","n":"bash-debug-maintained","r":1,"P":0,"v":"1.0.1","e":"^1.75.0","h":"sha256-Y8bHC10n6WzsaJZYh8JuYj1zrDNMMdHb8q6FaFAgRYI="}
-, {"p":"arvtekearn","n":"beautify-maintained","r":1,"P":0,"v":"1.6.0","e":"^1.88.0","h":"sha256-XyiIpDzHFMrhpLmvLP4l/Uqg4XmL1JkRc6rqrvYUxgY="}
+, {"p":"arvtekearn","n":"beautify-maintained","r":1,"P":0,"v":"1.6.1","e":"^1.88.0","h":"sha256-YGeIUD0mULmWezx0cC7Qaxl+T7mdLOfGH2n0HIMh8nc="}
 , {"p":"arvtekearn","n":"clang-format-maintained","r":1,"P":0,"v":"1.10.0","e":"^1.88.0","h":"sha256-3IS1JBTn33izY6AaakSwmeI2CSKytP0yPehKnEW88Co="}
 , {"p":"arvtekearn","n":"codemetrics-maintained","r":1,"P":0,"v":"1.27.1","e":"^1.82.0","h":"sha256-lKAwfpmTw0/TyXHcU+xQT3CgmOrK/Qdx4QIV2XcY4so="}
 , {"p":"arvtekearn","n":"cph-openvsx-build","r":1,"P":0,"v":"2026.11.1795106943","e":"^1.52.0","h":"sha256-4foB/z7XDwd7bXzb3SWaek08i6ZfdWN0wYX+1lI6GxI="}
@@ -9065,7 +9076,7 @@
 , {"p":"autx","n":"autx-tamil-support","r":1,"P":0,"v":"2.3.2","e":"^1.96.0","h":"sha256-gOyi/vSH0jZfX6mGJOxgHVyaglq5x+dxbEyir+lTjQ8="}
 , {"p":"autx","n":"autx-text-effects","r":1,"P":0,"v":"2.1.4","e":"^1.96.0","h":"sha256-LqaReN0dmPStmjWviq0EKsCalWtwFidhIOgHXmRb7QA="}
 , {"p":"autx","n":"autx-timeline","r":1,"P":0,"v":"2.1.4","e":"^1.96.0","h":"sha256-xYYUKi4pQOC4FW3Qwb1IYXeBlMq8aliMSqp0ohBAYbM="}
-, {"p":"autx","n":"autx-tutorial-series","r":1,"P":0,"v":"2.1.4","e":"^1.96.0","h":"sha256-hy6fx1G2fYrnzfHu8MVNCLwubkbFZZaKeRoOFpLcaEk="}
+, {"p":"autx","n":"autx-tutorial-series","r":1,"P":0,"v":"2.1.5","e":"^1.96.0","h":"sha256-jlVv1HdE8W16aKFhGf47v8dM3PZEdwplM/vzg7vt+nE="}
 , {"p":"autx","n":"autx-universal-cad-export","r":1,"P":0,"v":"1.2.3","e":"^1.96.0","h":"sha256-8tz7nU7sPCI92lqfNa2LTSCYj9T3Vew6mwBQnLa8Ch4="}
 , {"p":"autx","n":"autx-urdu-support","r":1,"P":0,"v":"2.3.2","e":"^1.96.0","h":"sha256-OEpY56iDurj+UXgMeKQOahDhbFwJ3DFYqbKdamkxY7k="}
 , {"p":"autx","n":"autx-usb-rescue-creator","r":1,"P":0,"v":"2.2.3","e":"^1.96.0","h":"sha256-YpOGxkkI6uAXT1C4ofn7ASzCGLdXtjzKPzKuHVs3l34="}
@@ -9628,7 +9639,7 @@
 , {"p":"blono","n":"git-last-commit-message-fork","r":1,"P":0,"v":"1.9.2","e":"^1.1.37","h":"sha256-yWSqafnwLbjTZ/jBMcaCAvGBfBrdRE2t4HfdIVe4npU="}
 , {"p":"bloop","n":"vibe-kanban","r":1,"P":0,"v":"0.1.0","e":"^1.74.0","h":"sha256-CkYIf3acMtub58iv8QpGDaPiWTaIsSzRI8LWQOOxWbI="}
 , {"p":"blots","n":"blots-syntax","r":1,"P":0,"v":"0.10.1","e":"^1.60.0","h":"sha256-7NrG/d6P/1xirqkp1Ehpu7PhRVw9y6segF9wKEct+BI="}
-, {"p":"blown","n":"vscode-ha-config","r":1,"P":0,"v":"3.2.0","e":"^1.101.0","h":"sha256-gS6e2RWCrqa4Q5I3fsBMtF9CGDiGP4E7uW2htoDBSNQ="}
+, {"p":"blown","n":"vscode-ha-config","r":1,"P":0,"v":"3.5.1","e":"^1.101.0","h":"sha256-xbu1qJMclfc5yIGG/cvpwfdqlAty8WYeradxPfDv4xY="}
 , {"p":"blpsoares","n":"agentistics-vscode","r":1,"P":0,"v":"1.1.0","e":"^1.85.0","h":"sha256-vNLla7axJh6Iz9qB4e9uYB5YwiDGTRooTYzl/SmExEU="}
 , {"p":"bltec","n":"belle-rd-productivity","r":1,"P":0,"v":"0.3.3","e":"^1.74.0","h":"sha256-W8fz6Cv+hwP3kAPjbDj3hUlWhst2Qd9aolMyhA7Ccc0="}
 , {"p":"bltec","n":"bl-vc-fed","r":1,"P":0,"v":"0.0.3","e":"^1.0.0","h":"sha256-qV2UpNTYjEgDm0BQxXGhBi5XkJhp3gwED98qlxdaTII="}
@@ -10001,7 +10012,7 @@
 , {"p":"cadenza-tech","n":"vscode-slim","r":1,"P":0,"v":"1.0.3","e":"^1.57.0","h":"sha256-7MVRFF7WburVMNxdkl75EIxpQSUZ45yJDwGVZ1Eccmc="}
 , {"p":"cadmus","n":"cadmus","r":1,"P":0,"v":"2.5.3","e":"^1.85.0","h":"sha256-2QgseIM5yFWkCjI6ivOpruNuxBi0XtwfJ8a+T6gXwuY="}
 , {"p":"cadnative","n":"realtimeclipboard","r":1,"P":0,"v":"1.0.1","e":"^1.100.0","h":"sha256-uyOP500Wc/UExzhn3Sw8ynGiliAEeOt/0pH6Gl1cD/U="}
-, {"p":"cadogy","n":"opencode-sidecar","r":1,"P":0,"v":"0.2.2","e":"^1.95.0","h":"sha256-X/kG6u6lWkhYBEeXtQj8iiI36SV4/v1TTPX42u5m7KM="}
+, {"p":"cadogy","n":"opencode-sidecar","r":1,"P":0,"v":"0.2.8","e":"^1.95.0","h":"sha256-PvdmUbmRE/LdHZMG7nQRd+iQDyEj4Hu3m36uq3uOG+M="}
 , {"p":"caduvarela","n":"cansee-ayu","r":1,"P":0,"v":"1.0.1","e":"^1.95.0","h":"sha256-nEpU22TCbtMZz1vsDpfLkEx3U+iasjiNp6TyLjKc098="}
 , {"p":"caenrigen","n":"jupytext-sync","r":1,"P":0,"v":"1.5.1","e":"^1.72.0","h":"sha256-OpoAaVrtDnmjLPW2dEcJaDmrn1xJEzlLuKsxvTg+Egg="}
 , {"p":"caesar7","n":"webide-tools","r":1,"P":0,"v":"0.5.43","e":"^1.79.0","h":"sha256-orU0rJw/XvV6YJeCSC4lRqEpApr5Se9/O4YTS8blDQo="}
@@ -10017,7 +10028,7 @@
 , {"p":"cairntrail","n":"cairntrail-vscode","r":1,"P":4,"v":"0.4.1","e":"^1.101.0","h":"sha256-nxZX46BcufdZ6WLa97dWupsxDUzmoMoZEHj1yKBrq1w="}
 , {"p":"cake-build","n":"cake-vscode","r":1,"P":0,"v":"0.0.1","e":"^1.60.0","h":"sha256-vbS6jPQ5tQ5KDClmAJnqlE6UMx8WyJRvauyymaip50E="}
 , {"p":"caladan","n":"caladan-interviewer","r":1,"P":0,"v":"1.1.4","e":"^1.74.0","h":"sha256-p2M4DLDdsG1b76XUaNO4M5N+aEW9RUWsQTrOJGKsGQ8="}
-, {"p":"calagopus","n":"calagopus","r":1,"P":0,"v":"1.1.8","e":"^1.120.0","h":"sha256-vR01LUAlW3X9a/3nxtAf7ZoVEJNiLVSQGUuYhwWPcdg="}
+, {"p":"calagopus","n":"calagopus","r":1,"P":0,"v":"1.1.9","e":"^1.120.0","h":"sha256-MMUm803KiyBCfeEJ2Q4D5YiWxH2LfEgxfVoze1NAus0="}
 , {"p":"calebdsharp","n":"anorak-dad-joke","r":1,"P":0,"v":"1.0.0","e":"^1.60.0","h":"sha256-fSV3XspQzvyrGln06oqI5flpnOb2PmX/pMiqKXND1Ak="}
 , {"p":"calebdsharp","n":"anorak-status-message","r":1,"P":0,"v":"1.0.0","e":"^1.60.0","h":"sha256-rPBuVn6wY+NWgqhEflEf+uykkCb6VqnYiUBMVPYoHk4="}
 , {"p":"calebdsharp","n":"anorak-themes","r":1,"P":0,"v":"1.0.0","e":"^1.60.0","h":"sha256-XGIplfGEE7MMublUGJRPFXAaVkYAE1pnFUaCzMhgdz0="}
@@ -10044,9 +10055,9 @@
 , {"p":"caniko","n":"pkl-lsp","r":1,"P":0,"v":"0.2.1","e":"^1.92.0","h":"sha256-5eg0RXB/WzQg1PzYZ2D8GceEQAVef2He+2+KPVsgqCs="}
 , {"p":"caniko","n":"pkl-lsp","r":1,"P":4,"v":"0.1.0","e":"^1.92.0","h":"sha256-iqOZLLI5Q8dyEmwjGfUpA0HUI3kQ/3ervFnWhwqR/Ko="}
 , {"p":"caninde-theme","n":"caninde","r":1,"P":0,"v":"2.1.2","e":"^1.80.0","h":"sha256-Vg0Dk685K4mFUgEsDqXA/2hbrQUR7B9JF7mMO4jJgyw="}
-, {"p":"canonic","n":"canonic-workbench","r":1,"P":1,"v":"0.28.1","e":"^1.123.0","h":"sha256-IjiLz5l4ufOQFaCw34eZKseOj0Vm+l497/z3XOoQcsI="}
-, {"p":"canonic","n":"canonic-workbench","r":1,"P":2,"v":"0.28.1","e":"^1.123.0","h":"sha256-qeKFGzQ6RN8BkZ8B3+GJEPpx+7GN6ix6WeVHYh8buR0="}
-, {"p":"canonic","n":"canonic-workbench","r":1,"P":4,"v":"0.28.1","e":"^1.123.0","h":"sha256-l+YyegxWDjlPsl5S6SLcrxwnSAYQoEILEbPTRznRZVQ="}
+, {"p":"canonic","n":"canonic-workbench","r":1,"P":1,"v":"0.29.0","e":"^1.123.0","h":"sha256-T5CFEvB4GIRFI13eS8dPg0LlMrNwDzxba8iwm4Yw25Q="}
+, {"p":"canonic","n":"canonic-workbench","r":1,"P":2,"v":"0.29.0","e":"^1.123.0","h":"sha256-/gnhXQEcyg4aSmocywzgjpwi66G6YNKnTgk/O7vV2gE="}
+, {"p":"canonic","n":"canonic-workbench","r":1,"P":4,"v":"0.29.0","e":"^1.123.0","h":"sha256-eFL+pSsuOcK2gXfUFW4vMI4xnmfE2E/VPuohV5KEFaw="}
 , {"p":"canvapp","n":"canvapp","r":1,"P":0,"v":"1.0.0","e":"^1.90.0","h":"sha256-HjD5k6QR1UhCjA/pIUA8ficlm/Ez6fC3/wObd6k8JrM="}
 , {"p":"canvasxpress","n":"canvasxpress-vscode","r":1,"P":0,"v":"0.2.0","e":"^1.70.0","h":"sha256-TYJ3BvMyX+WfoahstZhUPNsPDrPJA62W2vSTzkjWqRA="}
 , {"p":"caoaolong","n":"vscode-http","r":1,"P":0,"v":"0.0.2","e":"^1.105.1","h":"sha256-uiEzmu0lQXqSxS37i6gSd3d+hdqxLaDn/yNA4TB5anM="}
@@ -10157,7 +10168,7 @@
 , {"p":"celiador","n":"celiador-remote","r":1,"P":0,"v":"0.3.0","e":"^1.90.0","h":"sha256-Iqi1APqHwo/eCG/VhLAhkSns3zff+EdZnAaNDGCQjyM="}
 , {"p":"cellaxon","n":"cellaxon-devpulse","r":1,"P":0,"v":"0.7.2","e":"^1.106.0","h":"sha256-yfuNs0hf47hPTEO44JLfRT3XR2BmpTVDWJmpZA9EXBE="}
 , {"p":"cellaxon","n":"haven-vscode","r":1,"P":0,"v":"0.2.2","e":"^1.106.0","h":"sha256-RGxsfjc/z2ghIHGgdIbzmna88QLwAlofJTOY8h03DOE="}
-, {"p":"cellaxon","n":"ranvier-vscode","r":1,"P":0,"v":"0.5.0","e":"^1.90.0","h":"sha256-HWVbV0t1T0vLPH7cVJsGzlWP1r0IWP4AVvRXZWAuGFE="}
+, {"p":"cellaxon","n":"ranvier-vscode","r":1,"P":0,"v":"0.5.1","e":"^1.90.0","h":"sha256-zQLHpXlGPNj0zH1CAGKK9gjurryruVozyJvS7UOCfLk="}
 , {"p":"celsoaf","n":"brightscript","r":1,"P":0,"v":"0.0.50","e":"^1.60.0","h":"sha256-OUKlizvm7KANFJ9WD8tycFrpAPuS/Yy9f6ULinz+PiY="}
 , {"p":"cemalnadir","n":"auto-commit-splitter","r":1,"P":0,"v":"1.0.0","e":"^1.108.1","h":"sha256-4ejo8sG5i3zlphoeH96tfhtxEQUR9N9QJH20B6QyASM="}
 , {"p":"cematgames","n":"untitled-onetab","r":1,"P":0,"v":"0.1.1","e":"^1.85.0","h":"sha256-ibFAj2VpXz6K9CRqPYC/ucT6Vk8AchfBUH7FcQZXDQM="}
@@ -10609,7 +10620,7 @@
 , {"p":"cocursor","n":"cocursor","r":1,"P":1,"v":"0.1.9","e":"^1.80.0","h":"sha256-a2irljMn3nkkzzNC9aDkFt+Dojzr5vRrHQnnSp6Ymw0="}
 , {"p":"cocursor","n":"cocursor","r":1,"P":4,"v":"0.1.9","e":"^1.80.0","h":"sha256-Ps5hK+xX/MdWieNdaZBtSA2i51umGs6S/i6eZOcUg9c="}
 , {"p":"cod-vok","n":"arko-dev-DevSecOps","r":1,"P":0,"v":"1.0.4","e":"^1.85.0","h":"sha256-u6beIZiuJNX5ogkO33rHll3UiBapBxhOejgyFsDr6Vg="}
-, {"p":"codacy-app","n":"codacy","r":1,"P":0,"v":"1.16.8","e":"^1.102.0","h":"sha256-EUu5nXM5i/fX0yacBzJ9qu8ikQ7osH7JrlLJMNzKEDo="}
+, {"p":"codacy-app","n":"codacy","r":1,"P":0,"v":"1.16.9","e":"^1.102.0","h":"sha256-+d9hc5qasGfOF4xlrl8VG+FXcglWLM4DeNlKzBFTtqM="}
 , {"p":"codapt","n":"codapt-extension","r":1,"P":0,"v":"0.0.52","e":"^1.91.1","h":"sha256-bME6jJlLUGRlLBZQca/FgZROu/1C4S2jD09vNB3tKvk="}
 , {"p":"codavidgarcia","n":"antigravity-greenlight","r":1,"P":0,"v":"1.2.2","e":"^1.90.0","h":"sha256-FD0GsHTgREmpBM73Nc4Ufq1ewvVtwaz9fzdkB/GhYxY="}
 , {"p":"codavidgarcia","n":"antigravity-pulse","r":1,"P":0,"v":"1.6.0","e":"^1.90.0","h":"sha256-za+lBlM+UsBk4m/jl2Wyhn7OZLWsgeFV4k+mPDOr5nQ="}
@@ -10733,9 +10744,9 @@
 , {"p":"codescene","n":"codescene-codehealth-mcp","r":1,"P":2,"v":"1.5.28","e":"^1.96.0","h":"sha256-S98PtlnsAFINUl7TkS7P43PXYL8pv7WK4mFJPvlp2ZM="}
 , {"p":"codescene","n":"codescene-codehealth-mcp","r":1,"P":4,"v":"1.5.28","e":"^1.96.0","h":"sha256-L3X4CIydI6+osvltWLnoYkgHSXNn8mRLWQ8jlfCCTtw="}
 , {"p":"codescene","n":"codescene-vscode","r":1,"P":0,"v":"0.18.0","e":"^1.75.1","h":"sha256-eUxlWyFYNX+IIsoBuCPtlMNoh93fMXW2GYbogBO8pp8="}
-, {"p":"codescene","n":"codescene-vscode","r":1,"P":1,"v":"0.30.1","e":"^1.105.0","h":"sha256-ssBGyH/wsnSSLh/KeF5JJ8pEElJJJtn6kVa2bA3XTu4="}
-, {"p":"codescene","n":"codescene-vscode","r":1,"P":2,"v":"0.30.1","e":"^1.105.0","h":"sha256-vztsbSmcItiJZVOrSMARPlJ/N8FBJaiPx7dzl5Za9nA="}
-, {"p":"codescene","n":"codescene-vscode","r":1,"P":4,"v":"0.30.1","e":"^1.105.0","h":"sha256-mnWm9S0jtHLrnwjn8EHzyLHba8qPEEyvI/z+ID8CcKw="}
+, {"p":"codescene","n":"codescene-vscode","r":1,"P":1,"v":"0.31.0","e":"^1.105.0","h":"sha256-tnDJ6T0ypumKDRe/ENAsyK9lA4m0b+s3Lhkz/jPHO4w="}
+, {"p":"codescene","n":"codescene-vscode","r":1,"P":2,"v":"0.31.0","e":"^1.105.0","h":"sha256-SaNYvxn8Xwkxer/066f75HZRr6uTbaV3NNpSuV7SMMM="}
+, {"p":"codescene","n":"codescene-vscode","r":1,"P":4,"v":"0.31.0","e":"^1.105.0","h":"sha256-aA93TQeu+MQOsUtnakp+eCUeMQK7L1VwEirSQryHo1k="}
 , {"p":"codescene","n":"codescene-vscode-noace","r":1,"P":0,"v":"0.9.16","e":"^1.75.1","h":"sha256-p6/WAlIVJ6cSNXlgKTL3z1UBObmtAumJDs6DxrqlvvQ="}
 , {"p":"codescene","n":"codescene-vscode-noace","r":1,"P":1,"v":"0.30.1","e":"^1.105.0","h":"sha256-z1RW14JCIbKKBLy0nYKELaKM2HLKxxz+4sHB/bSRvyE="}
 , {"p":"codescene","n":"codescene-vscode-noace","r":1,"P":2,"v":"0.30.1","e":"^1.105.0","h":"sha256-hMhUIKfbt97KdJS48fY+nVBeIJ5NbdXwFly5E3EGBAg="}
@@ -10852,9 +10863,9 @@
 , {"p":"commitproof","n":"commitproof","r":1,"P":0,"v":"0.0.2","e":"^1.85.0","h":"sha256-GklkZfHEPLs+S9OcHC2Rc/ymi142oDsJiOsNxOtFf6g="}
 , {"p":"commma","n":"commma","r":1,"P":0,"v":"1.0.0","e":"^1.85.0","h":"sha256-rmMGgBt8VMnAcu898XLYvkyZ4ilzpxlRX6JzDmvrHp4="}
 , {"p":"community","n":"sumodata-toolbox","r":1,"P":0,"v":"0.1.0","e":"^1.80.0","h":"sha256-IcR1VjEBsJhEH/otOZygPb/nLSpOHPLur0keXp7OVN4="}
-, {"p":"comp-markdown","n":"compmd","r":1,"P":1,"v":"1.0.4","e":"^1.100.0","h":"sha256-4KbKq+QgAkOCWewqQ10D7OE9LAbOyuwDbpxXAb13/54="}
-, {"p":"comp-markdown","n":"compmd","r":1,"P":2,"v":"1.0.4","e":"^1.100.0","h":"sha256-IYid9mh/+M6xuak1fz5yZ9k4dqjB9MCuyw0Q4Qobm58="}
-, {"p":"comp-markdown","n":"compmd","r":1,"P":4,"v":"1.0.4","e":"^1.100.0","h":"sha256-ByJA+K8mGLYbrDNLgvWaxtoYG23r8Sxdu4Bs+Zohio8="}
+, {"p":"comp-markdown","n":"compmd","r":1,"P":1,"v":"1.0.5","e":"^1.100.0","h":"sha256-a0YkwjSkEiI3m6EH0E0LbCmxa1A6yhSHy/3I3U48Yxk="}
+, {"p":"comp-markdown","n":"compmd","r":1,"P":2,"v":"1.0.5","e":"^1.100.0","h":"sha256-20ltqnViFO082y99CkEPsYoDLKUoH21nNZgBsnehdAU="}
+, {"p":"comp-markdown","n":"compmd","r":1,"P":4,"v":"1.0.5","e":"^1.100.0","h":"sha256-Q7e6lweZqOUjzFxSe71vBCR9oEa1z10WmN2XR1QlQpk="}
 , {"p":"comp2300-anu","n":"comp2300-2021-extension","r":1,"P":0,"v":"2022.1.0","e":"^1.36.0","h":"sha256-Tb512OiGcHt5kA4NUoyKUhATxOCF/L5Qkh+ukbTYzxw="}
 , {"p":"comp2300-anu","n":"cortex-debug","r":1,"P":0,"v":"0.3.19","e":"^1.36.0","h":"sha256-AeFDXg6kyvaAPuKlxcTBDZZB2jwyp7K/9VpfLFuIRHQ="}
 , {"p":"compassak","n":"intellij-idea-new-ui","r":1,"P":0,"v":"1.4.0","e":"^1.75.0","h":"sha256-PUrzHqa11mmJYTeSlPosuvdO5wOkg+EmrVNbc8B6zqo="}
@@ -10869,7 +10880,7 @@
 , {"p":"concierto-ai","n":"c-code","r":0,"P":1,"v":"0.9.271","e":"^1.94.0","h":"sha256-7sG5+2pgk4xwlOq94tpRdfQwVqCx7dKFPz90mg3b+ns="}
 , {"p":"concierto-ai","n":"c-code","r":0,"P":2,"v":"0.9.271","e":"^1.94.0","h":"sha256-5d+eeXkz4tznhAwt3aLuzVcvGJssEKG/6uKIk/2cQ38="}
 , {"p":"concierto-ai","n":"c-code","r":0,"P":4,"v":"0.9.271","e":"^1.94.0","h":"sha256-9Q7TnjBf9B1nZaJJeYcWQOJkQOCRCbymXx0ULI39ksQ="}
-, {"p":"concretio","n":"markdown-for-humans","r":1,"P":0,"v":"0.4.6","e":"^1.98.0","h":"sha256-QomS2yPabHZzjClekQ0QD8zSD6KVKAemK2x7ZR1Uyuc="}
+, {"p":"concretio","n":"markdown-for-humans","r":1,"P":0,"v":"0.4.8","e":"^1.98.0","h":"sha256-gnCgWk5ttYgyEW+hxX+04qpP5USMZtEWxV/Sv7tHLXc="}
 , {"p":"conduktor","n":"conduktor-console","r":1,"P":0,"v":"0.1.2","e":"^1.101.0","h":"sha256-HH3M0QtA1CWPDnoHb33hTHl+gWs1AcedySvMAuRs/r8="}
 , {"p":"coneditorfig","n":"config-editor-extension","r":1,"P":0,"v":"0.17.4","e":"^1.98.0","h":"sha256-QudZQ/E3OXMCsoFF7TIrQ7xUaqpXUGargcyYvyPYB5I="}
 , {"p":"config-connect","n":"config-connect","r":1,"P":0,"v":"1.0.7","e":"^1.85.0","h":"sha256-8VnwouH5pgQgVUaKQXTfWqrFVQPSP2J58otgwq3EsBw="}
@@ -10980,8 +10991,8 @@
 , {"p":"couchbase","n":"vscode-couchbase","r":0,"P":1,"v":"2.3.3","e":"^1.63.1","h":"sha256-xnWm9pUb+8K7EFicE+7+JmjkWNL73WpGpqfYTQQtuqM="}
 , {"p":"couchbase","n":"vscode-couchbase","r":0,"P":4,"v":"2.3.3","e":"^1.63.1","h":"sha256-SThGsNGGoaORIhSeSSsutKnGmw6ugh8Xu6e3WBuDdWs="}
 , {"p":"couchbase","n":"vscode-couchbase","r":1,"P":0,"v":"2.0.5","e":"^1.63.1","h":"sha256-c/uTBLFIdxorwGDh8T3B1fYopkRInPCR9oT62F5rww0="}
-, {"p":"couchbase","n":"vscode-couchbase","r":1,"P":1,"v":"3.2.0","e":"^1.108.0","h":"sha256-VZJbKHP3dK1BAnba4S2xFJq1zns9I0vsLpk5tV5ky/o="}
-, {"p":"couchbase","n":"vscode-couchbase","r":1,"P":4,"v":"3.2.0","e":"^1.108.0","h":"sha256-kmkKHmicBUMwi7EPmNgXsVudypJBolhbSjeUL2YoR5g="}
+, {"p":"couchbase","n":"vscode-couchbase","r":1,"P":1,"v":"3.3.0","e":"^1.108.0","h":"sha256-TlYreACLk/XEC/Vd+rnZMXuFJ1xxN+x+549FFdRd/HI="}
+, {"p":"couchbase","n":"vscode-couchbase","r":1,"P":4,"v":"3.3.0","e":"^1.108.0","h":"sha256-aWiUWXFLFHrNWRgWJFFKsumxTExjflM6E8s8Oel2fSA="}
 , {"p":"couder-04","n":"reporelic","r":1,"P":0,"v":"0.0.3","e":"^1.85.0","h":"sha256-SkSt3mxaH7E9qB7Pe2M2is0VsZxDcyn+nZ1vLWBRUB0="}
 , {"p":"couimet","n":"rangelink-vscode-extension","r":1,"P":0,"v":"2.0.0","e":"^1.49.0","h":"sha256-dL2Rjmevxct/EcBvVSG/tZ0lwGrkPUWfgIfiX/nML/U="}
 , {"p":"coupanginfra","n":"net","r":1,"P":0,"v":"0.0.2","e":"^1.2.0","h":"sha256-erl+OuESoEJzVzV7IFk+U6KR37ZdiKVojCWvCeZMHGM="}
@@ -11001,7 +11012,7 @@
 , {"p":"crabnebula","n":"vscode-taurify","r":1,"P":0,"v":"0.0.6","e":"^1.99.0","h":"sha256-PsZrRnS6dmuBfmMwHTIucpY0+oWfdoZA7yhgo66EgVQ="}
 , {"p":"crabpascal","n":"crabpascal","r":1,"P":0,"v":"2.23.0","e":"^1.80.0","h":"sha256-xHwkhCv2TyZM5K7nPLsn6Gp1p3BX1FfclN98ToCwN3Y="}
 , {"p":"crackitty","n":"github-markdown-alerts","r":1,"P":0,"v":"1.0.2","e":"^1.70.0","h":"sha256-taKkqTWbYteON5iGdEg8zirbZywYgMDfr+M+VaRAI8g="}
-, {"p":"craftLandstudio","n":"ffugclanguage","r":1,"P":0,"v":"1.12.0","e":"^1.82.0","h":"sha256-MjQh/KGWywmjrksSsHtoG5TA5WbepvwNgF4mmw8ndeM="}
+, {"p":"craftLandstudio","n":"ffugclanguage","r":1,"P":0,"v":"1.12.1","e":"^1.82.0","h":"sha256-UY7Mx8YK8E0X8DLgSe975TAC82ryuDSqIm1p5L1H0ZI="}
 , {"p":"craftgo","n":"craftgo","r":1,"P":0,"v":"0.4.4","e":"^1.85.0","h":"sha256-c67WGuxy40dx7S/cI3nmlytRmUdz68LZLKiT53x2IWQ="}
 , {"p":"craftleaf-studio","n":"oops-wifi-moyu","r":1,"P":0,"v":"0.23.41","e":"^1.80.0","h":"sha256-pKo8fjdQ1j0SLLvg+H2MHLYBoFxPbtCg9qhvdqqH1BA="}
 , {"p":"craigbrown","n":"code-trace-tree","r":1,"P":0,"v":"1.3.13","e":"^1.80.0","h":"sha256-GT6hA5hO/WicvvKUoIiCyssMHL8BCnbQPc99yAPwSL4="}
@@ -11019,6 +11030,7 @@
 , {"p":"create3000","n":"x-ite-vscode","r":1,"P":0,"v":"2.0.11","e":"^1.93.0","h":"sha256-gOH5yxh5wDJeeGmI3U1VVTknAr3L7j+TslnpV8AorMA="}
 , {"p":"create3000","n":"x-ite-vscode-formatter","r":1,"P":0,"v":"2.0.15","e":"^1.93.0","h":"sha256-mQ7MvQTrtRjzoiJ3UR1MDnC6I4NnFKTRPp71fiIXw+k="}
 , {"p":"create3000","n":"x3d-vscode-syntax-highlighting","r":1,"P":0,"v":"1.3.10","e":"^1.14.0","h":"sha256-569tJJBKuTjLlc1i7l7VGeQCHuQy224MxJ9xJa7LNvw="}
+, {"p":"creationix","n":"encantis-vscode-ext","r":1,"P":0,"v":"0.9.1","e":"^1.82.0","h":"sha256-uLi59/qCFH1iz2R40P+Rh65qONsmlECOaXxUx7OS860="}
 , {"p":"creationix","n":"inkglow","r":1,"P":0,"v":"0.3.0","e":"^1.75.0","h":"sha256-ZqdDb+o6tgr0U1WW7ZaTtUX07rYNsU1ZH7wv1B9Xsqk="}
 , {"p":"creative-agency-here","n":"hereassistant-vscode","r":1,"P":0,"v":"0.9.0","e":"^1.85.0","h":"sha256-U2jT1qf4C7fpEpMTot5Ey7UR6UmD7t8ntjNa6uEQWdA="}
 , {"p":"credible","n":"credible","r":1,"P":1,"v":"0.0.87","e":"^1.93.0","h":"sha256-PoBbdNsnOzhAPRsZ0f2ycsO6Yc8oadgt/coql2kUosc="}
@@ -11175,7 +11187,7 @@
 , {"p":"cybrosys-assista-ltd","n":"cybrosys-assista","r":1,"P":0,"v":"1.0.4","e":"^1.84.0","h":"sha256-BmiS+XrBODSWH+1Z4T13I1aSAQnf9WfGCeo9k2At9lA="}
 , {"p":"cybrosys-assista-ltd","n":"cybrosys-assista-odoo-helper","r":1,"P":0,"v":"3.1.1","e":"^1.85.0","h":"sha256-i845ZGeAs1CNG21Dvg4UfeDox7Z5Iw7cMfUman3gBqw="}
 , {"p":"cyclone-mind","n":"jsonl-vision","r":1,"P":0,"v":"0.4.0","e":"^1.100.0","h":"sha256-ytcQ6j5LGnD+b8hCsCk9gq1VndTbOBByp9kRVls5i5Y="}
-, {"p":"cycode","n":"cycode","r":1,"P":0,"v":"1.19.1","e":"^1.95.0","h":"sha256-eYGSJPdr2qDO8LeY2X9/tLIs+6lJJDnqW8G92vubd4M="}
+, {"p":"cycode","n":"cycode","r":1,"P":0,"v":"1.19.2","e":"^1.95.0","h":"sha256-+FLI8muVD78dBP76PJsKZbWeFiUKRhuikcBzy2kFH6E="}
 , {"p":"cyendd","n":"KlaudeCode","r":1,"P":0,"v":"1.0.0","e":"^1.85.0","h":"sha256-Do72bfONaiLYhSKN/OX8lfLPereMhX3E4HhYCH43yuU="}
 , {"p":"cyenite","n":"fable-flutter","r":1,"P":0,"v":"1.0.0","e":"^1.85.0","h":"sha256-dM3cjmkMedQaRVVQhTwY5AgjPQHMAwS6pSWO90my8ZY="}
 , {"p":"cyf","n":"pick-commits","r":1,"P":0,"v":"0.3.0","e":"^1.74.0","h":"sha256-PmPAQRSsAjON4kr5U8HoyeJT8Z+smZLt3VYpkEMoPfc="}
@@ -11429,7 +11441,7 @@
 , {"p":"david-j-lee","n":"github-dark-color-theme","r":1,"P":0,"v":"0.4.5","e":"^1.55.0","h":"sha256-7VvL9gmcd0gtv4NDRyohcrknZwWjmgdzKNfM1VCRcKo="}
 , {"p":"david-j-lee","n":"vscode-text-utils","r":1,"P":0,"v":"0.1.2","e":"^1.101.0","h":"sha256-FbMsEAC+j56QFwAg/GopzQFvBtPd+0ES6WJjbKQIUeM="}
 , {"p":"david-tejada","n":"beans","r":1,"P":0,"v":"0.6.0","e":"^1.90.0","h":"sha256-BAfj80Q5SGJXqjpOSH3/nXAcheqBOBjMj2kxWEEX6Zs="}
-, {"p":"davidbabel","n":"antigravity-icons-supercharged-blue","r":1,"P":0,"v":"1.0.6","e":"^1.88.0","h":"sha256-h0NfqmZ99b509gNq88R7eyH+SWbCe6HwH+2bXHd3FCA="}
+, {"p":"davidbabel","n":"antigravity-icons-supercharged-blue","r":1,"P":0,"v":"1.1.1","e":"^1.88.0","h":"sha256-LRrI+9/9P3NNIMG/bv6vhWiKhJBoPG7+5ZWJ0jw292Y="}
 , {"p":"davidbabel","n":"antigravity-icons-supercharged-gray","r":1,"P":0,"v":"1.1.1","e":"^1.88.0","h":"sha256-K5i65eEZwSC02PwpZ1yip9ytmyGUheGd0u+pBfoVjsI="}
 , {"p":"davidbabel","n":"clever","r":1,"P":0,"v":"0.1.2","e":"^1.15.0","h":"sha256-VcUh+XERctzFSYOgLln8RpDl/6PnSSiiA0qyHMFTpvk="}
 , {"p":"davidbabel","n":"vscode-simpler-icons","r":1,"P":0,"v":"1.6.7","e":"^1.5.0","h":"sha256-0TpYaU1DKLsL3/bKijLDQN0/A3EZNnSGho50oXcNLwE="}
@@ -12139,9 +12151,9 @@
 , {"p":"dripgrep","n":"drip-suite","r":1,"P":0,"v":"0.2.0","e":"^1.100.0","h":"sha256-jraY/KknL18KyCMIR8mGgconfsRW86EaE15BpyVSXj4="}
 , {"p":"dripgrep","n":"dripdb","r":1,"P":0,"v":"0.6.1","e":"^1.100.0","h":"sha256-sApAQ8VlLTYc8vH56XQRd0UmWIVQpPztXEtAjix/IJ8="}
 , {"p":"dripgrep","n":"dripdb-mcp","r":1,"P":0,"v":"0.1.0","e":"^1.101.0","h":"sha256-lPzjoHbBwaYBqGZtDc6H4W3z0fn08ioTLVp9EB9BQaA="}
-, {"p":"dripgrep","n":"dripgrep","r":1,"P":1,"v":"0.4.0","e":"^1.100.0","h":"sha256-rTlF/LkCl8ibKGta+S5Ofce5zdAhdJmXgq/c9+Yss7k="}
-, {"p":"dripgrep","n":"dripgrep","r":1,"P":2,"v":"0.4.0","e":"^1.100.0","h":"sha256-kBbNvwnzMcHNigTY5Bf5MKrF5NBFNmZ7V5ztYYN+ZLs="}
-, {"p":"dripgrep","n":"dripgrep","r":1,"P":4,"v":"0.4.0","e":"^1.100.0","h":"sha256-z5Qwtm6t1aPuWUyWP0z3AhjI1o+QiUW21KMZcmPMuBE="}
+, {"p":"dripgrep","n":"dripgrep","r":1,"P":1,"v":"0.5.2","e":"^1.101.0","h":"sha256-U6STQ/57vwmzoUE9aA1NeHfKVhO63GAO3ThMC02FzMs="}
+, {"p":"dripgrep","n":"dripgrep","r":1,"P":2,"v":"0.5.2","e":"^1.101.0","h":"sha256-syDGt85kYVz32y1dS60NK2yGBjEN3ITb9nN41xtZLoI="}
+, {"p":"dripgrep","n":"dripgrep","r":1,"P":4,"v":"0.5.2","e":"^1.101.0","h":"sha256-JJZXgu5Lr/r8k3od7Z7Gbjq3BcrpDbTr6Bg/4EgjGF0="}
 , {"p":"dripgrep","n":"dripview","r":1,"P":1,"v":"0.10.0","e":"^1.100.0","h":"sha256-iVSiwoBxREad7nGSaEZPyQbBpqgbBFVwBw47fUKawts="}
 , {"p":"dripgrep","n":"dripview","r":1,"P":2,"v":"0.10.0","e":"^1.100.0","h":"sha256-xYEmRdTqAbRO7lPOYiPiLucpHKZanCpDQmtLO7J7UVc="}
 , {"p":"dripgrep","n":"dripview","r":1,"P":4,"v":"0.10.0","e":"^1.100.0","h":"sha256-vHUB+3ljiJyvUMOv/46gu4ivSVl0Cho86FhqO1e8VRE="}
@@ -12480,7 +12492,7 @@
 , {"p":"ekkostech","n":"ekkos-connect","r":1,"P":0,"v":"3.2.1","e":"^1.90.0","h":"sha256-J8N9ovEJa7qmFTKXqzmRtgO3v2KlizzkYr4k2g9qXDo="}
 , {"p":"ekovegeance","n":"awesomecode","r":1,"P":0,"v":"2.1.0","e":"^1.43.0","h":"sha256-HKoL9VCxkPSMZEmtHZkQxdad4nnbB1JoFSdpk1ICTFY="}
 , {"p":"ekutch3609","n":"move-on-aptos","r":1,"P":4,"v":"0.1.215","e":"^1.93.0","h":"sha256-yqNkyOTjpf2RRwGUhqqpbNNAAWCEMY1XjmWIDufgU2g="}
-, {"p":"el-ermitanho","n":"arcanos-theme","r":1,"P":0,"v":"1.0.1","e":"^1.70.0","h":"sha256-As9eJwpsBSdnjCF/g4/nNMgYbXgtO0YsxzSbWbTXVw4="}
+, {"p":"el-ermitanho","n":"arcanos-theme","r":1,"P":0,"v":"1.1.0","e":"^1.70.0","h":"sha256-KpGFQ/3uoI7dVemmnx4LWIT+FdsbEZHSa3tLjtvyIoY="}
 , {"p":"el-thobhy","n":"devjournal-notes","r":1,"P":0,"v":"0.0.2","e":"^1.90.0","h":"sha256-0UnOhF437CUq1InI1OatkwCHTJjqlbhQ/WFuQZlhT2o="}
 , {"p":"el3ssar","n":"worktree-switcher","r":1,"P":0,"v":"0.1.2","e":"^1.84.0","h":"sha256-38K7FSbF9/jrIxlnsk66v/ebVGsH+0N00YcwNp5QQho="}
 , {"p":"el702791","n":"salesforcedx-vscode-core","r":1,"P":0,"v":"66.2.4","e":"^1.90.0","h":"sha256-KXAQLi0Qt00qCoMydC1AVX7744J0OF0IeHvdRlKMfSk="}
@@ -12515,9 +12527,9 @@
 , {"p":"eliasmeireles","n":"pretty-git-diff","r":1,"P":0,"v":"0.0.7","e":"^1.91.0","h":"sha256-Zg4GWibHWpzznummnKC8YZJnhmqNEFTVDQ5rmGAgm4U="}
 , {"p":"eliezer-organ","n":"lspt-language-support","r":1,"P":0,"v":"1.5.8","e":"^1.60.0","h":"sha256-fj5NJTkj0rbDeToM9AAPgzRaGyYT15s5T06rsvBks40="}
 , {"p":"eliezerchavez","n":"ec-brand-theme","r":1,"P":0,"v":"1.0.1","e":"^1.80.0","h":"sha256-f8SrZMINAqHXH5n12UD/4OiEUgSGVFI6kfeLLlg21u8="}
-, {"p":"elijah-potter","n":"harper","r":1,"P":1,"v":"2.13.0","e":"^1.96.2","h":"sha256-LrAgzFJXBR/4dqukRDHVi/ZEB0rKlA/JhEeoLHgZiFo="}
-, {"p":"elijah-potter","n":"harper","r":1,"P":2,"v":"2.13.0","e":"^1.96.2","h":"sha256-HGp9x+WgflTVcYl+LQ4qmR7vxd8DtjTNzvwMJTNGypg="}
-, {"p":"elijah-potter","n":"harper","r":1,"P":4,"v":"2.13.0","e":"^1.96.2","h":"sha256-+lYDYeHFMFZq/c5fKTI5uAz3ukQyt5M5aYO13DpWLrE="}
+, {"p":"elijah-potter","n":"harper","r":1,"P":1,"v":"3.3.0","e":"^1.96.2","h":"sha256-zANHyrwcpfSLsp32dohZPZjn/MzvKT/jJvxtvw7ovAU="}
+, {"p":"elijah-potter","n":"harper","r":1,"P":2,"v":"3.3.0","e":"^1.96.2","h":"sha256-/QyFJ7ThzTMRbJKhu+0wL9cXhA4dbEVy1vOpr6nzcmc="}
+, {"p":"elijah-potter","n":"harper","r":1,"P":4,"v":"3.3.0","e":"^1.96.2","h":"sha256-rU6730OWFtrxCKw3U2HEzzXXHWmpgc5fP8BTEfmzodc="}
 , {"p":"elijahlucian","n":"reaper-jsfx","r":1,"P":0,"v":"1.0.0","e":"^1.75.0","h":"sha256-Y01Yr6I8pYQMQerbi8zSo6PrAkw/U9qfws2QJKlSZhI="}
 , {"p":"eliocamp","n":"pbs-workbench","r":1,"P":0,"v":"0.1.3","e":"^1.85.0","h":"sha256-qVGRFnVt4qTIsaXUGUt2kyByDNyapJM3Qm4Yemr8uPk="}
 , {"p":"eliorc","n":"riskified-theme","r":1,"P":0,"v":"1.0.4","e":"^1.96.0","h":"sha256-soznP4T0JSUWzoLVdBMBtMvGellGcBb6x1IjM5ryGXk="}
@@ -12859,7 +12871,7 @@
 , {"p":"evolvecode-ai","n":"evolve-ai","r":1,"P":1,"v":"2.1.1","e":"^1.85.0","h":"sha256-Io4iwTUsMRHLCDT80wteF+egGtth+/BjCygncxt2LlA="}
 , {"p":"evolvecode-ai","n":"evolve-ai","r":1,"P":2,"v":"2.1.1","e":"^1.85.0","h":"sha256-sgSCvVtjgfkPsGUpo23c3jVpDoMHYi5b4KGf3WCWqso="}
 , {"p":"evolvecode-ai","n":"evolve-ai","r":1,"P":4,"v":"2.1.1","e":"^1.85.0","h":"sha256-4up8cOa2XDMT6cL5JVpaG0iTpswtoTnYSFAC/Ml+fTA="}
-, {"p":"evsyukov","n":"hledger","r":1,"P":0,"v":"0.5.67","e":"^1.110.0","h":"sha256-G24CFun0YZbNp470n7moYosoXq+565d71aAcEiq7bns="}
+, {"p":"evsyukov","n":"hledger","r":1,"P":0,"v":"0.5.69","e":"^1.110.0","h":"sha256-vEcjvTxoxnbWC+kHNsX957DoEkhmXQ/WYlkSaw8WxBc="}
 , {"p":"evuela","n":"multi-agent-llm","r":1,"P":0,"v":"0.2.2","e":"^1.85.0","h":"sha256-PqTBHvtC3Ag2jw2WMQLgXnwPd66UK1QbVQiyI/6Fho0="}
 , {"p":"evymo","n":"aisha-dirigent","r":1,"P":0,"v":"0.9.0","e":"^1.99.0","h":"sha256-f24Lgb3G01ny4JhRX0k7kkdZSK3N090HYfkiYKPRe8s="}
 , {"p":"evzen-wybitul","n":"magic-racket","r":1,"P":0,"v":"0.9.0","e":"^1.74.0","h":"sha256-EpSSSYoVnXHgJKoqSuMf/fTnGxAVqmc+RfXE5/HZ/C0="}
@@ -13017,7 +13029,7 @@
 , {"p":"fastrepl","n":"fastrepl","r":1,"P":0,"v":"0.0.10","e":"^1.88.0","h":"sha256-ARIBnhp1TwzeRZ/YPXGrCl8JRvfXWODxzhj3HHyq8Xw="}
 , {"p":"fatemeh-mokhtari","n":"claude-dancing-cat","r":1,"P":0,"v":"0.1.4","e":"^1.80.0","h":"sha256-IQR+Fv5Ih826dzN3cv+1RfIIST4UJ1WcpDq9QgFKFCQ="}
 , {"p":"fathohm","n":"fathohm-vscode","r":1,"P":0,"v":"0.1.0","e":"^1.90.0","h":"sha256-BVj8S0wgZu+hyg+xhSM+Yy0Ih2p0v1kIeASLKvj0STU="}
-, {"p":"fathulfahmy","n":"lunarkeymap","r":1,"P":0,"v":"1.3.2","e":"^1.74.0","h":"sha256-WdjurFAUJg3PeYWFqR/dUs5hBk7QEmf0wD3J6Qif+b8="}
+, {"p":"fathulfahmy","n":"lunarkeymap","r":1,"P":0,"v":"1.3.4","e":"^1.74.0","h":"sha256-PCWyClnzF4nyC7DhiMrXW3qKTl56iTZIndEeMgBIXLw="}
 , {"p":"fatimafzal188","n":"commitai","r":1,"P":0,"v":"0.0.2","e":"^1.80.0","h":"sha256-RSTYnNGnN2PSjAHKP3jCPDypPEAO3akFfpSlDhQvp3c="}
 , {"p":"fatterdev","n":"ibis-assistant","r":1,"P":0,"v":"1.1.0","e":"^1.144.0","h":"sha256-GUdJP25VDFTKy65pntdt+isCSI/CvySkgMHlcij5Nfw="}
 , {"p":"fatterdev","n":"rpt-studio","r":1,"P":0,"v":"0.2.1","e":"^1.140.0","h":"sha256-HjpsinjR8OTGM4B9I0SXZbbqzmKRABH5OHqb2IRRxrI="}
@@ -13469,7 +13481,7 @@
 , {"p":"fischeti","n":"astli","r":1,"P":1,"v":"0.8.1","e":"^1.91.0","h":"sha256-cr1fTUWJCaBaDKrGnVQ9uRCLT6raqhTrx8pwfgBz434="}
 , {"p":"fischeti","n":"astli","r":1,"P":2,"v":"0.8.1","e":"^1.91.0","h":"sha256-0SiApxJJueFhhE8C1pkKn5x5TKiODcLzROHZdlBIjCo="}
 , {"p":"fischeti","n":"astli","r":1,"P":4,"v":"0.8.1","e":"^1.91.0","h":"sha256-fi40mnHQ5VtPRst+RjKG1qE96j0TDKXBJGhiuW0mUoU="}
-, {"p":"fishan","n":"chronex","r":1,"P":0,"v":"0.0.13","e":"^1.85.0","h":"sha256-/Sedk6c0Z/vU72h06nQmHyIWV9oAoeBw2ZycHpJeViM="}
+, {"p":"fishan","n":"chronex","r":1,"P":0,"v":"0.0.14","e":"^1.85.0","h":"sha256-Afo0OQ+dC802bdSIxhOFMe9lw88lkP2gCdnS0qwjZAo="}
 , {"p":"fisheva","n":"eva-theme","r":1,"P":0,"v":"2.9.1","e":"^1.63.0","h":"sha256-azRjgf6Idj4PfeKpfijV7A3eWhUlFhajfps98n6lOF4="}
 , {"p":"fission-systems","n":"fission-decompiler","r":1,"P":0,"v":"0.1.0","e":"^1.101.0","h":"sha256-iLu1QvZQbq7rYwMNUeMQjdEuevjYHAxjISfxaE9A/zk="}
 , {"p":"fitlcarlos","n":"angular-project-creator","r":1,"P":0,"v":"1.0.6","e":"^1.74.0","h":"sha256-csaaFSgG2acgHx7lhxjFEuxYeL4RbC5APvdBrcRf1tA="}
@@ -13550,7 +13562,7 @@
 , {"p":"flowdeck","n":"FlowDeck","r":1,"P":0,"v":"1.10.0","e":"^1.99.0","h":"sha256-kyjKtWb574GB6UfSllcwHaCbejcYMtmW2oPO3pI1Sys="}
 , {"p":"flowerace","n":"copylinecontent","r":1,"P":0,"v":"1.0.0","e":"^1.57.0","h":"sha256-6lOg6+0lOyw2zmNiHDa7C+aZyc+XxIsNGd3eJYDjwW0="}
 , {"p":"flowgraph-studio","n":"flowgraph-studio","r":1,"P":0,"v":"0.2.10","e":"^1.90.0","h":"sha256-lQV3a5gnzzjLrLkcAHnCGX06bsqpZiE49yIt//XG/MM="}
-, {"p":"flowlens-studio","n":"flowlens-for-dataform","r":1,"P":0,"v":"0.9.2","e":"^1.85.0","h":"sha256-Y7pURfcA75W7COfl5zJjQ1Yb7dBMKQkMpPETOYpvSGI="}
+, {"p":"flowlens-studio","n":"flowlens-for-dataform","r":1,"P":0,"v":"0.9.3","e":"^1.85.0","h":"sha256-Ojvbog1XzrK3E17D36HiLNcaL+ScqnTquTq9s25L5Io="}
 , {"p":"flowpact","n":"vscode-flowpact","r":1,"P":0,"v":"0.29.3","e":"^1.101.0","h":"sha256-8z+C4/GPi+O5mgTaCWflCWByM8EErcl2rKZnn+w0hYk="}
 , {"p":"flowrelay","n":"flowrelay","r":1,"P":0,"v":"1.11.4","e":"^1.85.0","h":"sha256-foOBsI916YFMs9H2fnjdtSxDIXXfqPUoNBf/lCcMdCw="}
 , {"p":"flowtype","n":"flow-for-vscode","r":1,"P":0,"v":"1.5.0","e":"^1.30.0","h":"sha256-+WsyO/nfcbMYPyjlvzn6Wp4CY5tt9qZV9c9XJ0mhGK8="}
@@ -13649,6 +13661,7 @@
 , {"p":"fortran-lang","n":"linter-gfortran","r":1,"P":0,"v":"4.0.0","e":"^1.67.0","h":"sha256-mwykUG4onlK2ev4jiIk4XCse/8vuGG0YJucR7Z4SGvg="}
 , {"p":"fortwhimsy","n":"tandem-markdown","r":1,"P":0,"v":"0.1.3","e":"^1.120.0","h":"sha256-ffaTS40BA+4St8cA5oMF7aMCoCc4vcwXAGenyiJVWiY="}
 , {"p":"forward2k","n":"phpnexus","r":1,"P":0,"v":"1.0.1","e":"^1.88.0","h":"sha256-iuj5zbMqRPcdyaBF4bHsV5enJwetMFomjhYBXFrNBpc="}
+, {"p":"forwcc","n":"markdown-multilevel-numbering","r":1,"P":0,"v":"1.1.18","e":"^1.85.0","h":"sha256-9AuGZuOO5eaa0T3emA58ac3Xowtc2Pjm4xTTEoU7y5s="}
 , {"p":"forxer","n":"blade-components-ide-helper","r":1,"P":0,"v":"1.0.5","e":"^1.85.0","h":"sha256-vwHPj1ZawOhu+wJDTto+wo4SgJmB7IjpMm+RozT/4Wk="}
 , {"p":"fossamagna","n":"amplify-backend-vscode","r":1,"P":0,"v":"0.15.3","e":"^1.90.0","h":"sha256-OX8NWY6a7HQo+94F9zwaLyZdWWonyNJrfkK0rP7uaqU="}
 , {"p":"fosteev","n":"agentura","r":1,"P":0,"v":"0.3.0","e":"^1.100.0","h":"sha256-lrAj8Hm2edm8rpbqASuWNaPONEZHusOaAqirTn2pdVk="}
@@ -13662,7 +13675,7 @@
 , {"p":"foxhoundn","n":"synthax","r":1,"P":0,"v":"0.1.13","e":"^1.30.0","h":"sha256-lZo4yXArHtIzZSTQYInJSRe2XM94+r7hSuXJHQU0iOw="}
 , {"p":"foxication","n":"bevy-inspection","r":1,"P":0,"v":"0.1.2","e":"^1.74.0","h":"sha256-26MQbL1Pl0gmz0sSBmlRmbvxlQjcQx1jdgOJ4yqd8/Q="}
 , {"p":"foxundermoon","n":"shell-format","r":1,"P":0,"v":"7.2.8","e":"^1.36.0","h":"sha256-mmh3tWIzy/kmHO0jWraNYBw6+2vqBnPZFXIDaRB8vck="}
-, {"p":"fqix","n":"apple-container-tools","r":1,"P":4,"v":"0.17.0","e":"^1.90.0","h":"sha256-W233hk3/jF3RcIROumjngnSQZdai/bsBro3zE0w3F+8="}
+, {"p":"fqix","n":"apple-container-tools","r":1,"P":4,"v":"0.18.0","e":"^1.90.0","h":"sha256-Q4JDvL2vcMaC9zgSdlMxEK5ycC4BXj9PEwMu26yMe9w="}
 , {"p":"fqix","n":"lima-desktop-vscode","r":1,"P":0,"v":"0.1.0","e":"^1.90.0","h":"sha256-RkBmM8mLrUlZQStJDeUBQq9KerjFz5d7Nz4RIIZRC4o="}
 , {"p":"fqix","n":"lua-devtools","r":1,"P":1,"v":"0.5.0","e":"^1.91.0","h":"sha256-uXhY/qvfsTfOAlJe9RX5b6LcjY7EwrTwSaR/YfzfPs0="}
 , {"p":"fqix","n":"lua-devtools","r":1,"P":2,"v":"0.5.0","e":"^1.91.0","h":"sha256-aZO+EqRZ1sJtGJcpriHAi+mg7IDJaKJN+apXPp9Gcz4="}
@@ -13730,7 +13743,7 @@
 , {"p":"freerave","n":"dotenvy","r":1,"P":0,"v":"2.3.0","e":"^1.90.0","h":"sha256-GxBY+YfLzyyH4uxFFnHV+AFJ20aRcPeaIXaNd1Qbiik="}
 , {"p":"freerave","n":"dotfetch","r":1,"P":0,"v":"2.2.0","e":"^1.80.0","h":"sha256-/yI+/r7iQD+1rB8jhhcqvDdr6gROZQs7KKpcDfCa9hs="}
 , {"p":"freerave","n":"dotreadme","r":1,"P":0,"v":"1.2.0","e":"^1.75.0","h":"sha256-JKNAj8y3PWHXpdLi1fFREcTxloD6WhKk6ADjAMTq25Y="}
-, {"p":"freerave","n":"dotshare","r":1,"P":0,"v":"3.8.3","e":"^1.90.0","h":"sha256-R517C8pwTzCgqaHi3Bx16fELGrCtHMwnRfbyIxymlEY="}
+, {"p":"freerave","n":"dotshare","r":1,"P":0,"v":"3.8.7","e":"^1.90.0","h":"sha256-dhiYkbJXUf7rbca5/7otXbSoDSxAnMmeL5lLIfWVaBs="}
 , {"p":"freeroll","n":"freeroll-casino","r":1,"P":0,"v":"0.1.4","e":"^1.90.0","h":"sha256-kMvTOq2YFlHjbIVbzjRfuQydOMxLkHLHBVkOWwclo0w="}
 , {"p":"freewebsolution","n":"webdev","r":1,"P":0,"v":"0.1.5","e":"^1.90.0","h":"sha256-+L3w189oNedZXh8C8kNU1gpqYl1YlXJJUqoSXqilPaw="}
 , {"p":"fregante","n":"ghost-text","r":1,"P":0,"v":"1.4.1","e":"^1.76.0","h":"sha256-5idp/VvnWBO0Ng4u0fo19gI4NvbDNIjuDrlyR9KrKNE="}
@@ -13760,7 +13773,7 @@
 , {"p":"frontment","n":"9router-agent","r":1,"P":0,"v":"1.2.1","e":"^1.85.0","h":"sha256-RmAi3G6eTM79kz1xt3B3gFNqDoNCX5T5i/zh0AQ2iW8="}
 , {"p":"frostime","n":"frostpi","r":1,"P":0,"v":"0.18.2","e":"^1.99.0","h":"sha256-VxpXb+8dm9ut//TbctMvB5jfG0q4aae22qqVYvpaNas="}
 , {"p":"frostming","n":"pic-od-vsc","r":1,"P":0,"v":"0.0.1","e":"^1.107.0","h":"sha256-pF5VQjzBeXzKW1ZeJOqeCrSdbg2z4hemkTTMULlURbA="}
-, {"p":"frowningdev","n":"django-orm-lens","r":1,"P":0,"v":"0.22.8","e":"^1.85.0","h":"sha256-zfJ2hn3t3GBH5rgPYQjHGd13fFy4J/m3cHX3qSTPjXM="}
+, {"p":"frowningdev","n":"django-orm-lens","r":1,"P":0,"v":"0.23.0","e":"^1.85.0","h":"sha256-uaOf+Cszf9H+VXPw1M05qGLA0dDWdl1EYL9hQnMqoqY="}
 , {"p":"frunoob","n":"ankimini","r":1,"P":0,"v":"2.0.3","e":"^1.78.0","h":"sha256-wFMNHVfY6vwyAsuE6g12WWH1RUjspHWrumwWcMBuZhk="}
 , {"p":"fschwidom","n":"search-current-selection","r":1,"P":0,"v":"0.0.4","e":"^1.80.0","h":"sha256-LF+IG80iTGkhsq4pzNmuCe/TTXpZYuhxaMwe1dl1xi0="}
 , {"p":"fseitun","n":"cursor-logged-user-indicator","r":1,"P":0,"v":"0.7.0","e":"^1.85.0","h":"sha256-OfP5nvvORFYowFbwKZ8sfvJUZqhUQ8W2PT2oRBuLXik="}
@@ -14369,6 +14382,7 @@
 , {"p":"gordon-vidal","n":"video-preview-enhanced","r":1,"P":0,"v":"0.14.1","e":"^1.82.0","h":"sha256-kstgUCs5DKiE5+nWvgmrbWC9o+BXRmDSFnUGYMe7Qbo="}
 , {"p":"gornivv","n":"vscode-flutter-files","r":1,"P":0,"v":"5.0.0","e":"^1.85.0","h":"sha256-dnOuKXmDAgbkPY9gAyJiwGB/eMOYyoSDcKWursU8i+s="}
 , {"p":"gorobetselena52","n":"grunt","r":1,"P":0,"v":"1.95.4","e":"^0.0.0","h":"sha256-Rey8yc/bIwleSwQKWzU+4J8XEuImZvZpchkdpdtwEm0="}
+, {"p":"goroute","n":"goroute-einvoicing","r":1,"P":0,"v":"0.3.0","e":"^1.101.0","h":"sha256-CjjySd3WTVim80TQ7RzMEa3ZmIc5OatfmUaZ8bLTYbk="}
 , {"p":"gorth-tm","n":"your-project-manager-Organizer","r":1,"P":0,"v":"13.0.4","e":"^1.74.1","h":"sha256-k1txOMD3WDH5yL9gCjNoEgQVWKiiG9BjY0rd91Dpzb8="}
 , {"p":"gosavetool","n":"gosavetool","r":1,"P":0,"v":"1.0.2","e":"^1.80.0","h":"sha256-WA+O50DqF8JKuAFlQ/SjC/vtwIedQFro2g0PPMKJd3w="}
 , {"p":"gosvig123","n":"css-class-counter","r":1,"P":0,"v":"0.5.6","e":"^1.95.0","h":"sha256-qJwiFA6ZBIMkNnnMMXQhDFd8y8w/pEfLw3X468L4vE8="}
@@ -14378,7 +14392,7 @@
 , {"p":"gpolito","n":"markdown-to-github-style-html","r":1,"P":0,"v":"1.0.0","e":"^1.80.0","h":"sha256-Jx+6Oihw26gBNxMY4udKt0C9Qp7l3GvLUhH2I/7QmI8="}
 , {"p":"gpoore","n":"codebraid-preview","r":1,"P":0,"v":"0.17.0","e":"^1.63.0","h":"sha256-fFhAgFFlt95fTRUaHOBIMrTE3X+00bwubKrfMOEKCPI="}
 , {"p":"gpsbird","n":"CodemapExtension","r":1,"P":0,"v":"1.2.17","e":"^1.103.0","h":"sha256-oZJebypvfE3cgRH39CxLTNARLQwirncUTcpN1WYIfgw="}
-, {"p":"gpsolutions","n":"in-file-markdown-review","r":1,"P":0,"v":"0.46.49","e":"^1.80.0","h":"sha256-j41kPxg6cny+7Z9kjBLl7lkHhUuZJOrWZfmQjMadJk8="}
+, {"p":"gpsolutions","n":"in-file-markdown-review","r":1,"P":0,"v":"0.46.100","e":"^1.80.0","h":"sha256-D8PmaO9fM99YW2mKdspVloJMLzsnhNrEr9vl2jXX9a0="}
 , {"p":"gpsolutions","n":"markdown-collab-plugin","r":1,"P":0,"v":"0.44.9","e":"^1.80.0","h":"sha256-WdQUqyPwClFNLLOwz59UmauZCfTrJzvjipY1NNEIvbU="}
 , {"p":"gpsolutions","n":"md-diff-redirect","r":1,"P":0,"v":"0.2.1","e":"^1.100.0","h":"sha256-X2aGCUZ1D2oyG5PMre/vW8CV55BTDLPNrfaRj8dPUtA="}
 , {"p":"gpulogy","n":"letthembuild","r":1,"P":0,"v":"1.1.59","e":"^1.90.0","h":"sha256-95Vk2eS/KGLRCniuvvk+jyLGs8FW06x3jBVZZelP9t0="}
@@ -14452,7 +14466,7 @@
 , {"p":"gtiazara","n":"opencode-companion","r":1,"P":0,"v":"0.10.0","e":"^1.102.0","h":"sha256-cFiZILyGxc82jFm2iP8KJgC6/f5OsjNvnN3HerfniYQ="}
 , {"p":"gtumedei","n":"orca-theme","r":1,"P":0,"v":"1.0.0","e":"^1.67.0","h":"sha256-sxyIbCObR+9VGRrBp17nnCR2UFwVIvMQzRijVGuqFr4="}
 , {"p":"guardbee-ai","n":"guardbee-vscode","r":1,"P":0,"v":"0.5.0","e":"^1.95.0","h":"sha256-R+cKMVuY8J6KNbif2DSG2eTnBVe3eP4jxfVhVkQ8q6k="}
-, {"p":"guardian-ai","n":"eigenscope-vscode-pi","r":1,"P":0,"v":"0.2.20","e":"^1.95.0","h":"sha256-jLbTPEXmw76cRGI3oW96pMG9iPZwYYCvgLW7vJwSBj4="}
+, {"p":"guardian-ai","n":"eigenscope-vscode-pi","r":1,"P":0,"v":"0.2.25","e":"^1.95.0","h":"sha256-3SbKYS4sDk7HLVAhXqkL8IQ0HzYOEz3x4t25sBJm8wI="}
 , {"p":"gudlab","n":"gud-api","r":1,"P":0,"v":"0.6.1","e":"^1.96.0","h":"sha256-8HWQ1Sr1ZV4xEmWEaKxTCx3qFF8/3+RPZFxbloh/y9o="}
 , {"p":"gudlab","n":"guddb","r":1,"P":0,"v":"0.7.1","e":"^1.85.0","h":"sha256-R4stzykzgpuZRRzNQv5kFy9ZlRz95IDRHe3IiEXdugQ="}
 , {"p":"gudzpoz","n":"vscode-brocatel","r":0,"P":0,"v":"0.0.4","e":"^1.87.0","h":"sha256-9xI/1Wp4JqAfBMyWoKKzGRve3t+uRgyZIeyHOzmnvvk="}
@@ -14495,6 +14509,7 @@
 , {"p":"guyzocoder","n":"pomodoro-perso","r":1,"P":0,"v":"0.4.2","e":"^1.80.0","h":"sha256-NR2KiFaU13yGLXRQcePwgsM6EG3gqB4ewh1jDurWBeY="}
 , {"p":"guza","n":"tabarchive","r":1,"P":0,"v":"1.1.3","e":"^1.80.0","h":"sha256-H6VtcCbohxDzwRSr/Dy6szv7v7guLB+3mk6KxRA/EWQ="}
 , {"p":"gv","n":"Gv","r":1,"P":0,"v":"1.0.6","e":"^1.101.0","h":"sha256-MOJYFFqgPOHUYRTAaHuQrn06a0S/nPjYPHLnEHWulfM="}
+, {"p":"gvadrevu","n":"docupeek","r":1,"P":0,"v":"1.0.2","e":"^1.90.0","h":"sha256-k8Rkpm3nRfh8c8qluC9e19kh11eg0sR4mrj+vcBwZm8="}
 , {"p":"gvart","n":"proschi","r":1,"P":0,"v":"0.22.0","e":"^1.91.0","h":"sha256-jwh6H/QRkRswsfEF5ZCCm4BejvUwbdhHxg1Km0GUd68="}
 , {"p":"gvastethecreator","n":"color-my-workspaces","r":1,"P":0,"v":"0.0.33","e":"^1.134.0","h":"sha256-updfNGLnKxZXmmRv+DvB7EeucmJW/B6jxr/tuqyVQ/M="}
 , {"p":"gvelasq","n":"tomorrow-night-bright-r-classic","r":1,"P":0,"v":"0.1.3","e":"^1.94.0","h":"sha256-RLOyvbqPgGe88Wm3+m8IOjmjXlW12Rt0m8Cbi2YXgyk="}
@@ -14523,13 +14538,13 @@
 , {"p":"h3c","n":"coding-workflow-ai-flow","r":1,"P":0,"v":"0.2.11","e":"^1.85.0","h":"sha256-N+lCeEoqnV+qhw0rjSAP3JlBJ3y663yum8/+3aAjZ5M="}
 , {"p":"h3knix","n":"dateversion","r":1,"P":0,"v":"0.2.0","e":"^1.0.0","h":"sha256-48C67K3bp7yemNl8IV1MFE3Jt3BwJqcoOQqnP1aKV+U="}
 , {"p":"h5s","n":"llms-txt-generator","r":1,"P":0,"v":"0.1.1","e":"^1.104.0","h":"sha256-L6EInUMVzbURF2fjNcOR5miKzZsNSyKoPdo0u079XgY="}
-, {"p":"h5web","n":"vscode-h5web","r":1,"P":0,"v":"0.2.2","e":"^1.100.0","h":"sha256-zOjEZeUx3HGOUtRgQV0v2wqLVJhhggPb0OScDC+jT+M="}
+, {"p":"h5web","n":"vscode-h5web","r":1,"P":0,"v":"0.2.6","e":"^1.100.0","h":"sha256-rlL4Lw+BEnAntI3bwvzUzs1EdF0lmuWSJF1j5qi+GO4="}
 , {"p":"h6s8n","n":"antigravity-persian-rtl","r":1,"P":0,"v":"1.0.2","e":"^1.80.0","h":"sha256-aQF0v8bXmHoXucZ/30IJC/yhvr9CWhaePyLHsEcD3Vc="}
 , {"p":"haberdashPI","n":"master-key","r":1,"P":0,"v":"1.4.4","e":"^1.118.0","h":"sha256-07PqMoGrcMfIjfFJLZEkNpXjQ58GtvAVWr0iWkh9I2Q="}
 , {"p":"haberdashPI","n":"selection-utilities","r":1,"P":0,"v":"1.0.0","e":"^1.134.0","h":"sha256-StniEPv5De8vZJQpsol5uZUm9/a+Vz9MNmSR8IgXM9k="}
 , {"p":"haberdashPI","n":"vscode-select-by-indent","r":1,"P":0,"v":"0.3.3","e":"^1.44.0","h":"sha256-AoSPjupEG0ON2IFACOKpvlMBfD/jtukEZQjWyR4VenI="}
 , {"p":"habibium","n":"bengali-spell-checker-vscode","r":1,"P":0,"v":"0.4.0","e":"^1.146.0","h":"sha256-Zj+7mC9sFlFYxuxHvYrz29hkTmcn7Xobg8w08+YRrow="}
-, {"p":"habiburrahman","n":"aiep-provider-manager-launcher","r":1,"P":0,"v":"0.2.121","e":"^1.90.0","h":"sha256-TOXeVLY344YIzmh444eiEc5tj8fuqu4nl5a/rRmXmvI="}
+, {"p":"habiburrahman","n":"aiep-provider-manager-launcher","r":1,"P":0,"v":"0.2.124","e":"^1.90.0","h":"sha256-vfyitkaDMK62zTjvsygnAQfdBPJsdF7I9onvUmGNQeA="}
 , {"p":"hackatime","n":"hackatime-time-tracker","r":1,"P":0,"v":"30.2.2008","e":"^1.89.0","h":"sha256-rkCUUR0I+2fJVyU1ZUAX/6P1aDwRRAWh3yJXotu1thk="}
 , {"p":"hackbg","n":"sophia","r":1,"P":0,"v":"2.1.0","e":"^1.25.0","h":"sha256-F9Q4k/wNCnfjmJNo5v7uLSLMewqDnTvgLzLAlShkxYY="}
 , {"p":"hackerai","n":"hackerai-repeater","r":1,"P":0,"v":"1.8.1","e":"^1.85.0","h":"sha256-SzcS3Zg5wnAQrCFmNbn27gcxVp/lkQ1juYOfzHN3ZTU="}
@@ -14903,7 +14918,9 @@
 , {"p":"homka122","n":"diffback","r":1,"P":0,"v":"0.1.0","e":"^1.106.0","h":"sha256-qXo/ruVwH/jS5m2gFfyPcTA4kLbF95xbOg0eed3XPAI="}
 , {"p":"hommy36","n":"stm32-easy-tool-kit","r":1,"P":0,"v":"0.7.17","e":"^1.96.0","h":"sha256-LqebX56iv3CQsVMsNWYXKCIo7ohhvzHK/HaUO82qYFY="}
 , {"p":"honestarchitector","n":"iris-csharp","r":1,"P":0,"v":"0.1.0","e":"^1.101.0","h":"sha256-tlUOGiTKLlMWRyFsvTksnPY6MDy91NmwSY4o3huhTDM="}
+, {"p":"honestarchitector","n":"iris-python","r":1,"P":0,"v":"0.1.0","e":"^1.101.0","h":"sha256-5lGjRoGwBI+B/mpzG1d+e67/U9h42J96BXe7heAK1lg="}
 , {"p":"honestarchitector","n":"iris-ruby","r":1,"P":0,"v":"0.1.0","e":"^1.101.0","h":"sha256-1h/BaMt731gDMsu616FJG7UB6ThDws94NZMGs4oxHjQ="}
+, {"p":"honestarchitector","n":"iris-typescript","r":1,"P":0,"v":"0.1.0","e":"^1.101.0","h":"sha256-88M6gbii41POW0DAJi2q7e1sWAc9hkvB2ajPRSmVmNU="}
 , {"p":"honestarchitector","n":"nomos","r":1,"P":0,"v":"0.4.2","e":"^1.101.0","h":"sha256-+OXlT1qPcb+YkwenrltJLJl6pAnv2spyBh0JcsOIw5o="}
 , {"p":"honestarchitector","n":"nomos-agents","r":1,"P":0,"v":"0.1.0","e":"^1.101.0","h":"sha256-Fb76POYCEOKJQgDwXCOmc6Tks+dqZQMTeIjsh0SVQqU="}
 , {"p":"honestarchitector","n":"nomos-csharp","r":1,"P":0,"v":"0.4.0","e":"^1.101.0","h":"sha256-xaO8gJ0m84NBr2dGFsNVgU9InrdRIg0lGUMUWQXQ0P0="}
@@ -14975,6 +14992,9 @@
 , {"p":"houssam-ouatmani","n":"spring-jpa-autocomplete","r":1,"P":0,"v":"3.0.0","e":"^1.136.0","h":"sha256-5aORlCmL2HdAS07cQlNuqXMjnBZl3odxmFxCIPmElio="}
 , {"p":"houssam-ouatmani","n":"thymeleaf-companion","r":1,"P":0,"v":"2.1.0","e":"^1.85.0","h":"sha256-ZSmVVCbOutVJ7qajpUw2SEUk/zUFgkWy17QQdltpp5s="}
 , {"p":"houzehang","n":"super-right-click","r":1,"P":0,"v":"0.0.2","e":"^1.120.0","h":"sha256-DLZh0Cn9xkI6qf3RHOFESXS7sXzcVhZPErJdtdeIFOg="}
+, {"p":"houzin","n":"vscode-scp-gui","r":1,"P":1,"v":"1.0.3","e":"^1.85.0","h":"sha256-2/Wpjo8yURKdEIuo+VukC7ZEgAjbWC5drG6eDPE1yiE="}
+, {"p":"houzin","n":"vscode-scp-gui","r":1,"P":2,"v":"1.0.3","e":"^1.85.0","h":"sha256-eJ8oAcxE2uTa3FWuQMoSNLlKKgKezGHjnrPX7WAL9ws="}
+, {"p":"houzin","n":"vscode-scp-gui","r":1,"P":4,"v":"1.0.3","e":"^1.85.0","h":"sha256-0eH2j9gmehRqC7PgfW4BaG1ziAc2gIOKwND3MrkFV9Q="}
 , {"p":"hovecapital","n":"night-owl-black-hove","r":1,"P":0,"v":"1.4.0","e":"^1.74.0","h":"sha256-q6wQxbp+Xpa7tZZnIkTyx6RFyIZVbfDsb5HPkhwL9EI="}
 , {"p":"howardzuo","n":"vscode-git-tags","r":1,"P":0,"v":"1.4.4","e":"^1.45.1","h":"sha256-k+O4wILkt3mQx+oXQ1c3aUMuSkTx3SC/1LhtCAuWkqA="}
 , {"p":"howcasperwhat","n":"comment-formula","r":1,"P":0,"v":"1.4.0","e":"^1.84.0","h":"sha256-ByZm7+mZxPZWx3UnKYbFTJw1TBVobnM3mSGRYdvjbiY="}
@@ -15001,7 +15021,7 @@
 , {"p":"hronaut","n":"hronaut","r":1,"P":0,"v":"3.12.3","e":"^1.101.0","h":"sha256-cvaAXVVWec8PtzecqKzocp7rF32T4B6yPO0SfChQ9og="}
 , {"p":"hroussea","n":"42-norminette-v2","r":1,"P":0,"v":"0.5.1","e":"^1.52.0","h":"sha256-Jp5u8nhlzZ7gjNWEvO08mvrJSjOXrShHuVC03Z0pR+8="}
 , {"p":"hsaeed3","n":"zyx-themes","r":1,"P":0,"v":"1.0.6","e":"^1.70.0","h":"sha256-t1WH4Pzg09xKmURQQLELel9DPGF8BUkUEe/akZj8Fq4="}
-, {"p":"hsandmann","n":"inkseal","r":1,"P":0,"v":"0.1.4","e":"^1.100.0","h":"sha256-G9+qgcfk5RVRYD74vwrSMiwytVRIf1RbfBorypaArOw="}
+, {"p":"hsandmann","n":"inkseal","r":1,"P":0,"v":"0.1.7","e":"^1.100.0","h":"sha256-52HGHYt1Zb0H+0DA4zHJRqgeyxbiz9JDvoKl/GkPoUg="}
 , {"p":"hsctech-dev","n":"blobl-lsp-vscode","r":1,"P":0,"v":"0.10.0","e":"^1.82.0","h":"sha256-Tf+awOzx9yc7DkyKvEh3vN08GTaTnRMoVen2E7mQ8ys="}
 , {"p":"hskala5251","n":"cmake","r":1,"P":0,"v":"0.0.18","e":"^1.10.0","h":"sha256-eznPPSFIeZ0CaJ6r2atFL8k3FsZNKEUeJXSoA2LpE4U="}
 , {"p":"hss","n":"web-viewer","r":1,"P":0,"v":"0.0.2","e":"^1.94.0","h":"sha256-8OyLZ0GgLxCI9PQJlIKhudbNGltiH5WCgHxwyCjvDEk="}
@@ -15137,7 +15157,7 @@
 , {"p":"hynexia","n":"command-center-for-claude-code","r":1,"P":0,"v":"0.15.1","e":"^1.90.0","h":"sha256-rG6s16jfAm3hoxWB1y8/1kxxrm2mxXcLnL79AetyOUc="}
 , {"p":"hyoban","n":"tailwindcss-classname-highlight","r":1,"P":0,"v":"0.6.18","e":"^1.100.0","h":"sha256-KkePRONeveA5IDNQYVLPm/XfCplXUmBaHubN9XfZf18="}
 , {"p":"hypatiafsa","n":"hypatia","r":1,"P":0,"v":"0.0.5","e":"^1.100.0","h":"sha256-U58SZcawj1GnQT4Wl1qfLRHtS6xDuTcKvzkv4mSK+J8="}
-, {"p":"hyperb1iss","n":"silkcircuit-theme","r":1,"P":0,"v":"2.2.0","e":"^1.60.0","h":"sha256-xHQGGFyH5N1lyP96HRcupFel81hKByhfnGI50fQ8nWo="}
+, {"p":"hyperb1iss","n":"silkcircuit-theme","r":1,"P":0,"v":"2.3.0","e":"^1.60.0","h":"sha256-rkI3wWITceLROGF23n+mSvJzCV/tAdZSOWxxXzYF/ec="}
 , {"p":"hyperbolic-labs-ai","n":"hyperbolic","r":1,"P":0,"v":"0.23.0","e":"^1.96.2","h":"sha256-u1Xvn78VIP3PkQv2+k4p9WqlX3Xan4AqtrS2rhhEznA="}
 , {"p":"hypergraph-ai","n":"hypergraph-ai","r":1,"P":0,"v":"0.1.9","e":"^1.85.0","h":"sha256-XffVuHE6OLGJxbiAU3Ai6A+vCS64UP/ScIC/ldZi3CM="}
 , {"p":"hyperi","n":"claudemeter","r":1,"P":0,"v":"2.5.29","e":"^1.125.0","h":"sha256-t/Ud5fbh4nq2Lf34ADvDtQ24Nhw7hnS0+EZUIXGDVIk="}
@@ -15565,9 +15585,9 @@
 , {"p":"integratedpower","n":"integrated-power","r":1,"P":0,"v":"0.7.1","e":"^1.80.0","h":"sha256-/JJV/uJNC6xFqfKf01p68sqyT1BGwIulAsr2PT1HAzk="}
 , {"p":"integratorblocks","n":"qsys-intellisense","r":1,"P":0,"v":"1.3.2","e":"^1.105.0","h":"sha256-3lttx8H7Kov8Mjh0JPfRhkPRNv6fXKF9W9MvFa9MH+M="}
 , {"p":"intellara","n":"tokenmax","r":1,"P":0,"v":"0.5.5","e":"^1.101.0","h":"sha256-1hr7JbFrtEhG019NssqDK3HVinnYkYfMHYtHZSJ6GEs="}
-, {"p":"intellijsfcc","n":"intellij-sfcc","r":1,"P":1,"v":"1.0.8","e":"^1.105.0","h":"sha256-Ad+k7Or4VLsl6wgI77IwhdXc0CQ+O2N75zueDPQnEk4="}
-, {"p":"intellijsfcc","n":"intellij-sfcc","r":1,"P":2,"v":"1.0.8","e":"^1.105.0","h":"sha256-QOf4xJjl8smHfcCfAhOstMfMVOSnETTD7UK4xTN7ypc="}
-, {"p":"intellijsfcc","n":"intellij-sfcc","r":1,"P":4,"v":"1.0.8","e":"^1.105.0","h":"sha256-9ihz68swRIcekDKYm5CE8CZ8NnPPWP3izhRLkIQo60g="}
+, {"p":"intellijsfcc","n":"intellij-sfcc","r":1,"P":1,"v":"1.0.9","e":"^1.105.0","h":"sha256-0rNqq1+TcfqXcJcx6kOdgMuNuxal7kHMu/QXZ8px+mU="}
+, {"p":"intellijsfcc","n":"intellij-sfcc","r":1,"P":2,"v":"1.0.9","e":"^1.105.0","h":"sha256-T4/fwL5G75qZxmJsGYb+5jJE0kAtxQX6c+AXauJmUyQ="}
+, {"p":"intellijsfcc","n":"intellij-sfcc","r":1,"P":4,"v":"1.0.9","e":"^1.105.0","h":"sha256-2KiiFbVvHe0VvcoW40Kj/xMpDcugoqvK2fmVIJplLAY="}
 , {"p":"intellilog","n":"intellilog","r":1,"P":0,"v":"0.2.1","e":"^1.90.0","h":"sha256-Vc1LeQnL+71+vpAJi60S9Ts6nkQVHjUDC6vTu4DAePE="}
 , {"p":"intellipro","n":"extension-json-intelligence","r":1,"P":0,"v":"1.0.5","e":"^1.0.0","h":"sha256-pae8HW/U7cSAwdmZGcnn1mzpRwv5bbTScg5xiJ/5TwU="}
 , {"p":"intellistream","n":"sage-agent-vscode","r":1,"P":0,"v":"0.1.0","e":"^1.85.0","h":"sha256-Y7rkw8DO2ovdXFMwtGK6RvasAnZoYzMFmhWi+iL19pE="}
@@ -16317,9 +16337,9 @@
 , {"p":"jolars","n":"arity","r":1,"P":1,"v":"1.0.0","e":"^1.91.0","h":"sha256-94AYemgkiEGqh1mk8iZmgU8mLYDwgkykqGbuLXVJ63M="}
 , {"p":"jolars","n":"arity","r":1,"P":2,"v":"1.0.0","e":"^1.91.0","h":"sha256-vVTXX14uxijTcJ2xEmhMRc67X+mySKDSHnn7hLNIZNo="}
 , {"p":"jolars","n":"arity","r":1,"P":4,"v":"1.0.0","e":"^1.91.0","h":"sha256-kgbuKy2xQ5AOW8squkVxYvkt5I7ls8Be/AVVyaocX1w="}
-, {"p":"jolars","n":"badness","r":1,"P":1,"v":"0.32.0","e":"^1.91.0","h":"sha256-2ThuavBHo3/b6GqAIw8vBzxorGYnal5/6M2d7GBSU9Y="}
-, {"p":"jolars","n":"badness","r":1,"P":2,"v":"0.32.0","e":"^1.91.0","h":"sha256-JDhuAy/GXBosPtVg6bz9C53SwOvrvdg8Had9Q78a3Yo="}
-, {"p":"jolars","n":"badness","r":1,"P":4,"v":"0.32.0","e":"^1.91.0","h":"sha256-TT7WdH3XISXC/s1OSAyOWNCXrN5X7xeY9fJ+Uj2Au8I="}
+, {"p":"jolars","n":"badness","r":1,"P":1,"v":"1.0.0","e":"^1.91.0","h":"sha256-9RZKZ+umOFXZWkslbT5KJlKmiIy5wTwpiOIdd/dEN2k="}
+, {"p":"jolars","n":"badness","r":1,"P":2,"v":"1.0.0","e":"^1.91.0","h":"sha256-TIlBRJ6PVNzyRNegs/RHhcM1G3Rstb9Vgc8Q8Aamssg="}
+, {"p":"jolars","n":"badness","r":1,"P":4,"v":"1.0.0","e":"^1.91.0","h":"sha256-nFx/jxjYMIJaCSzUjWiaI3o/BuFKqtRgUaH+LAa1EjU="}
 , {"p":"jolars","n":"fatou","r":1,"P":1,"v":"1.0.1","e":"^1.91.0","h":"sha256-SMrnoaGX4VyHitp7ha6CQNxntYFlFhU70Z54/TFtftQ="}
 , {"p":"jolars","n":"fatou","r":1,"P":2,"v":"1.0.1","e":"^1.91.0","h":"sha256-nAuWFyeFUMBE9RWLMMyIR6DL09TA1U8TPgmeAp6zU68="}
 , {"p":"jolars","n":"fatou","r":1,"P":4,"v":"1.0.1","e":"^1.91.0","h":"sha256-gK2SzC2xjxlbMOKftJ01FQz4SBrkH7wmdVANDWyDKe4="}
@@ -16405,7 +16425,7 @@
 , {"p":"joygqz","n":"commit-genie","r":1,"P":0,"v":"4.1.1","e":"^1.90.0","h":"sha256-SFBglhbpmx+LLmq+cdftaD6Q5rQ6wIKUwHGJ0AIzWuY="}
 , {"p":"joygqz","n":"todo-genie","r":1,"P":0,"v":"2.5.0","e":"^1.90.0","h":"sha256-FhKJYifM8eywy6TtpIfFfGh69X67seFfmKdxp45iX6U="}
 , {"p":"joygqz","n":"vscode-dsh","r":1,"P":0,"v":"0.3.0","e":"^1.125.0","h":"sha256-HGoqrqCp/uKxTRkaZ8fIf8JS54RIj7JOI+KuvamsLVE="}
-, {"p":"jpantsjoha","n":"c4x","r":1,"P":0,"v":"1.9.2","e":"^1.90.0","h":"sha256-avXGug31PGyeO/LqCS+wczZM9SMm4gRFwCPpRZKcNAM="}
+, {"p":"jpantsjoha","n":"c4x","r":1,"P":0,"v":"2.1.7","e":"^1.90.0","h":"sha256-CU+8k66uZUe0Agu7Vd9z8LU2sqdjI3NWeNiFE/cXTmo="}
 , {"p":"jpantsjoha","n":"pinescript-v6-extension","r":1,"P":0,"v":"0.7.1","e":"^1.88.0","h":"sha256-idWrWGQFWLpZV3Duq6nSK7ibTBYcO8Tr4cjmP+wDVNQ="}
 , {"p":"jparw3","n":"outrun-meets-synthwave-jparw","r":1,"P":0,"v":"0.0.2","e":"^1.24.0","h":"sha256-bobjDzHCrb/tL43mqZ1M54cDaX6I+fjbES2YCqL95HA="}
 , {"p":"jpcl","n":"jpcl","r":1,"P":0,"v":"2.0.2","e":"^1.90.0","h":"sha256-wMU0P2Q0pcEED2R5RfAQkhWKu3P+HMNpR/LEiLGvEhk="}
@@ -16578,9 +16598,9 @@
 , {"p":"k-wrk","n":"orbita-lang","r":1,"P":0,"v":"0.1.0","e":"^1.85.0","h":"sha256-3+HFBtrxflxvcr/AgNDpYTVGn3lUkv8phgZ2TyZb0FM="}
 , {"p":"k0rsair","n":"laravel-k-helper","r":1,"P":0,"v":"0.10.8","e":"^1.90.0","h":"sha256-kVh2TejEUjPP6HNCZ1VCi5vTtJ4C2Co/ro0cdU1jBmM="}
 , {"p":"k19","n":"netconf","r":1,"P":0,"v":"0.8.0","e":"^1.125.0","h":"sha256-mWCIf3NbmaUHca/cX+bdqdenjuvoM1GV6kh1lCWpJ6E="}
-, {"p":"k19","n":"netconf","r":1,"P":1,"v":"0.9.0","e":"^1.125.0","h":"sha256-lYTZBOEjjc8Y0B4llht5pihlYCBgqDsnomOfE9WFOQg="}
-, {"p":"k19","n":"netconf","r":1,"P":2,"v":"0.9.0","e":"^1.125.0","h":"sha256-Jw06A2B/7kNo4p+jGNxhQ0nC83mLWQiH1xi2IRVz4x0="}
-, {"p":"k19","n":"netconf","r":1,"P":4,"v":"0.9.0","e":"^1.125.0","h":"sha256-1up1gJi1rtp/ANttmYAGBViDcrUSB/GTPKU4hKR4Cns="}
+, {"p":"k19","n":"netconf","r":1,"P":1,"v":"0.11.2","e":"^1.107.0","h":"sha256-k0caavulsexT9S1bNmkf0EulRujoNFFb4f95Hd3mqRA="}
+, {"p":"k19","n":"netconf","r":1,"P":2,"v":"0.11.2","e":"^1.107.0","h":"sha256-s8mFuGoYLbXQXlx32IuyNBqjCG0iPZbSDQXHCNJ/Jro="}
+, {"p":"k19","n":"netconf","r":1,"P":4,"v":"0.11.2","e":"^1.107.0","h":"sha256-u9YiWafikPKuQOjqCVROf2opLjgeJ9I1F/lQpEMxeZE="}
 , {"p":"k1yr5","n":"db-navigator","r":1,"P":0,"v":"0.3.0","e":"^1.85.0","h":"sha256-Jfy7JFyleBy2CE14dX/5dVted2bE930F8fHQ5icfqP0="}
 , {"p":"k1yr5","n":"deadwood","r":1,"P":0,"v":"0.1.0","e":"^1.105.0","h":"sha256-gbo3uVS7Dw739gxprYXRVaMv2Le7r2BUdBb1fiIa2s0="}
 , {"p":"k1yr5","n":"howcode","r":1,"P":0,"v":"0.2.0","e":"^1.85.0","h":"sha256-kSCexpT8Lm5otyzZdoc73YW1GF6oYgNqI+54p4+QJQM="}
@@ -16818,9 +16838,9 @@
 , {"p":"kfirzvi-com","n":"githawk","r":1,"P":0,"v":"0.11.0","e":"^1.104.0","h":"sha256-6QnAkOl4A4YzLKhhNWTUF+UUonrGJpB69qNCJGO2/gE="}
 , {"p":"kfly8","n":"test2-subtest-filter","r":1,"P":0,"v":"0.0.7","e":"^1.85.0","h":"sha256-czdXS3VdnGWJZIOatpcztMQ6r5eIcvI08XwpvxRyJhw="}
 , {"p":"kftcda","n":"rigswig","r":1,"P":0,"v":"0.2.0","e":"^1.90.0","h":"sha256-j0M0S5YzfTGjOljjeEMqMzrdvMjBR7t/XkiHl/1M0Qk="}
-, {"p":"kgaidev","n":"kgai","r":1,"P":1,"v":"0.2.1","e":"^1.90.0","h":"sha256-Z/xbtBCRAbiyhUt68zk9zA2q5aGftsuRcOckHdl1enA="}
-, {"p":"kgaidev","n":"kgai","r":1,"P":2,"v":"0.2.1","e":"^1.90.0","h":"sha256-WYhWyViEs8WCmwi0et6mGdU38/FrvjDm5f9m+rJFvY4="}
-, {"p":"kgaidev","n":"kgai","r":1,"P":4,"v":"0.2.1","e":"^1.90.0","h":"sha256-p0O6D8dsgiLjq7fBwt6QuO1+sb0MpjvEZx4yFzDgxCw="}
+, {"p":"kgaidev","n":"kgai","r":1,"P":1,"v":"0.2.2","e":"^1.90.0","h":"sha256-LxvqAdVWfPI89TQBpGn1RojUnWTqpbR9FO+8uRt6w9o="}
+, {"p":"kgaidev","n":"kgai","r":1,"P":2,"v":"0.2.2","e":"^1.90.0","h":"sha256-TQxi3zMrX2+WhzocwdPbGzJkl59b4VaFKU7V/6b4qT0="}
+, {"p":"kgaidev","n":"kgai","r":1,"P":4,"v":"0.2.2","e":"^1.90.0","h":"sha256-KZi+95ifhEMtoAp9AgRw0GWPxxy8hMSUe6reKOy8cf4="}
 , {"p":"kgrubb","n":"flamingo-nebula","r":1,"P":0,"v":"0.0.3","e":"^1.23.0","h":"sha256-OK1yLC94S2JC48R0HOlzZUxgSIn5TBHoVyVtkD70lPc="}
 , {"p":"khaled","n":"vscode-openrouter-extension","r":1,"P":0,"v":"0.5.0","e":"^1.50.0","h":"sha256-xhNV/UgNkDFoiEuGR1tsJSo6VIhBebyaJUs+uIIj1D8="}
 , {"p":"khalidelassaad","n":"python-collapse-functions","r":1,"P":0,"v":"0.0.2","e":"^1.70.0","h":"sha256-mmLzfeznQidUMkLhgyvQlXEjHMERZY1QHE8bOv7atwA="}
@@ -16938,9 +16958,9 @@
 , {"p":"kirillplatonov","n":"erb-toggle","r":1,"P":0,"v":"0.1.0","e":"^1.45.0","h":"sha256-ovxQ58J7nbKGhRTH7X47BCzZ/IHOKzDBVcBy90QozAA="}
 , {"p":"kiritocode1","n":"blank-theme","r":1,"P":0,"v":"1.0.3","e":"^1.68.0","h":"sha256-BjiaIzm/ifuBkv3M8xOIqhKIm79YfgijbF96z7iKjhQ="}
 , {"p":"kiro","n":"fast-spec-for-kiro","r":1,"P":0,"v":"0.1.0","e":"^1.80.0","h":"sha256-bIjDB0IIkc6/QO9KZrxjxUVxuaW8KAFSPEo4ay3brg8="}
-, {"p":"kiro","n":"kiro-for-vscode","r":1,"P":1,"v":"1.6.42","e":"^1.145.0","h":"sha256-4QZSjcVrnhMdJz5EhGk/uSF1pWDNcVjvLbSCpG/ledw="}
-, {"p":"kiro","n":"kiro-for-vscode","r":1,"P":2,"v":"1.6.42","e":"^1.145.0","h":"sha256-zkX7UQpFicRgvv/uJ2TpFPnO8kOth+f7akB8HIGYn4c="}
-, {"p":"kiro","n":"kiro-for-vscode","r":1,"P":4,"v":"1.6.42","e":"^1.145.0","h":"sha256-Q2f3CaL7nqJ3vF8A8AdGTibO2Kcik6AS78m99+FVNec="}
+, {"p":"kiro","n":"kiro-for-vscode","r":1,"P":1,"v":"1.7.76","e":"^1.145.0","h":"sha256-EmkRiWDGRgDvtI/KYV89e9SSLGpJ2hAgjV3ByBFBctY="}
+, {"p":"kiro","n":"kiro-for-vscode","r":1,"P":2,"v":"1.7.76","e":"^1.145.0","h":"sha256-PPQNRIQq4uEm1UY8Enb/32axnK27xvA741bGbdQ19ts="}
+, {"p":"kiro","n":"kiro-for-vscode","r":1,"P":4,"v":"1.7.76","e":"^1.145.0","h":"sha256-H/sb7fLY4vtdR4nqZMCUHS63w7XFFHvGtL1ymWH2dag="}
 , {"p":"kiro-tutorial","n":"kiro-tutorial","r":1,"P":0,"v":"0.0.17","e":"^1.80.0","h":"sha256-m68T1OkGAfIADeUC278TasYnH+gX0tmfhCfVm27bRPc="}
 , {"p":"kiro-workspace-hub","n":"kiro-workspace-hub","r":1,"P":0,"v":"0.2.0","e":"^1.85.0","h":"sha256-xAcZ2SOuT9vUBJWgaGGgOtX3xCqftNtUOuMzBkqNt/Y="}
 , {"p":"kirosho","n":"mindsync","r":1,"P":0,"v":"1.1.4","e":"^1.85.0","h":"sha256-LWfO6Y7TwthZ0kQRog8BHtRnl6XmAVnq6z+ONMkTCoM="}
@@ -17060,10 +17080,10 @@
 , {"p":"kodingo","n":"kodingo-vscode","r":1,"P":0,"v":"1.0.88","e":"^1.85.0","h":"sha256-OTrlCAMgxH8PUnY8ty2mhuLkZliUaPf3i+xI9+AQ9Mg="}
 , {"p":"kodpauza","n":"kodpauza-vscode","r":1,"P":0,"v":"0.7.49","e":"^1.90.0","h":"sha256-EexRsNtxmdXAy+R0JLcuE5PWUt4S1hyQdnJk9Z/JTFk="}
 , {"p":"kodu-ai","n":"claude-dev-experimental","r":1,"P":0,"v":"2.3.5","e":"^1.96.0","h":"sha256-Oq68pJhSidcwWXK24S7WbCS2AiveX6NMWoZSVO/10JQ="}
-, {"p":"koedame","n":"chordsketch","r":1,"P":0,"v":"0.10.0","e":"^1.85.0","h":"sha256-Nh35qS5F+mMV0qsJfsk4KYL+r7pBRoi+uWP2I/UtkC0="}
-, {"p":"koedame","n":"chordsketch","r":1,"P":1,"v":"0.10.0","e":"^1.85.0","h":"sha256-Is+p3296sLomnk+fuveD7aQvqDSqW3+P2WM4H/8wBuY="}
-, {"p":"koedame","n":"chordsketch","r":1,"P":2,"v":"0.10.0","e":"^1.85.0","h":"sha256-1J3t4orTIRKFYflcEgfgB6diOAFmpblgG4taBakrrsU="}
-, {"p":"koedame","n":"chordsketch","r":1,"P":4,"v":"0.10.0","e":"^1.85.0","h":"sha256-V582A6LxP+z0JPUcVVClXubyM19Vttp6LYKWYFnHKg4="}
+, {"p":"koedame","n":"chordsketch","r":1,"P":0,"v":"0.11.0","e":"^1.85.0","h":"sha256-wJbJJJmNPKO3ereafTQczDJcqfG2p7BJBt1xBZIoBdo="}
+, {"p":"koedame","n":"chordsketch","r":1,"P":1,"v":"0.11.0","e":"^1.85.0","h":"sha256-bZxLpw3t1y5OcJp5Pu1kfLavMyB7lkhXQnidqIKI1Ew="}
+, {"p":"koedame","n":"chordsketch","r":1,"P":2,"v":"0.11.0","e":"^1.85.0","h":"sha256-hwrx78ikhsTwnJbu2DRa9ebeT4yy+/Bgi/5iTaz3GQ0="}
+, {"p":"koedame","n":"chordsketch","r":1,"P":4,"v":"0.11.0","e":"^1.85.0","h":"sha256-WpAGBbPUFgcKyGFyQGSwFDhcdWlCEkKEPeYu3f973FE="}
 , {"p":"koenma","n":"terminal-grid","r":1,"P":0,"v":"0.7.4","e":"^1.80.0","h":"sha256-pxRrUE175llzPAU/lJ51W+0GO6cXdXdTr/NHA4VbFaY="}
 , {"p":"kofuk","n":"hugo-utils","r":1,"P":0,"v":"0.3.4","e":"^1.106.1","h":"sha256-+WKpCN7uYWnzu1YVnudOVKohyOSHSqo2xnKXxbe55UA="}
 , {"p":"koii","n":"koii-developer","r":1,"P":0,"v":"0.0.7","e":"^1.72.0","h":"sha256-+69KR8i2RXM28t2EfF9MOLYBt2ah7D1kl0+e4Y0SIIY="}
@@ -17073,7 +17093,7 @@
 , {"p":"kokakiwi","n":"vscode-just","r":1,"P":0,"v":"2.1.0","e":"^1.49.0","h":"sha256-QKV34fhKFo8oq9YjqzZSbEEqvmeoCC9RAKYSH8jfoCM="}
 , {"p":"kokororin","n":"vscode-phpfmt","r":1,"P":0,"v":"1.2.71","e":"^1.96.0","h":"sha256-VZWyD+mGeAto0oa0HHhhcKJLIYHl2e3zb8O28nuIZKo="}
 , {"p":"kollerma","n":"jss-style-checker","r":1,"P":0,"v":"1.2.0","e":"^1.125.0","h":"sha256-Q/o40jL3coPQ0k5VX7iozi/hwbx80odJ8Li7jloW5Lc="}
-, {"p":"kolserdav","n":"conhos-vscode","r":1,"P":0,"v":"4.2.1","e":"^1.142.0","h":"sha256-8rt0+cUIW8H0WlkJxOIroW0ha0HPZjcbkwkZxDbKbCs="}
+, {"p":"kolserdav","n":"conhos-vscode","r":1,"P":0,"v":"5.0.1","e":"^1.142.0","h":"sha256-yf+/puot/qY3tYI/3kKvS49vgar6tLwlzmc+PyCMo8g="}
 , {"p":"koltyakov","n":"fresh-deps","r":1,"P":0,"v":"0.7.6","e":"^1.107.0","h":"sha256-uosmWo0mJ6p2PxPnZBGMewWiSEK1jssWT4mp0LWjdCY="}
 , {"p":"koltyakov","n":"varro","r":1,"P":0,"v":"0.33.21","e":"^1.107.0","h":"sha256-B0FAwnQy6ldkyHXBUxBfOH9qag2R2mM7l5EuruP4XMQ="}
 , {"p":"kolydart","n":"filemaker","r":1,"P":0,"v":"1.0.0","e":"^1.60.0","h":"sha256-q8VZlzkMxHMWmlcAo5cwdFC9szLK3K5A6Su882x40mU="}
@@ -17490,7 +17510,7 @@
 , {"p":"lateralus","n":"grugbot420","r":1,"P":0,"v":"1.1.0","e":"^1.75.0","h":"sha256-XjfdfARq4Dh9jk5qyZjDSQmmD6wbZWFXB6ajjxw/JXM="}
 , {"p":"lateralus","n":"lateralus-lang","r":1,"P":0,"v":"3.2.0","e":"^1.75.0","h":"sha256-mAOo9z61oLtRQPO3RzSFEU2I5kCrHJ7Q81Rew6Lo5HQ="}
 , {"p":"latitudeData","n":"promptl-vscode","r":1,"P":0,"v":"0.1.0","e":"^1.85.0","h":"sha256-N1dBprTZQU2i8RN5eH2YgcER+4WyYF2TUmTtN8uHwmw="}
-, {"p":"lattice","n":"lattice-git","r":1,"P":0,"v":"1.2.0","e":"^1.96.0","h":"sha256-M/BsOd6yA9YyaQWPe28wU3nGA+kEKrSyN2t1vNIcS38="}
+, {"p":"lattice","n":"lattice-git","r":1,"P":0,"v":"1.2.1","e":"^1.96.0","h":"sha256-U859ZEMSoltqoiTBVy22IG/ykIclciwF7Qg2z+nWIaw="}
 , {"p":"lauel09","n":"helix","r":1,"P":0,"v":"1.0.11","e":"^1.85.0","h":"sha256-BEjQIoYwrhB2awYO/0e2x+GlZ8Qvq2AwJZo2+GzNKC8="}
 , {"p":"launchdarklyofficial","n":"launchdarkly","r":1,"P":0,"v":"6.2.3","e":"^1.82.0","h":"sha256-raSRycxscKBO2YN0SGP6XFhZJmZZzH4C2a26ssRo/jw="}
 , {"p":"launchdarklyofficial","n":"launchdarkly-beta","r":1,"P":0,"v":"2023.2.1675865990","e":"^1.68.0","h":"sha256-RBpGISxQHcMW+fYEnUFRJu2PuU7KL0TntG/FWPy3CiE="}
@@ -17695,7 +17715,7 @@
 , {"p":"limweb","n":"servit-snippet","r":1,"P":0,"v":"0.0.38","e":"^1.77.0","h":"sha256-7Gv7aS8Gbr5T+vj22pjA0ymUHg4Fb2sYWeEmR2GsYxo="}
 , {"p":"linchienhung","n":"dart-obfuscator","r":1,"P":0,"v":"1.0.2","e":"^1.74.0","h":"sha256-xVcclAAD7wyUQVrKqt9xJXEdYze8ULFGC1fq4O421w0="}
 , {"p":"lincyaw","n":"wikilink-lsp","r":1,"P":0,"v":"2.0.0","e":"^1.82.0","h":"sha256-m7JmFIM9n4HbKTObkYq0K3ZBTekV16T3KqoniiK5nr0="}
-, {"p":"lineagepilot","n":"lineagepilot","r":1,"P":0,"v":"0.6.0","e":"^1.93.0","h":"sha256-43SufPEyiyVcV9DsEhihos720fIRpSj1rWCwqD48qls="}
+, {"p":"lineagepilot","n":"lineagepilot","r":1,"P":0,"v":"0.7.0","e":"^1.93.0","h":"sha256-/sjn4OGUqRoiAD3/qAw/lgCyNR/j3p2wGyx4Yl2f2hA="}
 , {"p":"linear","n":"linear-connect","r":1,"P":0,"v":"1.0.3","e":"^1.65.0","h":"sha256-xptomqSkiHrHt2qssSlODLa/vtYjs57ThxOrJi5+oCk="}
 , {"p":"lineward","n":"lineward-for-dbt","r":1,"P":1,"v":"0.1.4","e":"^1.82.0","h":"sha256-UT5m/Or0HF3M6Z0fOC0UeBbFi4smiR+jSePeaL5M7Ao="}
 , {"p":"lineward","n":"lineward-for-dbt","r":1,"P":4,"v":"0.1.4","e":"^1.82.0","h":"sha256-GtDId5TNU7mE1jnbI1lPqDni7liKmhV9SyEjOsSZmJ4="}
@@ -17866,7 +17886,7 @@
 , {"p":"localstack","n":"localstack","r":1,"P":1,"v":"1.18.0","e":"^1.83.0","h":"sha256-0TqRqNZ814Mnh5JZO63FNgshYrUDGNZupuNWaJQW+HE="}
 , {"p":"localstack","n":"localstack","r":1,"P":2,"v":"1.18.0","e":"^1.83.0","h":"sha256-H9OE6FsswY1haVVS12epr/hJAU10QI+3D/SJ1qFMaBM="}
 , {"p":"localstack","n":"localstack","r":1,"P":4,"v":"1.18.0","e":"^1.83.0","h":"sha256-jpjYVon4ZzJiMqVl+LGp+M/dKYMrtdnvHntTmthMAao="}
-, {"p":"loccy","n":"loccy","r":1,"P":0,"v":"1.10.2","e":"^1.86.0","h":"sha256-Yge/OK8VflGY6x/SqqnR5qAUOoVUXIaHdujKDBJEYzM="}
+, {"p":"loccy","n":"loccy","r":1,"P":0,"v":"1.10.3","e":"^1.86.0","h":"sha256-tFE9r/QayyV5lZyasd1dr+NUN6Fz0edB0yd9YbLHfFQ="}
 , {"p":"lockedinai","n":"lockedin-vscode","r":1,"P":0,"v":"0.0.2","e":"^1.105.0","h":"sha256-9ajozzSbHXqRjBpWTRl0pXVeb59HuqLaKIn2cQceQcQ="}
 , {"p":"lockor","n":"lockor","r":1,"P":0,"v":"0.1.14","e":"^1.74.0","h":"sha256-pJ/mgiX5nEtazbYJRCAyMoRGFWlqAFGnvkX6YBJvOPY="}
 , {"p":"lockp111","n":"translate-helper","r":1,"P":0,"v":"1.2.0","e":"^1.104.0","h":"sha256-ItRV+TSpXA+r8q9mB562o1UmQkPl88SUboMKTxgdIAc="}
@@ -18379,7 +18399,7 @@
 , {"p":"mariorodrigueeez","n":"notesvs","r":1,"P":0,"v":"1.0.1","e":"^1.74.0","h":"sha256-bm4LRsCg+yDqlYWAAZqT/6DBwpG3v6ha2O4BbJmhleg="}
 , {"p":"mariovalney","n":"agent-code-review","r":1,"P":0,"v":"1.0.0","e":"^1.100.0","h":"sha256-LHKaoUkMz0SAAWcG2aNEIynvwdJfJ8nifYcQGEedoz0="}
 , {"p":"mariozaizar","n":"email","r":1,"P":0,"v":"1.0.2","e":"^1.85.0","h":"sha256-a3AkV2laBOWfbyKhYZejBG659aok8rmYTGPOsPI+b/4="}
-, {"p":"marischn","n":"prereview","r":1,"P":0,"v":"0.1.3","e":"^1.99.0","h":"sha256-tGssR8iy7CeQjaCHvQyg9RHahnrgr/noKSZ9evF8QBE="}
+, {"p":"marischn","n":"prereview","r":1,"P":0,"v":"0.1.4","e":"^1.99.0","h":"sha256-Ckeek3UfnGR1fz0pTvHxfeGea11g0/MFf1bEtyS+vd4="}
 , {"p":"marivaldojr","n":"claude-accounts","r":1,"P":0,"v":"0.1.1","e":"^1.85.0","h":"sha256-lsmj+k+trRS5fiQiJKlyojcK54WQE8dpsgdCS3Luzno="}
 , {"p":"marivaldojr","n":"codex-accounts","r":1,"P":0,"v":"0.1.5","e":"^1.85.0","h":"sha256-YcKwyeKYlr/y7pBPJwLGU2mdq5KTwuG3boTfdW5PiXo="}
 , {"p":"mark-hansen","n":"hledger-vscode","r":1,"P":0,"v":"0.0.12","e":"^1.14.0","h":"sha256-OU/ge+DmgOVMr5cT0rzMUyuvMGkj/cuOjb+MgYweEo8="}
@@ -18548,7 +18568,7 @@
 , {"p":"matthewpi","n":"caddyfile-support","r":1,"P":0,"v":"0.4.0","e":"^1.67.0","h":"sha256-J4O112VM3Ullyy39ZLw9ieBxVCJQ6yBxdiKtvXyOULo="}
 , {"p":"matthiasschedel","n":"bibtex-manager","r":1,"P":0,"v":"4.0.1","e":"^1.90.0","h":"sha256-wHOJQqiHvz313ze5FT/fvMcGeWKA4QtIY30B5nUNgz8="}
 , {"p":"matthiesen-technology","n":"yaml-with-script","r":1,"P":0,"v":"1.1.3","e":"^1.96.0","h":"sha256-elwQSZCMJ0Ic3D+l2TeVEY8sFEByP4rE1nGXOE4xf/U="}
-, {"p":"matthieucan","n":"dbt-code-intelligence","r":1,"P":0,"v":"0.2.1","e":"^1.80.0","h":"sha256-S4lL5Ztov+ZzQvKeYgyVtIwVsqtVb1+APXAltc8y7wU="}
+, {"p":"matthieucan","n":"dbt-code-intelligence","r":1,"P":0,"v":"0.3.0","e":"^1.80.0","h":"sha256-Lh2Q6LzCH81QphN+JoWBesI10vQu3CcQS8k72IssHMI="}
 , {"p":"mattiaz9","n":"ico-generator","r":1,"P":0,"v":"1.0.3","e":"^1.85.0","h":"sha256-ZLp3d1F3Is5dwCUiRnFKV7akwr2BYEem8LcXxxJHFuU="}
 , {"p":"mattjs07","n":"chordpro-vscode","r":1,"P":0,"v":"2.2.7","e":"^1.99.0","h":"sha256-3GppYQnkDJyQtUswYheLiak7T1T823kFqbw4xEhVQQw="}
 , {"p":"mattn","n":"Lisp","r":1,"P":0,"v":"0.1.12","e":"^0.10.10","h":"sha256-lB+c1L14GoS8fmwXt/g5rKTQpFJv7FQnMvcfPHFWVLM="}
@@ -19107,14 +19127,14 @@
 , {"p":"mirage-interactive-fr","n":"perfchecker-vscode","r":1,"P":0,"v":"1.1.0","e":"^1.96.0","h":"sha256-Ru14vh+UO4uuOw8QMW4PhTLmnAxL2eUQbSGxsmqkGm8="}
 , {"p":"miragon-gmbh","n":"board-modeler","r":1,"P":0,"v":"0.5.1","e":"^1.96.0","h":"sha256-NPzP4uJfiE1J/5hqwsRxdksUrzIMEtYmEG4RC5gH/pQ="}
 , {"p":"miragon-gmbh","n":"business-model-canvas-modeler","r":1,"P":0,"v":"0.3.1","e":"^1.96.0","h":"sha256-FWRAGCbxZflF7JFJbeUsgS5w94LZUacaFr02/vfKR9o="}
-, {"p":"miragon-gmbh","n":"c4-modeler","r":1,"P":0,"v":"0.1.11","e":"^1.96.0","h":"sha256-x+ll1Lbsh1pSbdfU7/4dac1qa9yKJxGHbqu+GzxbV80="}
+, {"p":"miragon-gmbh","n":"c4-modeler","r":1,"P":0,"v":"0.2.1","e":"^1.96.0","h":"sha256-gbebce8OpUZC+lqR4+Qox6QHVgrvFRyPHrtl8CjVX7k="}
 , {"p":"miragon-gmbh","n":"context-maps-modeler","r":1,"P":0,"v":"0.13.9","e":"^1.96.0","h":"sha256-qxPDOucH/x9cxHhgTC/fVOy1oTRjFjMIhf/op87nJi8="}
 , {"p":"miragon-gmbh","n":"egon-vscode-extension","r":1,"P":0,"v":"0.3.0","e":"^1.76.0","h":"sha256-i2c1f6lNgZtuYHJTy+H9A9m03CS2O8Q4A6dwrnUi/WA="}
-, {"p":"miragon-gmbh","n":"event-storming-modeler","r":1,"P":0,"v":"0.9.11","e":"^1.96.0","h":"sha256-WMyg/OVXVNy7OsxehvEdr+cx6Bv430s/eOwsfhY9dKA="}
+, {"p":"miragon-gmbh","n":"event-storming-modeler","r":1,"P":0,"v":"0.10.1","e":"^1.96.0","h":"sha256-/Auhv+oKjy/cFN9dddMFrAeNoT9DZx8cmp8P99m8WDs="}
 , {"p":"miragon-gmbh","n":"miragon-modeler-collection","r":1,"P":0,"v":"1.6.0","e":"^1.96.0","h":"sha256-e7NDr0v3E0zyUcvoJ73KSlFw6FbjIG6j4fncHdzJlso="}
 , {"p":"miragon-gmbh","n":"pulse-cockpit","r":1,"P":0,"v":"0.45.1","e":"^1.101.0","h":"sha256-4qfPmzL1HISd3NB/my8h+pFBCkJ7HgNTHzSNv2N16i4="}
-, {"p":"miragon-gmbh","n":"team-topologies-modeler","r":1,"P":0,"v":"0.24.1","e":"^1.96.0","h":"sha256-Z0uEn7m+jEhfHTy+RuPHvLGoeGNIPa7pX410wF7iEOw="}
-, {"p":"miragon-gmbh","n":"value-chain-modeler","r":1,"P":0,"v":"0.11.9","e":"^1.96.0","h":"sha256-6MZHZINKh/yq157To0wb9gqEiuqiJaUdyJVYYUmE6mM="}
+, {"p":"miragon-gmbh","n":"team-topologies-modeler","r":1,"P":0,"v":"0.26.1","e":"^1.96.0","h":"sha256-yZBtnNM5+DMc49pDUcSnWXXJ2o7XE/tJg97gCmAGmEI="}
+, {"p":"miragon-gmbh","n":"value-chain-modeler","r":1,"P":0,"v":"0.12.1","e":"^1.96.0","h":"sha256-RbXIjum2mPy6HC2b/HXZUZXt3nflwn4G5qPBpyXP3dU="}
 , {"p":"miragon-gmbh","n":"vs-code-bpmn-modeler","r":1,"P":0,"v":"1.31.0","e":"^1.76.0","h":"sha256-jjb8nmSu8q8Jxv0SltFV87Qg2SuKweCj1QthLFyu0ro="}
 , {"p":"miragon-gmbh","n":"wardley-mapping-modeler","r":1,"P":0,"v":"0.18.7","e":"^1.96.0","h":"sha256-esT3xZd7hal9gvAx5Zt86h9Z+t29LlTL42nkarkqkHI="}
 , {"p":"miral-kashiwagi","n":"pug-mixin-image-dimension","r":1,"P":0,"v":"0.0.2","e":"^1.99.0","h":"sha256-rpTZnpJr8khAxMM3XiWprDnQwim6wN/stsqkrhZ2gZc="}
@@ -19137,7 +19157,7 @@
 , {"p":"mistralai","n":"mistral-vibe-code","r":1,"P":4,"v":"1.30.0","e":"^1.94.0","h":"sha256-4TKn8HTuHGXzRJ+pKu+8mcM+SVt4IgZ9M4kMu98ndqc="}
 , {"p":"mistrybhaumik","n":"python-facts-and-teacher","r":1,"P":0,"v":"1.1.0","e":"^1.104.0","h":"sha256-NM03Hv43/ZMyU9CFRK9CnNpdb9peIDPPDmk+1GEuDDs="}
 , {"p":"mistweaverco","n":"kulala","r":1,"P":0,"v":"0.13.0","e":"^1.105.1","h":"sha256-x0pXWyyvtVwIX0VCORVZIuwXv34D7ux3u02qC0o9QJI="}
-, {"p":"mistx","n":"pretty-markdown","r":1,"P":0,"v":"1.8.0","e":"^1.60.0","h":"sha256-i+hyx4qsjdiHLiKfTEyKKLcqC5PoE+hahTOwx2H191E="}
+, {"p":"mistx","n":"pretty-markdown","r":1,"P":0,"v":"1.9.0","e":"^1.60.0","h":"sha256-2fq0dPEMhErrjEkBtuqLK6pdw4QX1wB5OIxHIlTbozs="}
 , {"p":"mitaki28","n":"vscode-clang","r":1,"P":0,"v":"0.2.4","e":"^1.53.0","h":"sha256-4LjTfvs7ObnTYtaT1WYY/eaYJVulKp7SlqjGt3hDwJI="}
 , {"p":"mitchdenny","n":"ecdc","r":1,"P":0,"v":"1.8.0","e":"^1.30.0","h":"sha256-PVfK6YGJ0DzLomvAr79RJZ7dQli1BX+iypUWFLgRM+s="}
 , {"p":"mitchell8092","n":"tombi","r":1,"P":4,"v":"0.9.10","e":"^1.95.0","h":"sha256-AcGcxEvVjXqD4CRVtoYLkMaP+6MbS8Tej7OKyWY8rJ4="}
@@ -19690,7 +19710,7 @@
 , {"p":"munkgorn","n":"copyline","r":1,"P":0,"v":"0.0.2","e":"^1.85.0","h":"sha256-3IOm+pQg74KtX+BejqZBH1BTB2JaAGfjL5liIqEIkEc="}
 , {"p":"munr0","n":"typst-pkg-dev","r":1,"P":0,"v":"1.0.0","e":"^1.97.0","h":"sha256-enRUG3n+cfbvvvirQ/JM48Ko2eFLTHKyoCKjYtAcItI="}
 , {"p":"mununki","n":"vscode-bibimbob","r":1,"P":0,"v":"0.10.0","e":"^1.96.0","h":"sha256-7/ZInMJcOsg/weLTcuzGE44RwaXrKRc1Gx8+X3xB+rM="}
-, {"p":"muowl","n":"cadenza-theme","r":1,"P":0,"v":"0.2.0","e":"^1.85.0","h":"sha256-DXL978LXrT1NfxsD7wHteZJ+zd4rfIZeDWAM6P1BTJU="}
+, {"p":"muowl","n":"cadenza-theme","r":1,"P":0,"v":"0.3.0","e":"^1.85.0","h":"sha256-wJTtJJrccXIseLnNoAwxEZLlvArV6muqQFruuHVVOO4="}
 , {"p":"muowl","n":"carmilla","r":1,"P":0,"v":"1.8.0","e":"^1.70.0","h":"sha256-si+RCzMDibUZ90B83fs98kCNs5FBCsDkoBNd7hxevTI="}
 , {"p":"muowl","n":"cinder-warm-theme","r":1,"P":0,"v":"0.3.2","e":"^1.80.0","h":"sha256-6nTafTpmMddHAh2cpf3nM9QD4HoLS97OTanSHf4rdbE="}
 , {"p":"muowl","n":"femme-theme","r":1,"P":0,"v":"0.1.2","e":"^1.70.0","h":"sha256-Uk5bRUm4RWlToWaXHslvKu1Kp+pgF7iQll+KfEZVd1E="}
@@ -19799,6 +19819,7 @@
 , {"p":"mzjagirdar10","n":"odoo-debug-config","r":1,"P":0,"v":"1.0.8","e":"^1.85.0","h":"sha256-SEhyDsm0iwAx6FEE8Q76JAM0iYtml1BFFlFohZI9PwI="}
 , {"p":"mzjagirdar10","n":"pycharm-find-in-files","r":1,"P":0,"v":"1.0.0","e":"^1.85.0","h":"sha256-m9hk24SxqLPSkgD5dKGDEbxrHvMpMvRWP6480o+uOtI="}
 , {"p":"mzjagirdar10","n":"python-venv-manager","r":1,"P":0,"v":"1.0.1","e":"^1.85.0","h":"sha256-55Ct8BlN0Fzmqiez4IizWR/Hatd/fkJl7UT16Y7+DsE="}
+, {"p":"mzworthington","n":"archlens-ide-companion","r":1,"P":0,"v":"0.3.2504","e":"^1.95.0","h":"sha256-xJg2ye6LrXT71t0R26wZ1HquM6KO8+jbgKdK5z2p5N0="}
 , {"p":"n-c-taylor","n":"cobalt-for-positron","r":1,"P":0,"v":"1.2.0","e":"^1.85.0","h":"sha256-cijzsfAHotU0zziNuTkxJoSTyznUY8eJUYDqC8MHwsw="}
 , {"p":"n0m4dz","n":"byteguard","r":1,"P":0,"v":"1.0.0","e":"^1.85.0","h":"sha256-hewMmNe7tF0nLZsD25+tn9e2cftYr2y/RZQE4CUwCYI="}
 , {"p":"n0m4dz","n":"remote-host","r":1,"P":0,"v":"1.0.5","e":"^1.85.0","h":"sha256-HLOeM/0g/LVd9J1pfLBIrzGkay8KHqw6wecMQdQJg64="}
@@ -20004,7 +20025,7 @@
 , {"p":"nestjs","n":"observe","r":1,"P":0,"v":"0.1.0","e":"^1.95.0","h":"sha256-SD251x+xPWBDsriQNWWMESvRT2PYTQYZup+zKnnbiJU="}
 , {"p":"netallion","n":"netallion-ai-assurance","r":1,"P":0,"v":"0.2.2","e":"^1.85.0","h":"sha256-TxAr777+mhKj80OkOvh5QoD0t5wjYcfGhFS7nAuUobE="}
 , {"p":"netanelgilad","n":"opah","r":1,"P":0,"v":"0.0.240","e":"^1.44.0","h":"sha256-rDeIts2CIVtAHo1wto4PC9apzN30suzKIHXJuT8Y6qI="}
-, {"p":"netascode","n":"nac","r":1,"P":0,"v":"0.2.1","e":"^1.95.0","h":"sha256-L5XE8glEke2YrX8P18iW0cg32K74s47R9SHT7YsNYe0="}
+, {"p":"netascode","n":"nac","r":1,"P":0,"v":"0.3.0","e":"^1.95.0","h":"sha256-e0znN2zSwDdBOcBbl0hojiMyd14jcgxDa0khQ6+2u14="}
 , {"p":"netcracker","n":"qubership-apihub-vscode","r":1,"P":0,"v":"1.0.2","e":"^1.96.0","h":"sha256-Mf8ZZqQh9RyQj/0hylG+ELlFlSUu2XBmWFscw9Q/oe0="}
 , {"p":"netgreener","n":"netgreener-vscode-extension","r":1,"P":0,"v":"1.3.25","e":"^1.85.0","h":"sha256-hUjdabRhDMGzZulKW2EXg/mAeuwTIl+3biX3Ou1pPU4="}
 , {"p":"netismic","n":"difflinks","r":1,"P":0,"v":"0.7.4","e":"^1.85.0","h":"sha256-blTWSYNl19gFryatQ3K81dq7UEJHlgDWGBQCF4hDk2c="}
@@ -20985,7 +21006,7 @@
 , {"p":"orieljs","n":"orieljs","r":1,"P":0,"v":"1.0.0","e":"^1.90.0","h":"sha256-RKd5yeEqJbsSRmCjY72d706DxWzI3t3xklY3pG2t76w="}
 , {"p":"orivael","n":"loop-graph-engineer","r":1,"P":0,"v":"4.7.0","e":"^1.85.0","h":"sha256-+SiL/2Xe2FvkALDTesjg7bHDIOzfrOFV461ctKD/0Ro="}
 , {"p":"oriz-org","n":"sops-lens","r":1,"P":0,"v":"0.2.0","e":"^1.85.0","h":"sha256-znhd4eykpU3sp0xmpzOPsEn11tXW3Kdeo1jSTMlKrNE="}
-, {"p":"orizzonte","n":"orizzonte-vscode","r":1,"P":0,"v":"1.4.0","e":"^1.107.0","h":"sha256-f3MJG1aTrYHqIWTwaTlydevZVOuPidYHuMHFBPMN+9I="}
+, {"p":"orizzonte","n":"orizzonte-vscode","r":1,"P":0,"v":"1.4.1","e":"^1.107.0","h":"sha256-Kt9F50QqNAJw+X2tG6p6XVTKl15X3eiubII7z8FefY4="}
 , {"p":"orneos","n":"ornis","r":1,"P":0,"v":"0.6.0","e":"^1.85.0","h":"sha256-+5e6GuS2farzdCOECNkZ1HqLp6KElP1cYdwKtXjWHrU="}
 , {"p":"ortus-solutions","n":"vscode-boxlang","r":1,"P":0,"v":"1.34.1","e":"^1.100.0","h":"sha256-eFKQ9SGIvsJJP2Q+a8Scw7s5esCZJy/q4m9qRl/e7gQ="}
 , {"p":"ortus-solutions","n":"vscode-boxlang-developer-pack","r":1,"P":0,"v":"1.0.0","e":"^1.66.2","h":"sha256-ev+v9ZyEXHtCeiVvk9FcxfO0TiAngtC6PhimDiXUBf0="}
@@ -21144,7 +21165,7 @@
 , {"p":"pacy-devtools","n":"pacy-devtools-bridge","r":1,"P":0,"v":"0.1.1","e":"^1.96.2","h":"sha256-2Ke8sq9vpKbxJhCWC0q5ZvsjU/sDPJFuDsDujdgXT44="}
 , {"p":"paddlecloud","n":"paddlecloud","r":1,"P":0,"v":"0.0.7","e":"^1.80.0","h":"sha256-xZP0tob6vQkKGIc1yTzGYR/EM3Wdax2P1pq24k6DkL0="}
 , {"p":"padgettholdings","n":"circuitpythonsync","r":0,"P":0,"v":"2.2.3","e":"^1.91.0","h":"sha256-T6wmRHawzv9OxHWH2UnSO4/cqp3PdC0K74+GsG35xH4="}
-, {"p":"padgettholdings","n":"circuitpythonsync","r":1,"P":0,"v":"2.2.2","e":"^1.91.0","h":"sha256-xIpHtJKrQc9jmJQob9TByPkbwMdpdCaTw8lSQuA1lSc="}
+, {"p":"padgettholdings","n":"circuitpythonsync","r":1,"P":0,"v":"2.2.4","e":"^1.91.0","h":"sha256-h253ilavK4Xc+oeoapOEcvR8XycBHVGHePdigEyKgjM="}
 , {"p":"padurets","n":"prompta","r":1,"P":0,"v":"0.4.1","e":"^1.85.0","h":"sha256-60JiYtj9RMfj71uVPjzRd7zivipWiukF4h5HVpOip+Q="}
 , {"p":"paean-ai","n":"agy-retry","r":1,"P":0,"v":"0.4.11","e":"^1.85.0","h":"sha256-yjSXlxBf6Lcbc9E7254oFMrj4OtFOuVOOUcUBgVWL2U="}
 , {"p":"paeonn","n":"dot-folder-group","r":1,"P":0,"v":"0.1.3","e":"^1.85.0","h":"sha256-la35cXY2ctFNS12CRfBmEKQLUtabPGMucSkX1ktYrxI="}
@@ -21224,7 +21245,7 @@
 , {"p":"parlancelabs","n":"parlance","r":1,"P":0,"v":"1.0.0","e":"^1.85.0","h":"sha256-FwVUVFHg185oRbM+Wv8kaBdPn5M6C8fdkXNOC9dKKco="}
 , {"p":"parmentelat","n":"vscode-jupytext","r":1,"P":0,"v":"0.2.0","e":"^1.60.1","h":"sha256-sRj8ls25F1pxr+CrTMOcvgyLQ38vCvpfqHPJaXDYZ20="}
 , {"p":"paroj","n":"language-ogre-script","r":1,"P":0,"v":"0.9.3","e":"^1.5.0","h":"sha256-PlU9GfqdCLsKHytPgKZcE86lXG4kTMP8XYx4PL70jL0="}
-, {"p":"paroppadiyan","n":"quillspec","r":1,"P":0,"v":"0.0.32","e":"^1.90.0","h":"sha256-Z4VKuaE123So3EM2PLOzctv3NjVIy9QVVfOjj2IJsSY="}
+, {"p":"paroppadiyan","n":"quillspec","r":1,"P":0,"v":"0.0.47","e":"^1.90.0","h":"sha256-55veyh2BII8M+USd+prab6fCrv8VF99gk4C0GAm2LOc="}
 , {"p":"parquetdiff","n":"parquetdiff-studio","r":1,"P":0,"v":"1.0.2","e":"^1.85.0","h":"sha256-N7vQ66at0gQHrlQ7IyYFhBzYcaZd/QdgTYiQMEyUCnw="}
 , {"p":"parsa2820","n":"ledger-cli","r":1,"P":0,"v":"0.0.3","e":"^1.102.0","h":"sha256-lHuz1fp1Gpo2Xk7PP2WaWSLo52A7pDApki0DKvNwXFU="}
 , {"p":"partiri-cloud","n":"partiri","r":1,"P":0,"v":"0.1.1","e":"^1.85.0","h":"sha256-PKptOP20YFfo90NzTh7HYaWHTtDboohl5GXSh8bF2/s="}
@@ -21798,7 +21819,7 @@
 , {"p":"pravincoder","n":"code-watch-tower","r":1,"P":0,"v":"0.1.1","e":"^1.85.0","h":"sha256-byq03C7CFt/ufhFHgU3ef10NbbKH/d6KMZHlQHoUPKs="}
 , {"p":"prawel","n":"rest-ui","r":1,"P":0,"v":"1.5.0","e":"^1.80.0","h":"sha256-tO6p/UVlE7pGL72+874YNDa9p27S0862kdGvEkna6jQ="}
 , {"p":"prayfff","n":"git-merge-into-target","r":1,"P":0,"v":"1.0.3","e":"^1.60.0","h":"sha256-6lp1CP37mmptNIr4BKzgRJ9Nr+gH7kZYdOTphQlEX6s="}
-, {"p":"prb28","n":"amiga-assembly","r":0,"P":0,"v":"1.10.0","e":"^1.95.0","h":"sha256-6Qp3Y0vtzzR4Xse+Px6TtJZq0PfSJDvZHG8lEFZk83k="}
+, {"p":"prb28","n":"amiga-assembly","r":0,"P":0,"v":"1.10.2","e":"^1.95.0","h":"sha256-5ehhIub/YYlkHVgU1DugFKorU+YgGZpIH8kKbdUYFls="}
 , {"p":"prb28","n":"amiga-assembly","r":1,"P":0,"v":"1.9.1","e":"^1.95.0","h":"sha256-biC0sJc4Pg5qddPLencZ3vpHybrH3Xv2GFL1/6dYnZ4="}
 , {"p":"prberg","n":"gist-sync","r":1,"P":0,"v":"1.0.0","e":"^1.85.0","h":"sha256-PxOgKrW3sM0+Dz69H7MpubV8p/xvo85PbdUyWmYIihI="}
 , {"p":"prberg","n":"trim-indent","r":1,"P":0,"v":"1.0.1","e":"^1.85.0","h":"sha256-aaj7qa/qUr1oMRlBuKycMsp4MTZnkYPpeGtWS7BqsjU="}
@@ -21932,7 +21953,7 @@
 , {"p":"pucelle","n":"run-on-save","r":1,"P":0,"v":"1.11.3","e":"^1.81.0","h":"sha256-0yat4fPVH53Ww8O4YmGITAuwp7q1JdFjdtyPAK3aZN0="}
 , {"p":"pucelle","n":"vscode-css-navigation","r":1,"P":0,"v":"2.15.10","e":"^1.91.0","h":"sha256-HUkZ642MlYLpGxfBifDvWJoM8V7MyqLYzz5tqb5NL+A="}
 , {"p":"pugbase","n":"pugbase","r":1,"P":0,"v":"0.1.5","e":"^1.90.0","h":"sha256-ji6cptPHOLhh/9joSC8zhZyDs50V0XCr1rffSsm3C9Y="}
-, {"p":"pugi-io","n":"pugi","r":1,"P":0,"v":"1.1.5","e":"^1.85.0","h":"sha256-nxzCjLsdgZqD+bNpjZ+hGEiUPM1lJC4GN1i2bPq+Cjo="}
+, {"p":"pugi-io","n":"pugi","r":1,"P":0,"v":"1.2.1","e":"^1.85.0","h":"sha256-wphKBlhMYIChC08W9tcPk5o/pFzeSLgsmZmE+HZSrkQ="}
 , {"p":"pulse-dev","n":"pulse-ai","r":1,"P":0,"v":"0.1.1","e":"^1.90.0","h":"sha256-9fd5EjcnrnnegMxEwOiQFfQ6Yispe+4glwOub9OsyPE="}
 , {"p":"pulse-framework","n":"pulse-framework","r":1,"P":0,"v":"0.10.4","e":"^1.85.0","h":"sha256-nFsSzNEU6HQbMmbwXdwP18tmr+++P6IoeS5oOcZarlQ="}
 , {"p":"pulseengine","n":"rivet-sdlc","r":1,"P":0,"v":"0.44.1","e":"^1.91.0","h":"sha256-z+4zLWxLFV5S2LcvhnKDfJ5ebCzrmJUxbI//TN5fzHc="}
@@ -21974,7 +21995,7 @@
 , {"p":"puzaricloud","n":"settings-layers","r":1,"P":0,"v":"1.1.1","e":"^1.90.0","h":"sha256-2Ps/4qEcEMYquo/fVtFcQNimAl8jfa/muF4bpqNLhB8="}
 , {"p":"puzaricloud","n":"sftp-upload-on-save","r":1,"P":0,"v":"1.1.1","e":"^1.90.0","h":"sha256-0nz0fSQu0QkNDDQt46Nt457yO2LDi+QEBrELOgjyjvI="}
 , {"p":"puzaricloud","n":"spreadsheet-viewer-editor","r":1,"P":0,"v":"1.1.1","e":"^1.90.0","h":"sha256-joydhtjGY2dkQoJm+VnuTc32eZI+KTlugFl15gV5P2c="}
-, {"p":"puzaricloud","n":"sql-database-client","r":1,"P":0,"v":"1.1.0","e":"^1.90.0","h":"sha256-Cj3/hWWPVlvSAdMXfUXMdg1vRySsBPO0LfIiAo8GXvg="}
+, {"p":"puzaricloud","n":"sql-database-client","r":1,"P":0,"v":"1.1.1","e":"^1.90.0","h":"sha256-JRxNfNMzt2s1GJznbIxZt+XaVdXDWGLyhI4UWbztvec="}
 , {"p":"puzaricloud","n":"sqlite-viewer-editor","r":1,"P":0,"v":"1.1.1","e":"^1.90.0","h":"sha256-5a4bJnOar4pfvgnaJXydqqPI5OCHs9GYTBKVXgtdvUY="}
 , {"p":"puzaricloud","n":"todo-comments-explorer","r":1,"P":0,"v":"1.2.1","e":"^1.90.0","h":"sha256-PvEglXGxHKNdgGS3imEoajFeVqFhaVcK9WXrNTM40ZM="}
 , {"p":"puzaricloud","n":"todo-tree-highlight","r":1,"P":0,"v":"1.0.0","e":"^1.90.0","h":"sha256-gTn95+3Ps9/qwy3fVr6V0HcZH5Fz1sUhSG+BgtwDiTg="}
@@ -22244,9 +22265,9 @@
 , {"p":"ram1234598766","n":"cesium2-ai","r":1,"P":0,"v":"1.1.1","e":"^1.80.0","h":"sha256-1GXA3y/FAr2TdTrkdTV9NOHYv89QIAuDsn3CuoHgu2Y="}
 , {"p":"ram1234598766","n":"morph-ai-cesium2","r":1,"P":0,"v":"1.0.2","e":"^1.80.0","h":"sha256-Xp8hcF+5x8n0Zh84NoOeFA9U4V7nK7qBjQEmbaG2Nkg="}
 , {"p":"ramin","n":"upfly-vscode","r":1,"P":0,"v":"0.0.3","e":"^1.85.0","h":"sha256-xicYPQewvRYeFG1rETel3+5SUVFrL944jN3DT9JVpoE="}
-, {"p":"ramin","n":"upfly-vscode","r":1,"P":1,"v":"0.0.5","e":"^1.85.0","h":"sha256-6KTmSRBk6oR64tBPVJFa14Na1va7+EmRUNw+jaWNtew="}
-, {"p":"ramin","n":"upfly-vscode","r":1,"P":2,"v":"0.0.5","e":"^1.85.0","h":"sha256-adfJgxMdDX488vq/PmjDoPCy2+UzoN5YMfaQsK2F9sQ="}
-, {"p":"ramin","n":"upfly-vscode","r":1,"P":4,"v":"0.0.5","e":"^1.85.0","h":"sha256-M+BJPa4Ca5Zz9MVAOI3NEfz81G87VZJtavBqCLlDKug="}
+, {"p":"ramin","n":"upfly-vscode","r":1,"P":1,"v":"1.0.0","e":"^1.101.0","h":"sha256-X6w8c3Ls+c6wzAk38u4QI8e8jfENUf5IxQsuS76TmZ0="}
+, {"p":"ramin","n":"upfly-vscode","r":1,"P":2,"v":"1.0.0","e":"^1.101.0","h":"sha256-n2Iq1SJu0v2wxYz71yTxhqmdX3DLkMPahSI71cz/Jmw="}
+, {"p":"ramin","n":"upfly-vscode","r":1,"P":4,"v":"1.0.0","e":"^1.101.0","h":"sha256-GNre1W7fnnGBu3tIFYMFtwBUZqbO2t/ZcT6Jzv81w3Y="}
 , {"p":"ran-codes","n":"code-organizer","r":1,"P":0,"v":"0.2.1","e":"^1.60.0","h":"sha256-n/E2UJCmBpLp8qdsROejgmUXhsGJW9609cnhBtSl8fs="}
 , {"p":"randevtek-dev","n":"extension-thunder-client-free","r":1,"P":0,"v":"2.38.6","e":"^1.85.0","h":"sha256-YxRSgkOL3F8Z1jK09VLrBqLxWN95VAWh5AC7ttt6GC4="}
 , {"p":"randrescastaneda","n":"stataglow","r":1,"P":0,"v":"2.0.4","e":"^1.70.0","h":"sha256-81y9tUjyyRbIFw1VFAqm2ktd77J43RWF+NrQOXYmVTk="}
@@ -22502,6 +22523,7 @@
 , {"p":"reminal","n":"reminal","r":1,"P":0,"v":"0.2.4","e":"^1.93.0","h":"sha256-C1rC7O/ZQCNzx0FM22eq1tFxDo4gb5cD91isH/OcKnE="}
 , {"p":"remote-ai-coder","n":"remote-ai-coder-extension","r":1,"P":0,"v":"1.2.1","e":"^1.85.0","h":"sha256-KouIbejqtEDluZbzDEERLGQIo+8NeKHrASmhJdkUgCQ="}
 , {"p":"remote-com-oss","n":"dexter-lsp","r":1,"P":0,"v":"0.3.0","e":"^1.75.0","h":"sha256-WRL1oSpznTb8RNtOWj7NRfv5fhJbQ4k1nFMzfRFvh9g="}
+, {"p":"remote-oss","n":"remote-containers","r":1,"P":0,"v":"0.1.4","e":"^1.125.0","h":"sha256-27tJtOIHVwrLwigYU6vfjPBVxT4y25Sn0N+H1Uw4pHM="}
 , {"p":"remote-oss","n":"remote-explorer","r":1,"P":0,"v":"0.1.1","e":"^1.125.0","h":"sha256-VJ2+n1Zht0rSfZSMRMU8rh/zVTrxfhOF00FW5kOWXyU="}
 , {"p":"remote-oss","n":"remote-ssh","r":1,"P":0,"v":"0.1.1","e":"^1.125.0","h":"sha256-rxx49b7g6qFz/w+5xK+uu2SKI3zb1A9G4BnxbggotuQ="}
 , {"p":"remote-oss","n":"remote-ssh-edit","r":1,"P":0,"v":"0.1.1","e":"^1.125.0","h":"sha256-InLB+wHNDkOhQ28hq748JTbpjwvDkzWrkLBuVEV/CwU="}
@@ -22533,9 +22555,9 @@
 , {"p":"repr","n":"repr","r":1,"P":0,"v":"0.1.7","e":"^1.74.0","h":"sha256-VRJTfayTCIQou+CVujFvxEwza+az/uPUgC0c+UwE3RU="}
 , {"p":"reqlan","n":"reqlan","r":1,"P":0,"v":"0.1.1","e":"^1.91.0","h":"sha256-lvwCsc3w7vN8EskHHuFvkQvKErKcDshir2x6ORwhpOw="}
 , {"p":"reqlan","n":"reqlan-extension","r":1,"P":0,"v":"1.9.2","e":"^1.91.0","h":"sha256-xXhxMXhaL8XltkVctp3HJLahX2teKNROLyf0vg8Lbm4="}
-, {"p":"reqlan","n":"reqlan-extension","r":1,"P":1,"v":"1.22.0","e":"^1.91.0","h":"sha256-UFICl+wBlYJM6s0i80hzc459xh+8fwsvT7hMChekERA="}
-, {"p":"reqlan","n":"reqlan-extension","r":1,"P":2,"v":"1.22.0","e":"^1.91.0","h":"sha256-SJFMVraNLtpiaIH7bMx1dStJgVxBQGYLgxig8113DcE="}
-, {"p":"reqlan","n":"reqlan-extension","r":1,"P":4,"v":"1.22.0","e":"^1.91.0","h":"sha256-l+bsgYmxV6J+l2LmSUhrqAr1Jdp+DhMxgPb3Tw/GmnM="}
+, {"p":"reqlan","n":"reqlan-extension","r":1,"P":1,"v":"1.23.0","e":"^1.91.0","h":"sha256-X+cSXp//adU35iMn+NN2zk86q4eM/pmBA/41g4YduZk="}
+, {"p":"reqlan","n":"reqlan-extension","r":1,"P":2,"v":"1.23.0","e":"^1.91.0","h":"sha256-jiOMgyyFL+zrLDEqmw4kY1TNLliC1+lqXExgQxhjCnM="}
+, {"p":"reqlan","n":"reqlan-extension","r":1,"P":4,"v":"1.23.0","e":"^1.91.0","h":"sha256-j5Ut3rAuIJUSu5om5NZIy0HcpFZNiuhUjotileihBGM="}
 , {"p":"reqstool","n":"reqstool","r":1,"P":0,"v":"1.0.1","e":"^1.140.0","h":"sha256-TAyLqci4tR8t1MR9h/L67H+MNJN6xmhVbF4cyT+0aR8="}
 , {"p":"requestarium","n":"requestarium","r":1,"P":0,"v":"1.1.0","e":"^1.93.0","h":"sha256-RtcP/6jKgV1yxE58YpBkC2ZLOzs/rcEQnvlupDT9hW8="}
 , {"p":"requestflow","n":"requestflow","r":1,"P":0,"v":"2.2.0","e":"^1.95.0","h":"sha256-k4Qf3CVror+HyTJSNvorzriQgr4cO9+jCp248fUwOiw="}
@@ -22670,7 +22692,7 @@
 , {"p":"riverstill","n":"tikz-editor-vscode","r":1,"P":0,"v":"0.6.1","e":"^1.97.0","h":"sha256-gpj4STl/iclfq/PnAernUKtTk42gjPkGGnSktTfM01Q="}
 , {"p":"riyoddoo","n":"vscode-casl2","r":1,"P":0,"v":"1.4.2","e":"^1.90.0","h":"sha256-JUTP26A/Zw0kPiHI+KzE/FHduDsjVFxWu6ZlKLYwTbg="}
 , {"p":"rizkyfedp","n":"patchtrail","r":1,"P":0,"v":"0.1.9","e":"^1.85.0","h":"sha256-DNMRvoq7Fnocmf40hwSOuUtxtaftAxjVVlMzLVqEX7A="}
-, {"p":"rizkykurniawan","n":"dbml-previewer","r":1,"P":0,"v":"1.7.1","e":"^1.102.0","h":"sha256-BGuwQJZvb0xk14neCvi8L0FkKH/O0xbHgjKJ+2Vmrjo="}
+, {"p":"rizkykurniawan","n":"dbml-previewer","r":1,"P":0,"v":"1.8.0","e":"^1.102.0","h":"sha256-VZk08H31K4O012KerevWp4AoxDQ82z+mSSYT1ytJqEo="}
 , {"p":"rizwan-saddal","n":"mcp-gateway","r":1,"P":0,"v":"0.0.6","e":"^1.90.0","h":"sha256-0fd7umciAPPFE6qlIDqTaHM6oTo8UH2O0lQfgJM6DAY="}
 , {"p":"rjins","n":"cyano-bact","r":1,"P":0,"v":"3.1.0","e":"^1.81.0","h":"sha256-XTfYsDGy7e462bZ1i9t763a6E/KMnBcwQM8eAQTnQ2Y="}
 , {"p":"rjmacarthy","n":"twinny","r":1,"P":0,"v":"3.13.0","e":"^1.84.0","h":"sha256-+VFvvRjkNKVKBcafJPS8Pw0z7NV2d2nuL6t3QgWkI80="}
@@ -23379,9 +23401,9 @@
 , {"p":"saymaker","n":"saymaker","r":1,"P":0,"v":"0.1.0","e":"^1.85.0","h":"sha256-j6nrnDdqAILnNnP3iB0KXPSiBOsNRSiNaVrUX8kxOZ4="}
 , {"p":"sayol","n":"monokai-x","r":1,"P":0,"v":"0.0.28","e":"^1.99.3","h":"sha256-aBsXvYLKBm9opcx0JvH7GE/bQUw3KE7kKsns8kJdOa0="}
 , {"p":"sbaiahmed1","n":"dockside-rn","r":1,"P":4,"v":"0.4.3","e":"^1.106.0","h":"sha256-ELG3w19XGN52fvyEn95D8hg553jhJ/cLVlJeCrwU2AI="}
-, {"p":"sbdchd","n":"squawk","r":1,"P":1,"v":"2.75.0","e":"^1.101.0","h":"sha256-FroycdCmReN5eNjG+cOUd0RxCh0OBdb5J67VIYj1NkE="}
-, {"p":"sbdchd","n":"squawk","r":1,"P":2,"v":"2.75.0","e":"^1.101.0","h":"sha256-hNP3Pu18Hth4nFTNJBNzAhvPaoZ/IOeCAYcJYwv2d2E="}
-, {"p":"sbdchd","n":"squawk","r":1,"P":4,"v":"2.75.0","e":"^1.101.0","h":"sha256-gPG2LCiHDF0VSbU689SLG2OFyW1zTVfa9Mwc1MjKjOQ="}
+, {"p":"sbdchd","n":"squawk","r":1,"P":1,"v":"2.77.0","e":"^1.101.0","h":"sha256-oJjUDWils2HlEbiwNltasKE+8UP43rQuLp9OcNVVuwU="}
+, {"p":"sbdchd","n":"squawk","r":1,"P":2,"v":"2.77.0","e":"^1.101.0","h":"sha256-7mgNMVNnUQeSdX/hgNc51CFqh1Qvh08Qt70GxggE0HY="}
+, {"p":"sbdchd","n":"squawk","r":1,"P":4,"v":"2.77.0","e":"^1.101.0","h":"sha256-+aeQmcgjAXgyVY8IkQyk3McVgp+wmH8wGvv0cJnTpcU="}
 , {"p":"sbdl","n":"sbdl","r":1,"P":0,"v":"1.12.2","e":"^1.96.0","h":"sha256-fqBdMhFD9NtSaUjsxi2FlU5BA4RaUeJF+jDMVKUYkaw="}
 , {"p":"sbetav","n":"aether-dark-theme","r":1,"P":0,"v":"0.1.3","e":"^1.80.0","h":"sha256-Ngk9ztaJ6TEdJI1GSytI4LZ4HlXNot+4KmBi9y5BiVI="}
 , {"p":"sbg-rabix","n":"benten-cwl","r":1,"P":0,"v":"2021.1.5","e":"^1.41.0","h":"sha256-pvEuQpLKg7v0GoNt8OtYN2H/LtO79KbQSeN3Jj0YF6M="}
@@ -23871,7 +23893,7 @@
 , {"p":"shuk","n":"superset","r":1,"P":0,"v":"0.64.0","e":"^1.93.0","h":"sha256-dTTgZIlqPts0ZzFHuOZa1JPH7ABL3pG1CsNT9GnQD1U="}
 , {"p":"shulgin","n":"deno-rich-lens","r":1,"P":0,"v":"3.52.1","e":"^1.0.0","h":"sha256-CCVCIOqXW1zGVYKl4NV5XenEubdHpRQDNoT4adON2Es="}
 , {"p":"shun-fujioka","n":"bash-explainer","r":1,"P":0,"v":"0.15.0","e":"^1.85.0","h":"sha256-NQ732OFhQujA4EINXNdqLPu0CcoBIaeLhZYAV79G8Jk="}
-, {"p":"shuraim","n":"plainwire","r":1,"P":0,"v":"0.1.1","e":"^1.85.0","h":"sha256-fASksnFhB0KogF1kyG9Ds9UOvO/fb7a4l0giHOlA2iE="}
+, {"p":"shuraim","n":"plainwire","r":1,"P":0,"v":"0.1.2","e":"^1.85.0","h":"sha256-wGBCRAL5DPW3LXzf7aC29zzxtWkH39XfciUXgN8MNa0="}
 , {"p":"shuuul","n":"bioviewer","r":1,"P":0,"v":"0.7.3","e":"^1.128.0","h":"sha256-XzJbpWGKemaqjqijoddG7urBrSQW1o3BP9pZx6LBexs="}
 , {"p":"shuworks","n":"vscode-table-formatter","r":1,"P":0,"v":"1.2.1","e":"^1.5.0","h":"sha256-5bzhfsJONjap0hEyjyNo+gQJGWG5VZnJiB5DYqDI51Q="}
 , {"p":"shuying2244","n":"erlang-lsx","r":1,"P":0,"v":"0.0.49","e":"^1.75.0","h":"sha256-gAtOem/fVp3OrJG+1i+bsV6oOkJPcBBVnLU0T/Ipacw="}
@@ -24000,9 +24022,9 @@
 , {"p":"sirmspencer","n":"clj-kondo-fix","r":1,"P":1,"v":"0.2.3","e":"^1.90.0","h":"sha256-pjrEzaKufbomzVEZJnJsrjV2cu54Yp6CYCbSYsXBS10="}
 , {"p":"sirmspencer","n":"clj-kondo-fix","r":1,"P":2,"v":"0.2.3","e":"^1.90.0","h":"sha256-YpL90zED8IhmfR0mTj5f6JHLMSJisH3IbVfeOuwoAAw="}
 , {"p":"sirmspencer","n":"clj-kondo-fix","r":1,"P":4,"v":"0.2.3","e":"^1.90.0","h":"sha256-zarWjQcdNkhx3uVmVz1CemZLpOjl9i+E5IkUGRomXUQ="}
-, {"p":"sirmspencer","n":"pgfmt","r":1,"P":1,"v":"0.1.8","e":"^1.90.0","h":"sha256-gx051nzG1XXCZ/grO98XD5CpKICw7eEB72uVCOry4Xo="}
-, {"p":"sirmspencer","n":"pgfmt","r":1,"P":2,"v":"0.1.8","e":"^1.90.0","h":"sha256-KDWsPJ9he6FYbOY8ZDho8Qf0XSIw19BUnXaJqktizp4="}
-, {"p":"sirmspencer","n":"pgfmt","r":1,"P":4,"v":"0.1.8","e":"^1.90.0","h":"sha256-MhkNFwzAlL5l/QvWUVEB9n3GMftccBBn8ERbs/iQRPE="}
+, {"p":"sirmspencer","n":"pgfmt","r":1,"P":1,"v":"0.1.10","e":"^1.90.0","h":"sha256-S/qcqCkfGeAasbczx+cGoT8+5HmqjzqFdBo3IPlJBE0="}
+, {"p":"sirmspencer","n":"pgfmt","r":1,"P":2,"v":"0.1.10","e":"^1.90.0","h":"sha256-3pkjXwWwTXD7wzsOUbofLnG47mZHOL7ZTnjYLwnfA9A="}
+, {"p":"sirmspencer","n":"pgfmt","r":1,"P":4,"v":"0.1.10","e":"^1.90.0","h":"sha256-3t4srVZ+3QBfyVhymoNDETwUBXTs0T+Vq2FyjH6KvR8="}
 , {"p":"sirmspencer","n":"vscode-autohide","r":1,"P":0,"v":"1.1.2","e":"^1.74.0","h":"sha256-Xv+1fhezFHSYi3RyjBRedevE6s7Y85Zv2aZRlq3KDiM="}
 , {"p":"siropkin","n":"budi","r":1,"P":0,"v":"1.5.8","e":"^1.85.0","h":"sha256-UUxr+MmJPJYKTN4eOh/q6q2T/39XF5LepBF4rtB2TH4="}
 , {"p":"siropkin","n":"kursor","r":1,"P":0,"v":"0.2.2","e":"^1.85.0","h":"sha256-vY2B6XnoBei/J8T13rqCe+HD41qX9vZrzDHSm8CmJKk="}
@@ -24321,6 +24343,10 @@
 , {"p":"solvelab","n":"ai-commit-messages","r":1,"P":0,"v":"1.0.1","e":"^1.100.0","h":"sha256-t7f8RtbYNM5l6y2e0ajCK92M1JZoJk4xWGNxb63+2ZE="}
 , {"p":"solvrlabs","n":"solvr-code-vscode","r":0,"P":0,"v":"0.1.51","e":"^1.85.0","h":"sha256-mJiIx1sbB3yyL9287GKjyJIjI7bUTYPf/cqJ/Bpa/5s="}
 , {"p":"solvrlabs","n":"solvr-code-vscode","r":1,"P":0,"v":"0.1.56","e":"^1.85.0","h":"sha256-+jHL19sgruNR/X+V0GcdxZRAqZ2ip/83WZO6+rXOUu4="}
+, {"p":"somethingsomething","n":"sqlm","r":1,"P":0,"v":"0.1.4","e":"^1.85.0","h":"sha256-MPxGtdeG5+V2wjkRZo+E+g0gqS3atgWY2EqC++veJec="}
+, {"p":"somethingsomething","n":"sqlm","r":1,"P":1,"v":"0.3.0","e":"^1.85.0","h":"sha256-W1bauRhuQBpPdojQGAbLnfvLGYU7ggdaML92cCO+jEY="}
+, {"p":"somethingsomething","n":"sqlm","r":1,"P":2,"v":"0.3.0","e":"^1.85.0","h":"sha256-v+IqulsOIVKTPZBeOmPB7XJ9L/7H4R+mHdhWUh5rwzA="}
+, {"p":"somethingsomething","n":"sqlm","r":1,"P":4,"v":"0.3.0","e":"^1.85.0","h":"sha256-ARVBPlVUWo0KGjRm6KfNi3bUkf2hQLhYv4vUAWm8wIY="}
 , {"p":"somshrestha","n":"antigravity-auto-mode","r":1,"P":0,"v":"1.0.7","e":"^1.75.0","h":"sha256-bc40XyqDgOp0WuZ6KrkV292Ee/jCywEd7cip9RfoEq8="}
 , {"p":"somshrestha","n":"antigravity-gemini-usage-meter","r":1,"P":0,"v":"1.0.2","e":"^1.75.0","h":"sha256-KPYtGDtd3sF5CES28qMUK0I0ZxR7uNE1qOfijt57Xyk="}
 , {"p":"somshrestha","n":"somshrestha-account-switcher","r":1,"P":0,"v":"1.0.0","e":"^1.95.0","h":"sha256-4EIkgkBygCDmfKOI42c8AyvScRdQ0xcQtFJry3DDX3c="}
@@ -24961,9 +24987,9 @@
 , {"p":"svetelin","n":"industrious-live-hub","r":1,"P":0,"v":"0.0.11","e":"^1.0.0","h":"sha256-W7hStZdkjarQMmZV00pZ/INpuN74fJZhjmdUZ9wreK4="}
 , {"p":"svg-icon-manager","n":"svg-icon-manager","r":1,"P":0,"v":"1.3.0","e":"^1.74.0","h":"sha256-7mt7xKkFv3yObTLM/24tkYyKtqqdODhlAcOf88LNtHI="}
 , {"p":"svipas","n":"control-snippets","r":1,"P":0,"v":"1.9.1","e":"^1.30.0","h":"sha256-47rWGr/cQ9CsOGNkF7DWrPYJxqhggWfABIaKVode79M="}
-, {"p":"svlang","n":"svlang","r":1,"P":1,"v":"0.10.4","e":"^1.82.0","h":"sha256-DjI+yVdYerRPQsKOh8LvD5jYKgsQAVc6bcraUjDqvl8="}
-, {"p":"svlang","n":"svlang","r":1,"P":2,"v":"0.10.4","e":"^1.82.0","h":"sha256-j9yMLUEe/pZQly9MQn4ptqk2MAd85KIrCbdvu9cyZG4="}
-, {"p":"svlang","n":"svlang","r":1,"P":4,"v":"0.10.4","e":"^1.82.0","h":"sha256-r0scoQGKyhobdrxHuy+BN3v5a4LlzMzuJ6kgTzu6duA="}
+, {"p":"svlang","n":"svlang","r":1,"P":1,"v":"0.10.5","e":"^1.82.0","h":"sha256-Bj7u7SSpcpqoZfpH0MRWgCwxslQH/AAYFiew11IRzw4="}
+, {"p":"svlang","n":"svlang","r":1,"P":2,"v":"0.10.5","e":"^1.82.0","h":"sha256-BtOdDF0RvasWHxzG8d7Oof4srZuX+2ChmvRkAdX9Nn0="}
+, {"p":"svlang","n":"svlang","r":1,"P":4,"v":"0.10.5","e":"^1.82.0","h":"sha256-eqAqi4u6hQannAbTQspf+4HooToKgdoSlpGHHyc28WQ="}
 , {"p":"svltsweet","n":"Svetle-for-Cursor","r":1,"P":0,"v":"109.12.3","e":"^1.82.0","h":"sha256-tJpF6RfIXl3TtJ5XqyYpVRRNqZrHOVuv83trI4bwa0k="}
 , {"p":"svsool","n":"markdown-memo","r":1,"P":0,"v":"0.3.19","e":"^1.63.1","h":"sha256-Mr3MGfXdmQl9zyeFzq7BYmhQQ2O2AVY6WQKN62I6Lic="}
 , {"p":"svvashishtha","n":"go-interface-navigator","r":1,"P":0,"v":"0.1.7","e":"^1.60.0","h":"sha256-vA5ZD2UkOIplcNAGXsbWDvkUI8dnPrGfMaQmkDHYKuQ="}
@@ -25525,7 +25551,7 @@
 , {"p":"thing-mn","n":"your-flow-extension-for-icons","r":1,"P":0,"v":"1.3.1","e":"^1.75.1","h":"sha256-Em6V2lve+7KbDJ47WUNoeR6dUOjyDAm9B+/s6bklYHg="}
 , {"p":"thingalon","n":"pony-ssh","r":1,"P":0,"v":"0.5.0","e":"^1.32.0","h":"sha256-H1czhct4Nw7WxFJXK/8KONUtqjJz7w1nbOQfZ12X+8g="}
 , {"p":"thingraph","n":"cad-viewer","r":1,"P":0,"v":"1.6.4","e":"^1.90.0","h":"sha256-9zStm858mO3XyPEM63DUnoUtzHj8LjBLcLhXMWfz0i4="}
-, {"p":"thingraph","n":"dwg-viewer","r":1,"P":0,"v":"1.5.7","e":"^1.90.0","h":"sha256-g39GKlr0rc1sRetYdp9qfxP+WLf0BPKZYV97y44JY40="}
+, {"p":"thingraph","n":"dwg-viewer","r":1,"P":0,"v":"1.6.4","e":"^1.90.0","h":"sha256-ryN95gAfSttIv8QDTYduLpRC28mPgob8XkmzXyunkF4="}
 , {"p":"thingraph","n":"gcode-viewer","r":1,"P":0,"v":"1.3.1","e":"^1.90.0","h":"sha256-VN//yRufVGJZ/Ja0Rz/ss/kqjqBpHQjYITUTpelObGk="}
 , {"p":"thinhbuzz","n":"auto-path-manager","r":1,"P":0,"v":"1.0.5","e":"^1.96.0","h":"sha256-0kLRvRURRUgIH1g1LPCvy9/Pm73gEeBMI5J+Ehj0wtQ="}
 , {"p":"thinkernicholas","n":"git-message-ai-codex-claude","r":1,"P":0,"v":"0.1.1","e":"^1.99.0","h":"sha256-iy59qyg/jQmImpwIQpS4n8Js2seT2dnkgnXR1Z+L/YA="}
@@ -25537,7 +25563,7 @@
 , {"p":"thirawat27","n":"archit-search","r":1,"P":0,"v":"0.0.2","e":"^1.107.0","h":"sha256-NXM8OS5sK5i6Evi4VJn7cvQlM8GB1jEOqSr5aJWA0D4="}
 , {"p":"thirawat27","n":"maroza-theme","r":1,"P":0,"v":"1.1.0","e":"^1.130.0","h":"sha256-sFlUZiayDvdh2k/7f53kAzhyhZzf4M+8tDLrqg4asOI="}
 , {"p":"thirawat27","n":"qbasic-nexus","r":1,"P":0,"v":"2.0.0","e":"^1.125.0","h":"sha256-JQgr4qGFpxYeMMmJI6ICtId+EpKqLkRmc9qbcexqVJ8="}
-, {"p":"thirawat27","n":"qbnex","r":1,"P":0,"v":"1.2.0","e":"^1.91.0","h":"sha256-mYBEhVtc4GVAwSxjRfHnY0dN2pxikDXDMzxzehaEkzE="}
+, {"p":"thirawat27","n":"qbnex","r":1,"P":0,"v":"1.3.0","e":"^1.91.0","h":"sha256-CN3N79SCzv7xJ4mUyLvPHEgcoq/jfD5S0pNh2mXS2e0="}
 , {"p":"this-fifo","n":"datastoria","r":1,"P":0,"v":"0.1.0","e":"^1.85.0","h":"sha256-4iv9kjs+upRy8oqqvfv37TUANZopj3vLgMg//0HZq8s="}
 , {"p":"this-fifo","n":"natty","r":1,"P":0,"v":"0.0.2","e":"^1.43.0","h":"sha256-0VEbePtGsTEkU2oZE7RBrYeGWAEDA5YdBVLmyWBxNBA="}
 , {"p":"this-is-the-publisher-property-in-package-json","n":"this-is-the-name-property-in-package-json","r":1,"P":0,"v":"0.0.2","e":"^1.75.0","h":"sha256-Rxzgpwya87K3FIeFJdYidPXYvBf833Mtok1ih8xVhdc="}
@@ -26227,6 +26253,7 @@
 , {"p":"unifinity","n":"groundhog","r":0,"P":4,"v":"0.1.1","e":"^1.101.0","h":"sha256-1LkG/avF5qNHO7V9YsPSF+P4UWsk6UsJFkWOE62kluw="}
 , {"p":"unintendedsideeffects","n":"adventurous-syntax-black","r":1,"P":0,"v":"0.4.0","e":"^1.30.0","h":"sha256-iRGDwTwW4WYiR2/EdwHph6VdrXzAHSDC+PK/otF5gAY="}
 , {"p":"unional","n":"mac-shortcut-mapper","r":1,"P":0,"v":"1.2.1","e":"^1.80.0","h":"sha256-YPOr8dU+LOAmWIfZYY0ws2VXqn8f7qzgMQNmMVkvUhc="}
+, {"p":"unional","n":"vscode-ail","r":1,"P":0,"v":"0.1.0","e":"^1.90.0","h":"sha256-YLy0tLmm+3gLnBApAY4qWNWWxN/75r+mwI74Iz78yIE="}
 , {"p":"unional","n":"vscode-sort-package-json","r":1,"P":0,"v":"1.6.2","e":"^1.90.0","h":"sha256-aEl/iS7uSdfGocLmwo7tBOhPrt7VBx/KGl7faKrAS/k="}
 , {"p":"uniqueoss","n":"twinfork","r":1,"P":1,"v":"0.1.0","e":"^1.96.0","h":"sha256-eo2O/rwbaQYGP4tINELjB9W8MsQN5SwbhPFdQJlvkb0="}
 , {"p":"uniqueoss","n":"twinfork","r":1,"P":2,"v":"0.1.0","e":"^1.96.0","h":"sha256-KmxkFBHGPtg3aUMfCpX1ghnox/xUbT/T4CMHa2JnwVo="}
@@ -26549,7 +26576,7 @@
 , {"p":"vijhhh2","n":"angular-file-changer","r":1,"P":0,"v":"0.0.5","e":"^1.74.0","h":"sha256-GboWCMsk0FK7aXA7xHo0HO/Tpo9Zj+V3arCHOuFMEKw="}
 , {"p":"vikashsinha","n":"blocknote-editor","r":1,"P":0,"v":"1.0.0","e":"^1.85.0","h":"sha256-Wd1LgQcozEZUmxTwVqvCUc9E7cV8njsrIEZJKfu+7D4="}
 , {"p":"vikasit-ai","n":"vikasit-code","r":1,"P":0,"v":"2.0.1","e":"^1.94.0","h":"sha256-srAmb9LI5MJ3Eb0PcuPaodYcmU1Uh9CBa6NlAByG54M="}
-, {"p":"vikgamov","n":"calliope-md","r":1,"P":0,"v":"0.13.0","e":"^1.96.0","h":"sha256-7wGY8tqCIfIAYJqkHuzWgO2vcIJplOIDwYtuqIvVjSk="}
+, {"p":"vikgamov","n":"calliope-md","r":1,"P":0,"v":"0.14.2","e":"^1.96.0","h":"sha256-cFr0GI/IewYvJAC8iPDYF9r+XtpZYtDFZ02zfMIO6X8="}
 , {"p":"vikgamov","n":"calliope-paper","r":1,"P":0,"v":"1.0.1","e":"^1.96.0","h":"sha256-YnfuorsWHQ59+kUE95uNAYh6PzS1sBf99QJ3a3s3OV4="}
 , {"p":"vikgamov","n":"vscode-open-in-marked2","r":1,"P":0,"v":"1.0.1","e":"^1.85.0","h":"sha256-HwHpzL+6r9rqbGjaStnGHOI+RZokYA3GJ9dzUqLpBWg="}
 , {"p":"vikibeta","n":"quick-path","r":1,"P":0,"v":"0.1.0","e":"^1.74.0","h":"sha256-IEgXrWKQd2bBYDy9GaJ5ZphMmWepHRAG9JBoCycXoZs="}
@@ -26596,7 +26623,7 @@
 , {"p":"viper7882","n":"mqlens","r":1,"P":0,"v":"0.0.2","e":"^1.74.0","h":"sha256-lkOdz67SHfOmRaUwpfENbIK1JGkBUZtyykNjoDBR+e0="}
 , {"p":"vipin","n":"cursor-ipconfig","r":1,"P":0,"v":"0.0.1","e":"^1.85.0","h":"sha256-MnIGJOByiAH2yJtUoixCKdkqEHaHoQTtjOKyIoux+eQ="}
 , {"p":"vipin-tom-varghese","n":"reposcribe","r":1,"P":0,"v":"0.4.3","e":"^1.89.0","h":"sha256-KjjMAEl1t7klKyWyEwmbAjWP6uyJj1Mnd1p8ZGS+uKw="}
-, {"p":"vipr-development","n":"vipr-vscode-extension","r":1,"P":0,"v":"0.42.2","e":"^1.85.0","h":"sha256-wJV/idJLjjusDI8hRs3/tbRnnrlkrNDLc5wxE25u0JE="}
+, {"p":"vipr-development","n":"vipr-vscode-extension","r":1,"P":0,"v":"0.43.0","e":"^1.85.0","h":"sha256-i1lKmQO2sh4bQv2tgSMcAEvKDJMybqwZkcQWVCMo9T0="}
 , {"p":"vipr-development","n":"vipr-vscode-theme","r":1,"P":0,"v":"0.3.0","e":"^1.85.0","h":"sha256-aPGQH+wDnH/MDEnJN4SxHYjXI5VCArtZfiV7G+/z0pM="}
 , {"p":"vira","n":"design-tokens-explorer","r":1,"P":0,"v":"0.4.1","e":"^1.95.0","h":"sha256-4gQkZx2eeFiCwo4nD0QlM3jhxJzK025RmUiEwsQIdRc="}
 , {"p":"vira","n":"vsc-vira-theme","r":1,"P":0,"v":"2026.9.6","e":"^1.102.0","h":"sha256-OvlyonaY+4EqbmvDCzAo6ReB18l2Kv/IqKPucCv6sAY="}
@@ -26728,7 +26755,7 @@
 , {"p":"vorhdam","n":"rosefall","r":1,"P":0,"v":"2.0.1","e":"^1.60.0","h":"sha256-jwiyQgYoOBJPZxlKfbtrDWHadbbz+Lc2+fEw5R4ix80="}
 , {"p":"vornovin","n":"ionic-easy-kit","r":1,"P":0,"v":"2.2.2","e":"^1.26.0","h":"sha256-DVSAhD4Nk/awFSkfAGDLjEqN7K2YX03j1rN/rMEKJOM="}
 , {"p":"vornyxrs","n":"ved-lang","r":1,"P":0,"v":"1.0.0","e":"^1.80.0","h":"sha256-p5+PbV9c+7Gf2Cx7Cvahni9EKfdgwNLTI4LX80OC8rY="}
-, {"p":"vortiago","n":"textscene-inspector","r":1,"P":0,"v":"1.16.0","e":"^1.105.0","h":"sha256-8JMPEoZI3fg1K3D8LxOKSkOOCT3cVOsnFojloo+OjBc="}
+, {"p":"vortiago","n":"textscene-inspector","r":1,"P":0,"v":"1.17.0","e":"^1.105.0","h":"sha256-fADvwjTs56qpuiBndGf6UEI7PbqF6EW7KTKRQj8KiPE="}
 , {"p":"vortizhe","n":"simple-ruby-erb","r":1,"P":0,"v":"0.2.0","e":"^1.6.0","h":"sha256-MT72Rpp070seFsSXEs45q8gLxYp6AJ2gPLrWVFd1HuQ="}
 , {"p":"vosskreig","n":"glubean-easy-suite","r":1,"P":0,"v":"0.17.27","e":"^1.85.0","h":"sha256-vgmqNrCZFAchxR2sjfE6943XmJohh95HX09hf9sbPAY="}
 , {"p":"vox-lang","n":"vox","r":1,"P":0,"v":"0.4.3","e":"^1.75.0","h":"sha256-HeNBgkFFND8ACLUSQaoDZH74wt9NU3uaaeGAqKvASVQ="}
@@ -27254,7 +27281,7 @@
 , {"p":"wso2","n":"arazzo-designer","r":1,"P":0,"v":"0.1.0","e":"^1.100.0","h":"sha256-5yaF0YuWB5MTlTDJYktM57P6yLjT/a8jLiTl1xWvy2k="}
 , {"p":"wso2","n":"arazzo-visualizer","r":1,"P":0,"v":"0.3.2","e":"^1.100.0","h":"sha256-ulIaZu7bXhsOTMLvDhAj99uAcUgpZj6DYylgkbuLz8M="}
 , {"p":"wso2","n":"ballerina","r":0,"P":0,"v":"5.12.226070705","e":"^1.100.0","h":"sha256-V2TnewpwVJENROnDe6nDt56TaxAYEbYv7nt9jbiBsK0="}
-, {"p":"wso2","n":"ballerina","r":1,"P":0,"v":"6.0.3","e":"^1.100.0","h":"sha256-AV4CbIVbnqnRduhu0KCnzSBNhBKaRQBUdItHFlysJwU="}
+, {"p":"wso2","n":"ballerina","r":1,"P":0,"v":"6.0.4","e":"^1.100.0","h":"sha256-WFm7Tm2U1pHLGRxEZ9T8VuUhLb1+pq526rccibxxVmY="}
 , {"p":"wso2","n":"ballerina-integrator","r":0,"P":0,"v":"1.9.26051510","e":"^1.84.0","h":"sha256-wwBcfSM3FZ3VebHfa+LCVwb9iLyvn6GQ1Wy5Jc7NUbo="}
 , {"p":"wso2","n":"ballerina-integrator","r":1,"P":0,"v":"1.10.1","e":"^1.84.0","h":"sha256-RRQuUl3cBWD3A/Cf8hZwwKCYxaeh47Ah8l43oPavRnI="}
 , {"p":"wso2","n":"choreo","r":1,"P":0,"v":"2.2.8","e":"^1.100.0","h":"sha256-mkVpAX0o7jkmz3UKJAp8KRATkgBA3laOM0CY0lxfrj8="}
@@ -27709,7 +27736,7 @@
 , {"p":"ylw","n":"touchFish-fund","r":1,"P":0,"v":"1.5.0","e":"^1.90.0","h":"sha256-CzCOLtHvGGorJPofStbH+Phuzc+35SvoMNjy8cXejn4="}
 , {"p":"ylw","n":"touchfish","r":1,"P":0,"v":"17.22.3","e":"^1.80.0","h":"sha256-K0kiZRfMOImoCGGOZyizHUHMbzXXOPWnB7SwLqXY5kk="}
 , {"p":"ym","n":"ym-vscode","r":1,"P":0,"v":"0.0.2","e":"^1.82.0","h":"sha256-92FBPYMuQ/rhox1q8ARiXjHc8qGDiylKUHqE3QuwPV4="}
-, {"p":"ymatsumoto43","n":"knowledgewalk","r":1,"P":0,"v":"0.5.2","e":"^1.75.0","h":"sha256-B+FimuBC1v9NnpYhK6FfoFy8rIndH5Y5kRBYkqB9wiY="}
+, {"p":"ymatsumoto43","n":"knowledgewalk","r":1,"P":0,"v":"0.5.3","e":"^1.75.0","h":"sha256-Yz7s5VUBGjIymBMvxLJLKuPt6HSyobnLTtvyFJDYKqg="}
 , {"p":"ymg","n":"md-viewer-edtrmd","r":1,"P":0,"v":"0.2.1","e":"^1.85.0","h":"sha256-kp1b3dsVOecA/cMlY4bM8Eoe3Sd1itYO8KNuHrquR2Y="}
 , {"p":"ymotongpoo","n":"licenser","r":1,"P":0,"v":"1.10.0","e":"^1.95.0","h":"sha256-0MDXzsXPa13zLSirhv975sb9DDLK4WzX9+d8UgSnhCw="}
 , {"p":"yn1323","n":"monokai-croissant","r":1,"P":0,"v":"0.0.1","e":"^1.80.0","h":"sha256-RbuiUipRO4KKpKwMnIbhXEuuKZ9Arx2y9kdsnUbwA90="}
@@ -27786,7 +27813,7 @@
 , {"p":"ypdev-kr","n":"claude-codex-usage","r":1,"P":0,"v":"0.2.2","e":"^1.85.0","h":"sha256-jOo1xsjyW2DQZv5U+skVe4qwEdpfvscBTQuwdTg6NNs="}
 , {"p":"yqsas","n":"vscode-cursor-switcher-yqsas","r":1,"P":0,"v":"0.1.2","e":"^1.90.0","h":"sha256-/MWWnKC7CxknT3XYvgfQo6z5FLbfJSwuXSMWqXD5dpo="}
 , {"p":"yrumad","n":"oxocarbon-5","r":1,"P":0,"v":"0.1.1","e":"^1.92.0","h":"sha256-+UiBove657Fbz434I8tDlhPhkPEbDCz/3YEv6LmX3Ok="}
-, {"p":"ys-dev","n":"quotarings","r":1,"P":0,"v":"1.1.2","e":"^1.90.0","h":"sha256-wo0xerunSHPPrrgL7To2HrJBNo48cStVTHmXtV6UAG0="}
+, {"p":"ys-dev","n":"quotarings","r":1,"P":0,"v":"1.2.0","e":"^1.90.0","h":"sha256-W5it2csD8sG5E9Qowi75I6krZnQqaShZbcJvgHAtZpQ="}
 , {"p":"ysajang","n":"commons-hover","r":1,"P":0,"v":"0.0.9","e":"^1.90.0","h":"sha256-fm3rMEueVKBIpk5+trnNWxZoA6O0pKFwKy34o7gnU70="}
 , {"p":"ysamlan","n":"vscode-backlog-md","r":1,"P":0,"v":"0.4.0","e":"^1.110.0","h":"sha256-f5lQIN+ol6vc77QPvbiHW5/bvDFqhTsaFeVOzQCHECY="}
 , {"p":"ysgao","n":"ontograph-lite","r":1,"P":0,"v":"0.3.9","e":"^1.90.0","h":"sha256-BNsqDE0o4tZQJvZBqpNKgfaUU4IXsOQFunXykk2Eku8="}
@@ -27961,7 +27988,7 @@
 , {"p":"zazuko","n":"vscode-rdf-sketch","r":1,"P":0,"v":"1.1.3","e":"^1.94.0","h":"sha256-oyI2WUFzp9GDomTq05Y79WUQyfWXkzPsPJGKeBkJ5r0="}
 , {"p":"zazuko-gmbh","n":"expressive-rdf-mapper","r":1,"P":0,"v":"1.1.0","e":"^1.33.0","h":"sha256-h8Cc2MQ1peZOYTaSk15otUPB/RKLmjK9qb00NN3Qnug="}
 , {"p":"zb2947244682","n":"script-runner-terminal","r":1,"P":0,"v":"1.4.0","e":"^1.85.0","h":"sha256-zBthlNU7E72hxqHAauOZAgy8eDlijj9hpjtqKPMT9Ys="}
-, {"p":"zbigniewpowroznik","n":"terminal-organizer-vscode","r":1,"P":0,"v":"1.0.27","e":"^1.74.0","h":"sha256-+k/vO/uYV8HQNA9iYOCMdlholX7vJkgHm7GhCuzSxn8="}
+, {"p":"zbigniewpowroznik","n":"terminal-organizer-vscode","r":1,"P":0,"v":"1.0.33","e":"^1.74.0","h":"sha256-r1MKQorAvWDAot9/8b0n1kD+HjizwpwEd67tUIur2G0="}
 , {"p":"zbillpereira","n":"ansiblezsnippets2","r":1,"P":0,"v":"1.0.5","e":"^1.0.0","h":"sha256-hrJvdWFeVMM3WkrC2N0fie1wgIUoq6IuVNocoOJapKA="}
 , {"p":"zbillpereira","n":"vscode-tn3270","r":1,"P":0,"v":"0.2.8","e":"^1.85.0","h":"sha256-BS6HHnNlWojIK6J8NF8KtDrGjTnkg6b0eZCilsqhC7M="}
 , {"p":"zcy-zero-moss-team","n":"zero-moss-extension","r":1,"P":0,"v":"0.1.6","e":"^1.99.0","h":"sha256-+qhtz6cQ7W8YolY2UIJZqtxqU09X/DPMhzQyDkYpjy8="}
@@ -28047,7 +28074,7 @@
 , {"p":"zeyutang","n":"kilo-code-kb-patch","r":1,"P":0,"v":"2.2.1","e":"^1.85.0","h":"sha256-nmdvszIdF+/iM2UfpWFtcD4ykPbdKqw8dU0FudoQJGo="}
 , {"p":"zfzfg","n":"all-your-companions","r":1,"P":0,"v":"0.3.4","e":"^1.106.0","h":"sha256-TgUHh4POMs7GNokSn3mSIt+xBVFfyh4BEn+fR574M+0="}
 , {"p":"zfzfg","n":"zai-copilot-provider","r":1,"P":0,"v":"1.1.1","e":"^1.105.0","h":"sha256-ZTfGQpLDZf8JKv1bZml0S93xW9C7Fc3DwaS8c7idrCU="}
-, {"p":"zglass","n":"sidereal","r":1,"P":0,"v":"1.20.1","e":"^1.74.0","h":"sha256-TLa3W/UXtoO+lOcFSSRGOCjqfpOpeDSi/2ydr5trd0w="}
+, {"p":"zglass","n":"sidereal","r":1,"P":0,"v":"1.24.0","e":"^1.74.0","h":"sha256-CutHoEufwCsNI5dQXq1Xmx7JrkM9zABq490J40qJFA4="}
 , {"p":"zguolee","n":"tabler-icons","r":1,"P":0,"v":"0.1.12","e":"^0.0.0","h":"sha256-Wjx/8CDOeVGzQg9cElWWxRkuwLALJgo2bQw4KDk+BFg="}
 , {"p":"zha999","n":"vscode-plugin-demo","r":1,"P":0,"v":"1.0.3","e":"^1.27.0","h":"sha256-cC7X45kR+zRiAx1JlWhJyb32Pi3PpZGDSRt5eJW09ts="}
 , {"p":"zhang-renyang","n":"chat-gpt","r":1,"P":0,"v":"1.6.62","e":"^1.70.0","h":"sha256-9yT72slfMCA7QxoJ+k4mZgPAzbN5u35WFdd60jEFi5E="}
@@ -28192,9 +28219,9 @@
 , {"p":"zoosewu","n":"project-manager-zoo","r":1,"P":0,"v":"13.1.2","e":"^1.78.0","h":"sha256-Xec+kyIY980ctC+lJ9/jp/zRhcR9/JuGkkZbS7w2Z80="}
 , {"p":"zorse","n":"cloudfusion","r":1,"P":0,"v":"1.1.7","e":"^1.87.0","h":"sha256-KRgWYTosFVp8knzGECmH1GNywuNkoyw2D+oRRIlcAvU="}
 , {"p":"zorzenstudios","n":"agent-watchdog","r":1,"P":0,"v":"1.12.4","e":"^1.95.0","h":"sha256-uKv0XY7mAd8j83e6KPkKkSU7oduKd5nFi0oCHQ4Dd08="}
-, {"p":"zorzenstudios","n":"chakra-moments","r":1,"P":0,"v":"1.2.6","e":"^1.95.0","h":"sha256-hqliZcg7QuN56FhmAcFM9JJ1EuWtLQcWcW1iMHgCFz4="}
+, {"p":"zorzenstudios","n":"chakra-moments","r":1,"P":0,"v":"1.2.7","e":"^1.95.0","h":"sha256-+rG5GuDS2RJm+G332WS3zgtBi5srwCsm2fGsqMQgYgg="}
 , {"p":"zorzenstudios","n":"haar-theme","r":1,"P":0,"v":"1.2.2","e":"^1.85.0","h":"sha256-r8a8uMvPZMOx3UH1k4dEe/PC9FCGrkbbUsb73aUfJXI="}
-, {"p":"zorzenstudios","n":"monovue","r":1,"P":0,"v":"1.11.1","e":"^1.95.0","h":"sha256-IA66cllEwSrYOQspjhjft5TtRvRwzwbdsFNYM4/zdhY="}
+, {"p":"zorzenstudios","n":"monovue","r":1,"P":0,"v":"1.17.1","e":"^1.95.0","h":"sha256-YkBE1kxYJ4DhZl69YbcZpfZBZK0AQPX0utUWZ7qXu88="}
 , {"p":"zorzenstudios","n":"neon-palms","r":1,"P":0,"v":"1.1.2","e":"^1.85.0","h":"sha256-kkKXPXuSxABvAuAorZAJCSt9YwU2eejQ6+WskoptTK8="}
 , {"p":"zotoio","n":"x-fidelity-vscode","r":1,"P":0,"v":"5.12.1","e":"^1.99.0","h":"sha256-ETwaHYBptkttqhEzCXi3aCzq4I2pIcG4LILjd28hIgI="}
 , {"p":"zovo","n":"agent-session-viewer","r":1,"P":0,"v":"0.3.31","e":"^1.90.0","h":"sha256-fZGJ36dZyDjaKDO8pGdkojC4fnLAX3lpjNE3P4q9vBg="}
