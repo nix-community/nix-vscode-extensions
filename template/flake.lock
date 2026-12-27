@@ -23,11 +23,11 @@
         "nixpkgs": "nixpkgs"
       },
       "locked": {
-        "lastModified": 1798176205,
-        "narHash": "sha256-HKnWgwphldVFfs+G2V+0YVHX+LC1ad6aYtTqPGfEfnc=",
+        "lastModified": 1798262507,
+        "narHash": "sha256-H88sIGUsGL5bsPxVA2hqW+9J/iC0C+q2s3AHJbwShMg=",
         "owner": "nix-community",
         "repo": "nix-vscode-extensions",
-        "rev": "7b1f029cd3308e20a0485eda9ea62b88cb1b11dd",
+        "rev": "14fb3b69a2d05dc4bfe8ba2ef394e9d5170ae62a",
         "type": "github"
       },
       "original": {
